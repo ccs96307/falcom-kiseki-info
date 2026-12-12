@@ -17,7 +17,7 @@
 :lang(ja) { --serif: Georgia, "Noto Serif CJK JP", serif; }
 :lang(zh-Hans) { --serif: Georgia, "Noto Serif CJK SC", serif; }
 * { box-sizing: border-box; }
-body { margin: 0; line-height: 1.6; }
+body { margin: 0; line-height: 1.6; isolation: isolate; }
 a { color: var(--gold); text-underline-offset: .18em; }
 a:hover { color: #fff0c9; }
 :focus-visible { outline: 2px solid #987041; outline-offset: 4px; }
@@ -378,35 +378,57 @@ footer { border-top: 1px solid var(--line); }
 }
 
 /* Atmosphere and interaction */
-.hero {
+body::before,
+body::after,
+:is(.hero, .catalog-intro, .wiki-masthead, .game-cover)::after {
+  content: "";
+  z-index: -1;
+  pointer-events: none;
+}
+body::before,
+body::after {
+  position: fixed;
+  inset: -12%;
+}
+body::before {
+  background:
+    radial-gradient(ellipse at 18% 36%, #1a697b68, transparent 49%),
+    radial-gradient(ellipse at 83% 67%, #57468b5c, transparent 52%),
+    radial-gradient(ellipse at 48% 99%, #b687463b, transparent 54%);
+}
+body::after {
+  background:
+    radial-gradient(circle at 2.6rem 3.2rem, #d4e7f0b0 0 1px, transparent 1.7px) 0 0 / 10rem 11rem,
+    radial-gradient(circle at 5.1rem 2rem, #f3cb878f 0 1px, transparent 2px) 2rem 3rem / 15rem 13rem,
+    radial-gradient(circle at 1.5rem 6rem, #8ad2dc89 0 1px, transparent 1.7px) 5rem 0 / 18rem 16rem;
+  opacity: .42;
+}
+:is(.hero, .catalog-intro, .wiki-masthead, .game-cover) {
   position: relative;
-  overflow: hidden;
+  overflow: clip;
   isolation: isolate;
 }
-.hero::before,
-.hero::after {
+.hero::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-}
-.hero::before {
   background:
     radial-gradient(ellipse at 74% 52%, transparent 0 39%, #d5a66d25 39.2% 39.4%, transparent 39.6% 48%, #d5a66d1c 48.2% 48.4%, transparent 48.6%),
     repeating-linear-gradient(90deg, #a6c4d70e 0 1px, transparent 1px 64px),
     repeating-linear-gradient(0deg, #a6c4d70e 0 1px, transparent 1px 64px);
 }
-.hero::after {
+:is(.hero, .catalog-intro, .wiki-masthead, .game-cover)::after {
+  position: absolute;
+  inset: -20% -10%;
   background:
-    radial-gradient(circle at 8% 23%, #eacf98 0 1px, transparent 3px),
-    radial-gradient(circle at 30% 12%, #cb9e63 0 2px, transparent 6px),
-    radial-gradient(circle at 47% 73%, #eacf98 0 2px, transparent 6px),
-    radial-gradient(circle at 58% 10%, #e7a962 0 1px, transparent 5px),
-    radial-gradient(circle at 85% 89%, #e7a962 0 2px, transparent 6px),
-    radial-gradient(circle at 94% 17%, #eacf98 0 2px, transparent 5px),
-    radial-gradient(ellipse at 61% 48%, #3a7a8b45, transparent 60%);
-  opacity: .65;
+    radial-gradient(circle at 76% 27%, #ffe2ab 0 1px, #ffd68e30 2px, transparent 5px),
+    radial-gradient(circle at 59% 58%, #95e6e8b5 0 1px, transparent 3px),
+    radial-gradient(circle at 87% 70%, #ffe2abdc 0 1px, transparent 3px),
+    radial-gradient(ellipse at 76% 28%, #439da942, transparent 44%),
+    radial-gradient(ellipse at 95% 78%, #d5a27235, transparent 42%);
+  opacity: .68;
 }
 .hero-map-image {
   position: relative;
@@ -450,7 +472,11 @@ footer { border-top: 1px solid var(--line); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero::after { animation: drift-light 4s ease-out 1; }
+  body::before { animation: aurora-drift 21s ease-in-out infinite alternate; }
+  body::after { animation: star-drift 32s linear infinite alternate; }
+  :is(.hero, .catalog-intro, .wiki-masthead, .game-cover)::after {
+    animation: masthead-drift 14s ease-in-out infinite alternate;
+  }
   .hero-copy > *, .hero-map, .catalog-intro .wrap, .game-cover .cover-copy {
     animation: arrive .57s cubic-bezier(.16, 1, .3, 1) backwards;
   }
@@ -524,10 +550,17 @@ footer { border-top: 1px solid var(--line); }
   32% { opacity: .8; }
   100% { opacity: 0; background-position: -45% center; }
 }
-@keyframes drift-light {
-  from { opacity: .16; transform: translateY(19px); }
-  60% { opacity: .88; }
-  to { opacity: .65; transform: none; }
+@keyframes aurora-drift {
+  from { opacity: .74; transform: translate(-5%, 4%); }
+  to { opacity: 1; transform: translate(6%, -6%); }
+}
+@keyframes star-drift {
+  from { transform: translate(-2%, 5%); }
+  to { transform: translate(3%, -6%); }
+}
+@keyframes masthead-drift {
+  from { opacity: .52; transform: translate(6%, 8%); }
+  to { opacity: .9; transform: translate(-7%, -8%); }
 }
 @keyframes scroll-meter {
   from { transform: scaleX(0); }
