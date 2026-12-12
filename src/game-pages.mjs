@@ -141,7 +141,7 @@ function renderMusic(game, locale, gameTitle) {
   const title = track.title ?? gameTitle;
   return `
       <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
-        data-embed="${esc(track.embed)}" data-track="${esc(title)}" data-autoplay="${track.autoplay}">
+        data-embed="${esc(track.embed)}" data-track="${esc(title)}">
         <div class="music-strip">
           <span class="music-symbol" aria-hidden="true">♫</span>
           <div class="music-title">
@@ -152,14 +152,15 @@ function renderMusic(game, locale, gameTitle) {
           <div class="music-actions">
             <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
               data-open="${esc(t.open)}" data-close="${esc(t.close)}" aria-expanded="false" aria-controls="music-slot"><span>${esc(t.open)}</span></button>
-            <a href="${esc(track.source)}">${esc(t.source.replace('{provider}', track.provider))} <span aria-hidden="true">↗</span></a>
+            <a href="${esc(track.source)}">${esc(t.source)} <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="music-slot${track.autoplay ? ' music-video' : ''}" id="music-slot" data-music-slot hidden></div>
+        <div class="music-slot" id="music-slot" data-music-slot hidden></div>
         <div class="music-preferences" data-music-preference hidden>
           <label><input type="checkbox" data-music-auto> ${esc(t.auto)}</label>
           <p data-music-hint hidden>${esc(t.hint)}</p>
-        </div>
+        </div>${track.soundtrack ? `
+        <p class="music-track-source">${esc(t.soundtrack)} · <a href="${esc(track.soundtrack.url)}">${esc(track.soundtrack.title)}</a></p>` : ''}
       </section>`;
 }
 

@@ -15,6 +15,7 @@ function versionedAsset(name) {
 }
 const stylesheet = versionedAsset('site.css');
 const siteScript = versionedAsset('site.js');
+const musicScript = versionedAsset('game-music.js');
 export const languages = Object.keys(locales);
 
 export function pagePath(locale, route = '') {
@@ -86,7 +87,7 @@ ${content}
       <a href="${repository}">GitHub</a>
     </div>
   </footer>
-  <script src="${root + siteScript}" defer></script>${script ? `\n  <script src="${root}assets/${script}" defer></script>` : ''}
+  <script src="${root + siteScript}" defer></script>${script ? `\n  <script src="${root + (script === 'game-music.js' ? musicScript : `assets/${script}`)}" defer></script>` : ''}
 </body>
 </html>
 `;
