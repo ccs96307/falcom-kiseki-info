@@ -43,3 +43,5 @@ git subtree push --prefix=docs origin gh-pages
 首頁的夜間山脈背景 `docs/assets/atlas-night.webp` 是內建 ImageGen 生成的原創插畫。地圖仍使用上面列出的官方圖檔，並提供四個主要地區的篇章連結。
 
 > Use case: stylized-concept. Create one wide 3:2 cinematic background plate for an original fantasy atlas website. Aerial nighttime view above a rugged alpine mountain range and deep-blue cloud banks, faintly lit by moonlight, with a narrow ribbon of icy turquoise light tracing a valley on the far right. Deep charcoal-navy, cold slate, and restrained teal with tiny amber lights far below. Sweep the mountain silhouettes diagonally from the lower center into the upper right for depth. Keep the left half in nearly black atmosphere with low detail and generous clear space for an HTML title. The middle right must accommodate a separate embedded map. Sophisticated game opening cinematic, layered mist, grounded painted realism, deep but legible contrast. No text, logos, maps, lettering, marked routes, characters, interfaces, or foreground objects.
+
+作品頁的音樂來源維護於 `src/game-music.mjs`。公開音源透過 YouTube、Apple Music 或 Spotify 的官方播放器播放，外傳預告配樂會依來源標示。播放器預設收合，開啟自動顯示後會記在瀏覽器，關閉播放器也會停用這個設定。

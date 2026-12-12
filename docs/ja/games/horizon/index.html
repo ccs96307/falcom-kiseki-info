@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/horizon/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/horizon/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/horizon/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=ac404f645cb3">
+  <link rel="stylesheet" href="../../../assets/site.css?v=f5f8038802a3">
 </head>
 <body>
   <a class="skip" href="#main">メインコンテンツへ移動</a>
@@ -46,6 +46,27 @@
       </div>
     </section>
     <div class="wrap game-detail">
+      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
+        data-embed="https://www.youtube-nocookie.com/embed/Cy_V15EDsJE?playsinline=1&amp;rel=0" data-track="シロイセカイ" data-autoplay="true">
+        <div class="music-strip">
+          <span class="music-symbol" aria-hidden="true">♫</span>
+          <div class="music-title">
+            <h2 id="game-music-title">作品の音楽</h2>
+            <strong>シロイセカイ</strong>
+            <p>オープニング曲 · Nihon Falcom</p>
+          </div>
+          <div class="music-actions">
+            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
+              data-open="音楽を再生" data-close="プレーヤーを閉じる" aria-expanded="false" aria-controls="music-slot"><span>音楽を再生</span></button>
+            <a href="https://www.youtube.com/watch?v=Cy_V15EDsJE">YouTubeで開く <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="music-slot music-video" id="music-slot" data-music-slot hidden></div>
+        <div class="music-preferences" data-music-preference hidden>
+          <label><input type="checkbox" data-music-auto> 作品ページでプレーヤーを自動表示する</label>
+          <p data-music-hint hidden>ブラウザーや配信元によっては、プレーヤーで再生を押してください。</p>
+        </div>
+      </section>
       <dl class="game-facts">
         <div><dt>作品区分</dt><dd>本編</dd></div>
         <div><dt>日本での初回発売日／サービス開始日</dt><dd><time datetime="2024-09-26">2024-09-26</time></dd></div>
@@ -75,5 +96,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js?v=c6bc38de2b6a" defer></script>
+  <script src="../../../assets/game-music.js" defer></script>
 </body>
 </html>

@@ -703,3 +703,48 @@ footer { border-top: 1px solid var(--line); }
   45% { scale: 1.17; }
   to { scale: 1; }
 }
+
+/* Per-game soundtrack player */
+.game-music {
+  border-inline-start: 2px solid #72bebd;
+  background: linear-gradient(105deg, #132934, var(--surface) 64%);
+}
+.music-strip {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .8rem;
+}
+.music-symbol {
+  display: grid;
+  place-items: center;
+  align-self: start;
+  width: 2.65rem;
+  aspect-ratio: 1;
+  border: 1px solid #56898e;
+  border-radius: 50%;
+  color: #b6f1eb;
+  font-size: 1.2rem;
+}
+.music-title { min-width: 0; overflow-wrap: anywhere; }
+.music-title h2 {
+  font: 650 .875rem system-ui, sans-serif;
+  color: #a2d9d8;
+}
+.music-title strong { display: block; margin-top: .1rem; font: 700 clamp(1.2rem, 2.2vw, 1.55rem) var(--serif); }
+.music-title p, .music-preferences p { font-size: .86rem; color: var(--muted); }
+.music-actions { display: flex; gap: .5rem .8rem; flex-wrap: wrap; align-items: center; }
+.music-actions a { font-size: .86rem; }
+.music-toggle { min-height: 2.65rem; padding: .4rem .75rem; font: 650 .9rem system-ui, sans-serif; cursor: pointer; }
+.music-toggle[aria-expanded="true"] { border-color: #71bab9; }
+.music-slot { width: min(100%, 39rem); margin-top: .95rem; }
+.music-slot iframe { display: block; border: 0; width: 100%; height: 175px; border-radius: .35rem; }
+.music-video iframe { height: auto; min-height: 200px; aspect-ratio: 16 / 9; }
+.music-preferences { margin-top: .65rem; display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem .9rem; }
+.music-preferences label { display: inline-flex; color: var(--muted); align-items: center; gap: .36rem; font-size: .86rem; }
+.music-preferences input { accent-color: #8cdbd7; width: 1rem; height: 1rem; margin: 0; }
+@media (max-width: 42rem) {
+  .music-strip { grid-template-columns: auto minmax(0, 1fr); }
+  .music-actions { grid-column: 2; }
+}
+.music-toggle[aria-expanded="false"]::before { content: "▶"; color: #a2d9d8; margin-inline-end: .44rem; font-size: .73em; }

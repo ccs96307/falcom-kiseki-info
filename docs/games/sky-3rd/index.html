@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/sky-3rd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/sky-3rd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/sky-3rd/">
-  <link rel="stylesheet" href="../../assets/site.css?v=ac404f645cb3">
+  <link rel="stylesheet" href="../../assets/site.css?v=f5f8038802a3">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -46,6 +46,27 @@
       </div>
     </section>
     <div class="wrap game-detail">
+      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
+        data-embed="https://www.youtube-nocookie.com/embed/nN16oxtWb1U?playsinline=1&amp;rel=0" data-track="Cry for me, cry for you" data-autoplay="true">
+        <div class="music-strip">
+          <span class="music-symbol" aria-hidden="true">♫</span>
+          <div class="music-title">
+            <h2 id="game-music-title">作品音樂</h2>
+            <strong>Cry for me, cry for you</strong>
+            <p>片頭曲 · Falcom Sound Team jdk</p>
+          </div>
+          <div class="music-actions">
+            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
+              data-open="播放音樂" data-close="關閉播放器" aria-expanded="false" aria-controls="music-slot"><span>播放音樂</span></button>
+            <a href="https://www.youtube.com/watch?v=nN16oxtWb1U">在 YouTube 開啟 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="music-slot music-video" id="music-slot" data-music-slot hidden></div>
+        <div class="music-preferences" data-music-preference hidden>
+          <label><input type="checkbox" data-music-auto> 進入作品頁時自動開啟播放器</label>
+          <p data-music-hint hidden>部分瀏覽器或音源需要在播放器內按下播放。</p>
+        </div>
+      </section>
       <dl class="game-facts">
         <div><dt>作品類型</dt><dd>正傳</dd></div>
         <div><dt>日本首發／開服日期</dt><dd><time datetime="2007-06-28">2007-06-28</time></dd></div>
@@ -90,5 +111,6 @@
     </div>
   </footer>
   <script src="../../assets/site.js?v=c6bc38de2b6a" defer></script>
+  <script src="../../assets/game-music.js" defer></script>
 </body>
 </html>

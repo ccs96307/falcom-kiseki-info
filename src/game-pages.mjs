@@ -1,5 +1,6 @@
 import { gameCovers } from './game-covers.mjs';
 import { gameCopy } from './game-copy.mjs';
+import { gameMusic, musicCopy } from './game-music.mjs';
 import { editions, gameGroups, gameReferences, games } from './games.mjs';
 import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
 import { renderGameLore } from './lore-pages.mjs';
@@ -126,6 +127,42 @@ function renderCover(game, title, t, assets) {
         </figure>`;
 }
 
+function renderMusic(game, locale, gameTitle) {
+  const t = musicCopy[locale];
+  const track = gameMusic[game.id];
+  if (!track) {
+    return `
+      <section class="panel game-music" aria-labelledby="game-music-title">
+        <h2 id="game-music-title">${esc(t.heading)}</h2>
+        <p>${esc(t.pending)}</p>
+      </section>`;
+  }
+
+  const title = track.title ?? gameTitle;
+  return `
+      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
+        data-embed="${esc(track.embed)}" data-track="${esc(title)}" data-autoplay="${track.autoplay}">
+        <div class="music-strip">
+          <span class="music-symbol" aria-hidden="true">♫</span>
+          <div class="music-title">
+            <h2 id="game-music-title">${esc(t.heading)}</h2>
+            <strong>${esc(title)}</strong>
+            <p>${esc(t[track.kind])} · ${esc(track.credit)}</p>
+          </div>
+          <div class="music-actions">
+            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
+              data-open="${esc(t.open)}" data-close="${esc(t.close)}" aria-expanded="false" aria-controls="music-slot"><span>${esc(t.open)}</span></button>
+            <a href="${esc(track.source)}">${esc(t.source.replace('{provider}', track.provider))} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="music-slot${track.autoplay ? ' music-video' : ''}" id="music-slot" data-music-slot hidden></div>
+        <div class="music-preferences" data-music-preference hidden>
+          <label><input type="checkbox" data-music-auto> ${esc(t.auto)}</label>
+          <p data-music-hint hidden>${esc(t.hint)}</p>
+        </div>
+      </section>`;
+}
+
 export function renderGame(locale, game) {
   const t = gameCopy[locale];
   const title = game.title[locale];
@@ -144,7 +181,7 @@ export function renderGame(locale, game) {
         </div>${renderCover(game, title, t, pageRoot(locale, route) + 'assets/')}
       </div>
     </section>
-    <div class="wrap game-detail">
+    <div class="wrap game-detail">${renderMusic(game, locale, title)}
       <dl class="game-facts">
         <div><dt>${esc(t.type)}</dt><dd>${esc(t.types[game.type])}</dd></div>
         <div><dt>${esc(t.date)}</dt><dd>${dateLabel(game.date, t)}</dd></div>
@@ -162,5 +199,5 @@ export function renderGame(locale, game) {
         </ul>
       </section>
     </div>`;
-  return renderLayout(locale, { route, title, description, content });
+  return renderLayout(locale, { route, title, description, content, script: gameMusic[game.id] ? 'game-music.js' : undefined });
 }
