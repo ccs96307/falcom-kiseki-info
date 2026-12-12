@@ -1,13 +1,13 @@
-function revealArc() {
-  const target = document.getElementById(location.hash.slice(1));
+function revealArc(hash) {
+  const target = document.getElementById(hash.slice(1));
   if (target instanceof HTMLDetailsElement) target.open = true;
 }
 
-window.addEventListener('hashchange', revealArc);
-revealArc();
+window.addEventListener('hashchange', () => revealArc(location.hash));
+revealArc(location.hash);
 
-document.querySelector('[data-open-arc]')?.addEventListener('click', () => {
-  document.getElementById('liberl').open = true;
+document.querySelectorAll('[data-open-arc], .atlas-readout-link').forEach(link => {
+  link.addEventListener('click', () => revealArc(link.hash));
 });
 
 document.querySelectorAll('.languages a').forEach(link => {
@@ -16,6 +16,34 @@ document.querySelectorAll('.languages a').forEach(link => {
     link.hash = location.hash;
   });
 });
+
+const atlas = document.querySelector('[data-atlas]');
+if (atlas) {
+  const regionLinks = [...atlas.querySelectorAll('[data-region]')];
+  const regionPanels = [...atlas.querySelectorAll('[data-region-panel]')];
+  const status = atlas.querySelector('[data-atlas-status]');
+
+  function selectRegion(region, announce = false) {
+    const active = regionPanels.find(panel => panel.dataset.regionPanel === region);
+    if (!active) return;
+    for (const link of regionLinks) {
+      if (link.dataset.region === region) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    for (const panel of regionPanels) panel.hidden = panel !== active;
+    if (announce) status.textContent = active.querySelector('.atlas-region-copy p').textContent;
+  }
+
+  for (const link of regionLinks) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectRegion(link.dataset.region, true);
+    });
+  }
+  selectRegion(location.hash.slice(1));
+  window.addEventListener('hashchange', () => selectRegion(location.hash.slice(1)));
+}
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const revealItems = document.querySelectorAll('.game-card, .arc, .lore-event, .resource-grid > .panel');

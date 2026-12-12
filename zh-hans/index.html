@@ -12,9 +12,9 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/">
-  <link rel="stylesheet" href="../assets/site.css?v=8dd340333c77">
+  <link rel="stylesheet" href="../assets/site.css?v=ac404f645cb3">
 </head>
-<body>
+<body class="archive-home">
   <a class="skip" href="#main">跳转至主要内容</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -34,19 +34,59 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <p class="eyebrow">英雄传说・轨迹系列</p>
-          <h1 id="hero-title">探索<br><span>塞姆利亚大陆</span></h1>
+          <h1 id="hero-title">塞姆利亚<br><span>大陆图鉴</span></h1>
           <p class="hero-description">从利贝尔的第一次旅行，到共和国的新篇章。查阅《英雄传说 轨迹》系列的作品、故事与冒险资料。</p>
           <div class="hero-actions">
             <a class="button primary" href="games/">浏览系列作品</a>
             <a class="button secondary" href="#story">从这里入门</a>
           </div>
         </div>
-        <figure class="hero-map">
-          <a class="hero-map-image" href="../assets/zemuria-map.webp" aria-label="放大塞姆利亚大陆地图">
-            <img src="../assets/zemuria-map.webp" width="1600" height="947" alt="塞姆利亚大陆地图，标示利贝尔、克洛斯贝尔、埃雷波尼亚及卡尔瓦德等地" fetchpriority="high">
-          </a>
-          <figcaption><a href="https://m.ruliweb.com/ps/board/300001/read/2310449">地图：日本 Falcom · 图片刊载于 Ruliweb</a></figcaption>
-        </figure>
+        <div class="hero-map" data-atlas>
+          <figure class="atlas-figure">
+            <div class="hero-map-image">
+              <a href="../assets/zemuria-map.webp" aria-label="放大塞姆利亚大陆地图"><img src="../assets/zemuria-map.webp" width="1600" height="947" alt="塞姆利亚大陆地图，标示利贝尔、克洛斯贝尔、埃雷波尼亚及卡尔瓦德等地" fetchpriority="high"></a>
+              <a class="map-marker liberl" href="#liberl" data-region="liberl" style="--x:28.9%;--y:70.5%"
+                aria-label="利贝尔王国" title="利贝尔王国" aria-current="true"><span aria-hidden="true"></span></a>
+              <a class="map-marker crossbell" href="#crossbell" data-region="crossbell" style="--x:41.8%;--y:46.2%"
+                aria-label="克洛斯贝尔自治州" title="克洛斯贝尔自治州"><span aria-hidden="true"></span></a>
+              <a class="map-marker erebonia" href="#erebonia" data-region="erebonia" style="--x:27.2%;--y:40.5%"
+                aria-label="埃雷波尼亚帝国" title="埃雷波尼亚帝国"><span aria-hidden="true"></span></a>
+              <a class="map-marker calvard" href="#calvard" data-region="calvard" style="--x:55.7%;--y:52.7%"
+                aria-label="卡尔瓦德共和国" title="卡尔瓦德共和国"><span aria-hidden="true"></span></a>
+            </div>
+            <figcaption>
+              <a href="../assets/zemuria-map.webp">放大塞姆利亚大陆地图 <span aria-hidden="true">↗</span></a>
+              <a href="https://m.ruliweb.com/ps/board/300001/read/2310449">地图：日本 Falcom · 图片刊载于 Ruliweb</a>
+            </figcaption>
+          </figure>
+          <nav class="atlas-regions" aria-label="区域导航">
+            <a href="#liberl" data-region="liberl" aria-current="true">利贝尔王国</a>
+            <a href="#crossbell" data-region="crossbell">克洛斯贝尔自治州</a>
+            <a href="#erebonia" data-region="erebonia">埃雷波尼亚帝国</a>
+            <a href="#calvard" data-region="calvard">卡尔瓦德共和国</a></nav>
+          <div class="atlas-readouts">
+            <article class="atlas-readout liberl" data-region-panel="liberl">
+              <a class="atlas-readout-art" href="games/sky-1st/" aria-label="空之轨迹"><img src="../assets/covers/sky-1st.webp" alt="" width="300" height="450" decoding="async"></a>
+              <div class="atlas-region-copy"><p>利贝尔王国</p><strong>空之轨迹</strong><p>见习游击士踏上旅途，系列故事由此展开。</p></div>
+              <a class="atlas-readout-link" href="#liberl">查看篇章 <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="atlas-readout crossbell" data-region-panel="crossbell" hidden>
+              <a class="atlas-readout-art" href="games/zero/" aria-label="零／碧之轨迹"><img src="../assets/covers/zero.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
+              <div class="atlas-region-copy"><p>克洛斯贝尔自治州</p><strong>零／碧之轨迹</strong><p>跟随特别任务支援科，走进大国夹缝中的自治州。</p></div>
+              <a class="atlas-readout-link" href="#crossbell">查看篇章 <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="atlas-readout erebonia" data-region-panel="erebonia" hidden>
+              <a class="atlas-readout-art" href="games/cold-steel/" aria-label="闪之轨迹"><img src="../assets/covers/cold-steel.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
+              <div class="atlas-region-copy"><p>埃雷波尼亚帝国</p><strong>闪之轨迹</strong><p>从托尔兹军官学院出发，见证帝国的变局。</p></div>
+              <a class="atlas-readout-link" href="#erebonia">查看篇章 <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="atlas-readout calvard" data-region-panel="calvard" hidden>
+              <a class="atlas-readout-art" href="games/daybreak/" aria-label="黎／界之轨迹"><img src="../assets/covers/daybreak.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
+              <div class="atlas-region-copy"><p>卡尔瓦德共和国</p><strong>黎／界之轨迹</strong><p>跟随地下万事屋，探索共和国与大陆的新篇章。</p></div>
+              <a class="atlas-readout-link" href="#calvard">查看篇章 <span aria-hidden="true">↗</span></a>
+            </article></div>
+          <span class="visually-hidden" role="status" data-atlas-status></span>
+        </div>
       </div>
     </section>
     <section id="games" class="wrap section" aria-labelledby="games-title">
@@ -54,86 +94,47 @@
         <h2 id="games-title">系列篇章</h2>
         <a href="games/">查看全部作品 <span aria-hidden="true">↗</span></a>
       </div>
-      <ul class="game-grid cover-grid featured-covers">
-        <li class="game-card cover-card liberl">
-          <a href="games/sky-1st/">
-            <div class="cover-tile"><img src="../assets/covers/sky-1st.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></div>
-            <div class="cover-card-copy">
-              <strong>空之轨迹 the 1st</strong>
-              <span class="game-meta">重制版 · <time datetime="2025-09-19">2025-09-19</time></span>
-              <span class="game-platforms">Switch 2 · Switch · PS5 · Steam</span>
-            </div>
-          </a>
-        </li>
-        <li class="game-card cover-card crossbell">
-          <a href="games/zero/">
-            <div class="cover-tile"><img src="../assets/covers/zero.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></div>
-            <div class="cover-card-copy">
-              <strong>零之轨迹</strong>
-              <span class="game-meta">正传 · <time datetime="2010-09-30">2010-09-30</time></span>
-              <span class="game-platforms">PSP</span>
-            </div>
-          </a>
-        </li>
-        <li class="game-card cover-card erebonia">
-          <a href="games/cold-steel/">
-            <div class="cover-tile"><img src="../assets/covers/cold-steel.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></div>
-            <div class="cover-card-copy">
-              <strong>闪之轨迹</strong>
-              <span class="game-meta">正传 · <time datetime="2013-09-26">2013-09-26</time></span>
-              <span class="game-platforms">PS3 · PS Vita</span>
-            </div>
-          </a>
-        </li>
-        <li class="game-card cover-card calvard">
-          <a href="games/daybreak/">
-            <div class="cover-tile"><img src="../assets/covers/daybreak.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></div>
-            <div class="cover-card-copy">
-              <strong>黎之轨迹</strong>
-              <span class="game-meta">正传 · <time datetime="2021-09-30">2021-09-30</time></span>
-              <span class="game-platforms">PS4</span>
-            </div>
-          </a>
-        </li>
-      </ul>
-      <p class="section-description">按故事舞台浏览主要篇章，找到下一部想玩的作品。</p>
       <div class="arc-grid">
-      <details class="arc liberl" id="liberl">
+      <details class="arc arc-feature liberl" id="liberl">
         <summary>
+          <img class="arc-art" src="../assets/covers/sky-1st.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
           <span class="arc-region">利贝尔王国</span>
           <span class="arc-title">空之轨迹</span>
-          <span class="arc-description">见习游击士踏上旅途，系列故事由此展开。</span>
         </summary>
+        <p class="arc-description">见习游击士踏上旅途，系列故事由此展开。</p>
         <ul class="arc-games">
           <li><a href="games/sky-fc/">空之轨迹 FC</a></li><li><a href="games/sky-sc/">空之轨迹 SC</a></li><li><a href="games/sky-3rd/">空之轨迹 the 3rd</a></li><li><a href="games/sky-1st/">空之轨迹 the 1st</a></li><li><a href="games/sky-2nd/">空之轨迹 the 2nd</a></li>
         </ul>
       </details>
-      <details class="arc crossbell" id="crossbell">
+      <details class="arc arc-feature crossbell" id="crossbell">
         <summary>
+          <img class="arc-art" src="../assets/covers/zero.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
           <span class="arc-region">克洛斯贝尔自治州</span>
           <span class="arc-title">零／碧之轨迹</span>
-          <span class="arc-description">跟随特别任务支援科，走进大国夹缝中的自治州。</span>
         </summary>
+        <p class="arc-description">跟随特别任务支援科，走进大国夹缝中的自治州。</p>
         <ul class="arc-games">
           <li><a href="games/zero/">零之轨迹</a></li><li><a href="games/azure/">碧之轨迹</a></li>
         </ul>
       </details>
-      <details class="arc erebonia" id="erebonia">
+      <details class="arc arc-feature erebonia" id="erebonia">
         <summary>
+          <img class="arc-art" src="../assets/covers/cold-steel.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
           <span class="arc-region">埃雷波尼亚帝国</span>
           <span class="arc-title">闪之轨迹</span>
-          <span class="arc-description">从托尔兹军官学院出发，见证帝国的变局。</span>
         </summary>
+        <p class="arc-description">从托尔兹军官学院出发，见证帝国的变局。</p>
         <ul class="arc-games">
           <li><a href="games/cold-steel/">闪之轨迹</a></li><li><a href="games/cold-steel-2/">闪之轨迹 II</a></li><li><a href="games/cold-steel-3/">闪之轨迹 III</a></li><li><a href="games/cold-steel-4/">闪之轨迹 IV — THE END OF SAGA</a></li>
         </ul>
       </details>
-      <details class="arc calvard" id="calvard">
+      <details class="arc arc-feature calvard" id="calvard">
         <summary>
+          <img class="arc-art" src="../assets/covers/daybreak.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
           <span class="arc-region">卡尔瓦德共和国</span>
           <span class="arc-title">黎／界之轨迹</span>
-          <span class="arc-description">跟随地下万事屋，探索共和国与大陆的新篇章。</span>
         </summary>
+        <p class="arc-description">跟随地下万事屋，探索共和国与大陆的新篇章。</p>
         <ul class="arc-games">
           <li><a href="games/daybreak/">黎之轨迹</a></li><li><a href="games/daybreak-2/">黎之轨迹 II — CRIMSON SiN</a></li><li><a href="games/horizon/">界之轨迹 — 告别塞姆利亚</a></li><li><a href="games/horizon-sequel/">界之轨迹续作</a></li>
         </ul>
@@ -184,6 +185,6 @@
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
-  <script src="../assets/site.js?v=8b6b34a6588b" defer></script>
+  <script src="../assets/site.js?v=c6bc38de2b6a" defer></script>
 </body>
 </html>
