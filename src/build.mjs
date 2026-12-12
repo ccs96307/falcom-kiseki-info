@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
+import { renderCompletionPage } from './completion-pages.mjs';
 import { locales } from './locales.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { gameGroups, games } from './games.mjs';
@@ -120,5 +121,6 @@ for (const locale of languages) {
   }
   for (const game of games) {
     await writePage(locale, `games/${game.id}/`, renderGame(locale, game));
+    await writePage(locale, `guides/${game.id}/`, renderCompletionPage(locale, game));
   }
 }

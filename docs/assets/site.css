@@ -1092,3 +1092,34 @@ footer { border-top: 1px solid var(--line); }
 .edition-table th { white-space: nowrap; }
 .wiki-achievements .wiki-links { margin-top: .35rem; }
 .wiki-achievements .wiki-links a { margin-top: 0; }
+
+/* Versioned completion guides */
+.completion-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 1.1rem 3rem; }
+.completion-layout .panel { min-width: 0; border-radius: .65rem; }
+.completion-entry { display: inline-block; font-weight: 700; }
+.completion-trophies .edition-table td { white-space: nowrap; }
+.completion-trophies .edition-table th { font-size: .91rem; }
+.completion-trophies .edition-table small { display: block; color: var(--muted); font-size: .77rem; }
+.completion-trophies .edition-table tbody a { font-size: .88rem; }
+.completion-chapters > p { margin-block: .45rem .65rem; }
+.completion-chapters > .wiki-toc { margin-block: .9rem; }
+.completion-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+.completion-chapters { min-width: 0; }
+.completion-chapter { scroll-margin-top: .6rem; }
+.completion-chapter:target { border-color: #91cdcd; }
+.completion-chapter h3 { font: 700 clamp(1.2rem, 2.5vw, 1.5rem)/1.3 var(--serif); color: #fff1db; margin: 0; }
+.completion-chapter dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem 1rem;
+  margin: .75rem 0 0;
+}
+.completion-chapter dt { color: #a5dbdd; font-weight: 650; font-size: .83rem; }
+.completion-chapter dd { margin: .2rem 0 0; overflow-wrap: anywhere; }
+.wiki-index-meta + .wiki-index-meta { margin-inline-start: .7rem; }
+@media (max-width: 48rem) {
+  .completion-chapter dl { grid-template-columns: minmax(0, 1fr); }
+}
+.completion-version { padding: .65rem .8rem; border-inline-start: 2px solid #80bdbc; background: #102335; }
+.completion-milestone { margin-top: .38rem; color: var(--muted); font-size: .84rem; }
+.completion-milestone a { display: inline-block; }

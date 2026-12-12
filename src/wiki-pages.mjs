@@ -1,3 +1,4 @@
+import { completionCopy } from './completion-copy.mjs';
 import { characters } from './characters.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { gameGroups, games } from './games.mjs';
@@ -69,6 +70,8 @@ export function renderGameWiki(locale, game) {
   const steam = steamAchievements[game.id];
   const links = steam && steamLinks(steam, t);
   const cle = cloudedLeopardAchievements[game.id];
+  const completion = completionCopy(locale);
+  const completionLink = `../../guides/${game.id}/`;
   const references = [
     [t.reference, storyReferences[game.id] ?? game.source],
     ...(links ? [[t.steamStore, links.store]] : []),
@@ -82,7 +85,8 @@ export function renderGameWiki(locale, game) {
       </section>`;
   const guide = `
       <section id="guide" class="panel wiki-article">
-        <h2>${esc(t.guides)}</h2>${article.guide ? `
+        <h2>${esc(t.guides)}</h2>
+        <p><a class="completion-entry" href="${completionLink}">${esc(completion.title)} ↗</a></p>${article.guide ? `
         <h3>${esc(t.guide)}</h3>
         <ul class="wiki-checklist">${article.guide.map(entry => `<li>${esc(entry[locale])}</li>`).join('')}</ul>${links || officialGuides[game.id] ? `
         <ul class="wiki-links">${Object.entries(officialGuides[game.id] ?? {}).map(([key, resource]) => {
@@ -109,6 +113,7 @@ export function renderWikiIndex(locale, mode) {
   const t = wikiCopy(locale);
   const captions = gameCopy[locale];
   const isStory = mode === 'story';
+  const completion = completionCopy(locale);
   const [title, intro] = isStory ? [t.storyIndex, t.storyIntro] : [t.guides, t.guidesIntro];
   const groupLinks = gameGroups.map((arc, i) => `<a href="#${arc}">${esc(captions.groups[i])}</a>`).join('');
   const groups = gameGroups.map((arc, i) => `
@@ -123,7 +128,8 @@ export function renderWikiIndex(locale, mode) {
             <h3><a href="${route}#${isStory ? 'story' : 'guide'}">${esc(game.title[locale])}</a></h3>
             <p>${esc(isStory ? article.story[0][locale] : article.guide?.[0][locale] ?? t.pending)}</p>${isStory ? '' : `
             <a class="wiki-index-meta" href="${route}#achievements">${esc(steam
-              ? t.steam.replace('{count}', String(steam.count)) : t.achievements)}</a>`}
+              ? t.steam.replace('{count}', String(steam.count)) : t.achievements)}</a>
+            <a class="wiki-index-meta" href="${game.id}/">${esc(completion.title)} ↗</a>`}
           </li>`;
         }).join('')}
         </ul>
