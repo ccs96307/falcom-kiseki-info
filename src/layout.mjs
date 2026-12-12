@@ -67,7 +67,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   ${alternateLinks}
   <link rel="stylesheet" href="${root + stylesheet}">
 </head>
-<body>
+<body${route ? '' : ' class="archive-home"'}>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>
   <header class="site-header">
     <div class="wrap header-inner">

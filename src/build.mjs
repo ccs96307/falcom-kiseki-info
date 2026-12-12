@@ -5,12 +5,17 @@ import { games } from './games.mjs';
 import { characters } from './characters.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
-import { renderCatalog, renderFeaturedCovers, renderGame } from './game-pages.mjs';
+import { renderCatalog, renderGame } from './game-pages.mjs';
 import { escapeHtml, languages, pagePath, pageRoot, renderLayout } from './layout.mjs';
 
 const falcom = 'https://www.falcom.co.jp';
 const mapPublication = 'https://m.ruliweb.com/ps/board/300001/read/2310449';
-const arcs = ['liberl', 'crossbell', 'erebonia', 'calvard'];
+const arcs = [
+  { id: 'liberl', cover: 'sky-1st', x: 28.9, y: 70.5 },
+  { id: 'crossbell', cover: 'zero', x: 41.8, y: 46.2 },
+  { id: 'erebonia', cover: 'cold-steel', x: 27.2, y: 40.5 },
+  { id: 'calvard', cover: 'daybreak', x: 55.7, y: 52.7 },
+];
 const news = [
   ['2026-11-26', falcom + '/archives/245314'],
   ['2026-10-30', falcom + '/archives/248212'],
@@ -19,22 +24,39 @@ function renderHome(locale) {
   const t = locales[locale];
   const gameText = gameCopy[locale];
   const lore = loreCopy[locale];
-  const map = `${pageRoot(locale, '')}assets/zemuria-map.webp`;
+  const assets = `${pageRoot(locale, '')}assets/`;
+  const map = `${assets}zemuria-map.webp`;
+  const regions = arcs.map((arc, i) => {
+    const [region, title, description] = t.arcs[i].map(escapeHtml);
+    return { ...arc, region, title, description };
+  });
   const [storyTitle, storyText, storyLink] = t.story.map(escapeHtml);
   const [guideTitle, guideText, guideLink] = t.guide.map(escapeHtml);
   const [merchTitle, merchText, merchLink, merchExample] = t.merch.map(escapeHtml);
-  const arcCards = t.arcs.map(([region, title, description], i) => `
-      <details class="arc ${arcs[i]}" id="${arcs[i]}">
+  const arcCards = regions.map(({ id, cover, region, title, description }) => `
+      <details class="arc arc-feature ${id}" id="${id}">
         <summary>
-          <span class="arc-region">${escapeHtml(region)}</span>
-          <span class="arc-title">${escapeHtml(title)}</span>
-          <span class="arc-description">${escapeHtml(description)}</span>
+          <img class="arc-art" src="${assets}covers/${cover}.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
+          <span class="arc-region">${region}</span>
+          <span class="arc-title">${title}</span>
         </summary>
+        <p class="arc-description">${description}</p>
         <ul class="arc-games">
-          ${games.filter(game => game.arc === arcs[i]).map(game =>
+          ${games.filter(game => game.arc === id).map(game =>
             `<li><a href="games/${game.id}/">${escapeHtml(game.title[locale])}</a></li>`).join('')}
         </ul>
       </details>`).join('');
+  const mapMarkers = regions.map(({ id, x, y, region }, i) => `
+              <a class="map-marker ${id}" href="#${id}" data-region="${id}" style="--x:${x}%;--y:${y}%"
+                aria-label="${region}" title="${region}"${i === 0 ? ' aria-current="true"' : ''}><span aria-hidden="true"></span></a>`).join('');
+  const regionLinks = regions.map(({ id, region }, i) => `
+            <a href="#${id}" data-region="${id}"${i === 0 ? ' aria-current="true"' : ''}>${region}</a>`).join('');
+  const mapReadouts = regions.map(({ id, cover, region, title, description }, i) => `
+            <article class="atlas-readout ${id}" data-region-panel="${id}"${i ? ' hidden' : ''}>
+              <a class="atlas-readout-art" href="games/${cover}/" aria-label="${title}"><img src="${assets}covers/${cover}.webp" alt="" width="300" height="450" decoding="async"${i ? ' loading="lazy"' : ''}></a>
+              <div class="atlas-region-copy"><p>${region}</p><strong>${title}</strong><p>${description}</p></div>
+              <a class="atlas-readout-link" href="#${id}">${escapeHtml(t.arcOpen)} <span aria-hidden="true">↗</span></a>
+            </article>`).join('');
   const headlines = news.map(([date, url], i) => `
           <li><time datetime="${date}">${date}</time><a href="${url}">${escapeHtml(t.news[i])}</a></li>`).join('');
 
@@ -50,12 +72,20 @@ function renderHome(locale) {
             <a class="button secondary" href="#story">${escapeHtml(t.start)}</a>
           </div>
         </div>
-        <figure class="hero-map">
-          <a class="hero-map-image" href="${map}" aria-label="${escapeHtml(t.mapOpen)}">
-            <img src="${map}" width="1600" height="947" alt="${escapeHtml(t.mapAlt)}" fetchpriority="high">
-          </a>
-          <figcaption><a href="${mapPublication}">${escapeHtml(t.mapSource)}</a></figcaption>
-        </figure>
+        <div class="hero-map" data-atlas>
+          <figure class="atlas-figure">
+            <div class="hero-map-image">
+              <a href="${map}" aria-label="${escapeHtml(t.mapOpen)}"><img src="${map}" width="1600" height="947" alt="${escapeHtml(t.mapAlt)}" fetchpriority="high"></a>${mapMarkers}
+            </div>
+            <figcaption>
+              <a href="${map}">${escapeHtml(t.mapOpen)} <span aria-hidden="true">↗</span></a>
+              <a href="${mapPublication}">${escapeHtml(t.mapSource)}</a>
+            </figcaption>
+          </figure>
+          <nav class="atlas-regions" aria-label="${escapeHtml(t.atlasLabel)}">${regionLinks}</nav>
+          <div class="atlas-readouts">${mapReadouts}</div>
+          <span class="visually-hidden" role="status" data-atlas-status></span>
+        </div>
       </div>
     </section>
     <section id="games" class="wrap section" aria-labelledby="games-title">
@@ -63,8 +93,6 @@ function renderHome(locale) {
         <h2 id="games-title">${escapeHtml(t.arcsHeading)}</h2>
         <a href="games/">${escapeHtml(gameText.allGames)} <span aria-hidden="true">↗</span></a>
       </div>
-      ${renderFeaturedCovers(locale, ['sky-1st', 'zero', 'cold-steel', 'daybreak'])}
-      <p class="section-description">${escapeHtml(t.arcsIntro)}</p>
       <div class="arc-grid">${arcCards}
       </div>
       <p class="source"><a href="${falcom}/kiseki">${escapeHtml(t.official)}</a></p>

@@ -36,15 +36,6 @@ function renderCoverTile(game, locale, link, assets, filterAttributes = '') {
         </li>`;
 }
 
-export function renderFeaturedCovers(locale, ids) {
-  const assets = pageRoot(locale, '') + 'assets/';
-  return `<ul class="game-grid cover-grid featured-covers">${ids.map(id => {
-    const game = games.find(game => game.id === id);
-    return renderCoverTile(game, locale, `games/${game.id}/`, assets);
-  }).join('')}
-      </ul>`;
-}
-
 export function renderCatalog(locale) {
   const t = gameCopy[locale];
   const assets = pageRoot(locale, 'games/') + 'assets/';
