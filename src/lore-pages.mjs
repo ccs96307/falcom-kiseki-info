@@ -3,6 +3,7 @@ import { games } from './games.mjs';
 import { locales } from './locales.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { timeline } from './timeline.mjs';
+import { portraits } from './portraits.mjs';
 import { escapeHtml as esc, languages, renderLayout } from './layout.mjs';
 
 const peopleById = new Map(characters.map(person => [person.id, person]));
@@ -13,6 +14,7 @@ const personLink = (id, locale, home) =>
   `<a href="${home}characters/${id}/">${esc(peopleById.get(id).names[locale])}</a>`;
 
 function yearLabel(year, t) {
+  if (year === null) return t.yearUnknown;
   return t.year.replace('{year}', String(year));
 }
 
@@ -79,7 +81,7 @@ function renderEvent(event, locale, home, { showDate = false } = {}) {
           <div><dt>${esc(t.source)}</dt><dd>${linkedList(event.sources.map(sourceLink))}</dd></div>
         </dl>`;
   const search = [
-    event.year, event.alternateYear ?? '', eventDate(event, locale, t),
+    event.year ?? '', event.alternateYear ?? '', eventDate(event, locale, t),
     '塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria',
     ...Object.values(event.titles), ...event.characters.flatMap(id => personNames(peopleById.get(id))),
   ].join(' ');
@@ -99,7 +101,7 @@ export function renderTimeline(locale) {
   const options = peopleForLocale(characters, locale).map(person => option(person.id, person.names[locale]));
   const years = [...new Set(timeline.map(event => event.year))];
   const groups = years.map(year => `
-    <section class="year-group" id="year-${year}" data-lore-group>
+    <section class="year-group" id="year-${year ?? 'unconfirmed'}" data-lore-group>
       <h2>${esc(yearLabel(year, t))}</h2>
       <ol class="event-list">${timeline.filter(event => event.year === year).map(event => renderEvent(event, locale, '../')).join('')}
       </ol>
@@ -114,7 +116,7 @@ export function renderTimeline(locale) {
 
 export function renderCharacterIndex(locale) {
   const t = loreCopy[locale];
-  const groups = Object.entries(t.groups);
+  const groups = Object.entries(t.groups).filter(([arc]) => characters.some(person => person.arc === arc));
   const options = groups.map(([arc, label]) => option(arc, label));
   const cards = groups.map(([arc, label]) => `
     <section class="game-group ${arc}" id="${arc}" data-lore-group>
@@ -135,11 +137,61 @@ export function renderCharacterIndex(locale) {
   return renderLayout(locale, { route: 'characters/', title: t.characterTitle, description: t.characterIntro, content, script: 'lore.js' });
 }
 
+function officialPortraits(person) {
+  return [...(portraits[person.id] ?? [])].sort((a, b) =>
+    gamesById.get(b.game).date.localeCompare(gamesById.get(a.game).date));
+}
+
+function renderPortraits(records, locale, title) {
+  const t = loreCopy[locale];
+  const tabs = records.map(({ game }, i) => `
+            <button type="button" role="tab" id="art-tab-${game}" aria-controls="art-${game}"
+              aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(gamesById.get(game).title[locale])}</button>`).join('');
+  const figures = records.map(({ game, image, source }, i) => {
+    const gameTitle = gamesById.get(game).title[locale];
+    return `
+          <figure class="portrait-panel" id="art-${game}"${records.length > 1
+            ? ` role="tabpanel" aria-labelledby="art-tab-${game}" tabindex="0"` : ''}${i ? ' hidden' : ''}>
+            <div class="portrait-frame">
+              <img ${i ? 'data-src' : 'src'}="${esc(image)}" alt="${esc(`${title} · ${gameTitle}`)}"
+                referrerpolicy="no-referrer" decoding="async"${i ? '' : ' fetchpriority="high"'}>
+            </div>
+            <figcaption>${esc(t.portraitSource)} · ${sourceLink(source)} · ${gameLink(game, locale, '../../')}</figcaption>
+          </figure>`;
+  }).join('');
+  return `
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">${esc(t.portrait)}</h2>${records.length > 1 ? `
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>${tabs}
+          </div>` : ''}${figures}
+        </section>`;
+}
+
+function renderAppearances(person, records, locale) {
+  const t = loreCopy[locale];
+  const verified = new Map([
+    ...records.map(({ game, source }) => [game, source]),
+    ...(person.appearances ?? []),
+  ]);
+  const related = person.games.filter(game => !verified.has(game));
+  return `${verified.size ? `
+      <section class="panel">
+        <h2>${esc(t.appearances)}</h2>
+        ${linkedList([...verified].map(([game, source]) =>
+          `${gameLink(game, locale, '../../')} <a class="appearance-source" href="${esc(source[1])}" title="${esc(source[0])}">${esc(t.basis)}</a>`))}
+      </section>` : ''}${related.length ? `
+      <section class="panel">
+        <h2>${esc(t.otherGames)}</h2>
+        ${linkedList(related.map(game => gameLink(game, locale, '../../')))}
+      </section>` : ''}`;
+}
+
 export function renderCharacter(locale, person) {
   const t = loreCopy[locale];
   const title = person.names[locale];
   const description = person.summary[locale];
   const entries = timeline.filter(event => event.characters.includes(person.id));
+  const artwork = officialPortraits(person);
   const nameRows = languages.map(lang => {
     const rowSource = person.sources[lang] ?? (lang === 'zh-Hans' ? person.sources['zh-Hant'] : null);
     let status = t.official;
@@ -154,11 +206,14 @@ export function renderCharacter(locale, person) {
           </div>`;
   }).join('');
   const content = `
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">${esc(t.characterTitle)}</a> <span aria-hidden="true">/</span> <a href="../#${person.arc}">${esc(t.groups[person.arc])}</a></p>
-        <h1>${esc(title)}</h1>
-        <p>${esc(description)}</p>
+    <section class="${artwork.length ? `game-cover character-cover ${person.arc}` : 'catalog-intro'}">
+      <div class="wrap${artwork.length ? ' game-cover-inner' : ''}">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">${esc(t.characterTitle)}</a> <span aria-hidden="true">/</span> <a href="../#${person.arc}">${esc(t.groups[person.arc])}</a></p>
+          <h1>${esc(title)}</h1>
+          <p class="cover-description">${esc(description)}</p>${artwork.length ? '' : `
+          <p class="portrait-missing">${esc(t.portraitMissing)}</p>`}
+        </div>${artwork.length ? renderPortraits(artwork, locale, title) : ''}
       </div>
     </section>
     <div class="wrap game-detail">
@@ -167,11 +222,7 @@ export function renderCharacter(locale, person) {
         <dl class="name-list">${nameRows}
         </dl>${(person.variants ?? []).map(([name, lang, source]) => `
         <p class="name-variant">${esc(t.storeVariant)} <strong lang="${lang}">${esc(name)}</strong> · ${sourceLink(source)}</p>`).join('')}
-      </section>
-      <section class="panel">
-        <h2>${esc(t.related)}</h2>
-        ${linkedList(person.games.map(id => gameLink(id, locale, '../../')))}
-      </section>
+      </section>${renderAppearances(person, artwork, locale)}
       <section class="profile-events">
         <h2>${esc(t.events)}</h2>
         <p class="lore-note">${esc(t.spoilerIntro)}</p>
@@ -179,12 +230,17 @@ export function renderCharacter(locale, person) {
         ${entries.length ? `<ol class="event-list">${entries.map(event => renderEvent(event, locale, '../../', { showDate: true })).join('')}</ol>` : `<p>${esc(t.none)}</p>`}
       </section>
     </div>`;
-  return renderLayout(locale, { route: `characters/${person.id}/`, title, description, content });
+  return renderLayout(locale, {
+    route: `characters/${person.id}/`, title, description, content,
+    script: artwork.length > 1 ? 'portraits.js' : undefined,
+  });
 }
 
 export function renderGameLore(locale, id) {
   const t = loreCopy[locale];
-  const people = characters.filter(person => person.games.includes(id));
+  const people = characters.filter(person =>
+    person.games.includes(id) || portraits[person.id]?.some(art => art.game === id) ||
+    person.appearances?.some(([game]) => game === id));
   const events = timeline.filter(event => event.game === id);
   if (!people.length && !events.length) return '';
   return `

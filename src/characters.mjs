@@ -1,3 +1,4 @@
+import { extraCharacters } from './lore-expansion.mjs';
 import { calvardNames, loreSources as s, skyNames, text } from './lore-sources.mjs';
 
 function character(id, arc, names, summary, sources, games, options = {}) {
@@ -18,6 +19,12 @@ const crossbellNames = {
 const classNames = {
   'zh-Hant': s.classSeven, ja: s.classSevenJa, en: s.classSeven,
 };
+
+const skyClassics = [
+  ['sky-fc', ['Falcom · 空の軌跡 FC キャラクター', 'https://www.falcom.co.jp/sorafc_psp/character.html']],
+  ['sky-sc', ['Falcom · 空の軌跡 SC キャラクター', 'https://www.falcom.co.jp/sorasc_psp/character.html']],
+];
+const coldSteel3Cast = ['Falcom · 閃の軌跡 III 登場人物', 'https://www.falcom.co.jp/sen3/chara/'];
 
 export const characters = [
   character('dreichels', 'erebonia',
@@ -43,19 +50,19 @@ export const characters = [
   character('estelle-bright', 'liberl',
     text('艾絲蒂爾・布萊特', '艾丝蒂尔・布莱特', 'エステル・ブライト', 'Estelle Bright'),
     text('利貝爾出身的見習遊擊士，與約書亞一同踏上成為正遊擊士的旅程。', '利贝尔出身的见习游击士，与约书亚一起踏上成为正游击士的旅程。', 'リベール出身の準遊撃士。ヨシュアとともに正遊撃士を目指す。', 'A junior bracer from Liberl who sets out with Joshua to become a full-fledged bracer.'),
-    skyNames('estelle'), ['sky-fc', 'sky-sc', 'sky-1st', 'sky-2nd']),
+    skyNames('estelle'), ['sky-fc', 'sky-sc', 'sky-1st', 'sky-2nd'], { appearances: skyClassics }),
   character('joshua-bright', 'liberl',
     text('約書亞・布萊特', '约书亚・布莱特', 'ヨシュア・ブライト', 'Joshua Bright'),
     text('卡西烏斯的養子，與艾絲蒂爾一起修習成為遊擊士。', '卡西乌斯的养子，与艾丝蒂尔一起修习成为游击士。', 'カシウスの養子。エステルとともに遊撃士を目指す。', 'Cassius’s adopted son, who trains alongside Estelle to become a bracer.'),
-    skyNames('joshua'), ['sky-fc', 'sky-sc', 'sky-1st', 'sky-2nd']),
+    skyNames('joshua'), ['sky-fc', 'sky-sc', 'sky-1st', 'sky-2nd'], { appearances: skyClassics }),
   character('cassius-bright', 'liberl',
     text('卡西烏斯・布萊特', '卡西乌斯・布莱特', 'カシウス・ブライト', 'Cassius Bright'),
     text('資深遊擊士，也是艾絲蒂爾的父親與師父。', '资深游击士，也是艾丝蒂尔的父亲与师父。', 'ベテラン遊撃士。エステルの父であり、師でもある。', 'A veteran bracer and Estelle’s father and mentor.'),
-    skyNames('cassius'), ['sky-fc', 'sky-1st']),
+    skyNames('cassius'), ['sky-fc', 'sky-1st'], { appearances: skyClassics }),
   character('kevin-graham', 'liberl',
     text('凱文・格拉漢', '凯文・格拉汉', 'ケビン・グラハム', 'Kevin Graham'),
     text('七耀教會的神父。與莉絲搭檔執行回收古代遺物的任務。', '七耀教会的神父。与莉丝搭档执行回收古代遗物的任务。', '七耀教会の神父。リースと組み、古代遺物を回収する任務に就く。', 'A priest of the Septian Church who works with Ries to recover an ancient artifact.'),
-    { 'zh-Hant': s.horizonCastZh, ja: s.imperialHistory, en: s.skyThird }, ['sky-3rd', 'horizon']),
+    { 'zh-Hant': s.horizonCastZh, 'zh-Hans': ['云豹娱乐 · 空之轨迹 the 2nd', 'https://www.cloudedleopardent.com/game/sora2/zh-hans/character/kevin.html'], ja: s.imperialHistory, en: s.skyThird }, ['sky-3rd', 'horizon']),
   character('ries-argent', 'liberl',
     text('莉絲', '莉丝', 'リース・アルジェント', 'Ries Argent'),
     text('七耀教會的修女。與凱文前往利貝爾執行任務。', '七耀教会的修女。与凯文前往利贝尔执行任务。', '七耀教会のシスター。ケビンとともに任務でリベールへ向かう。', 'A nun of the Septian Church who accompanies Kevin on a mission to Liberl.'),
@@ -90,7 +97,7 @@ export const characters = [
   character('alisa-reinford', 'erebonia',
     text('亞莉莎・萊恩福爾特', '亚莉莎・莱恩福尔特', 'アリサ・ラインフォルト', 'Alisa Reinford'),
     text('萊恩福爾特集團的千金，托爾茲軍官學院Ⅶ班的學生。', '莱恩福尔特集团的千金，托尔兹军官学院Ⅶ班的学生。', 'ラインフォルトグループの令嬢。トールズ士官学院VII組の生徒。', 'A member of the Reinford family and a student in Class VII at Thors Military Academy.'),
-    classNames, ['cold-steel', 'cold-steel-2', 'cold-steel-3', 'cold-steel-4']),
+    classNames, ['cold-steel', 'cold-steel-2', 'cold-steel-3', 'cold-steel-4'], { appearances: [['cold-steel-3', coldSteel3Cast]] }),
   character('yun-ka-fai', 'erebonia',
     text('雲・卡法伊', '云・卡法伊', 'ユン・カーファイ', 'Yun Ka-fai'),
     text('八葉一刀流的創始者，黎恩的劍術師父。', '八叶一刀流的创始者，黎恩的剑术师父。', '八葉一刀流の開祖で、リィンの剣の師。', 'The founder of Eight Leaves One Blade and Rean’s swordsmanship teacher.'),
@@ -98,7 +105,10 @@ export const characters = [
   character('giliath-osborne', 'erebonia',
     text('吉利亞斯・奧斯本', '吉利亚斯・奥斯本', 'ギリアス・オズボーン', 'Giliath Osborne'),
     text('埃雷波尼亞帝國的宰相，人稱「鐵血宰相」。', '埃雷波尼亚帝国的宰相，人称“铁血宰相”。', '《鉄血宰相》と呼ばれるエレボニア帝国の宰相。', 'The Erebonian leader known as the Blood and Iron Chancellor.'),
-    { 'zh-Hant': s.branchCampusZh, ja: s.imperialHistory, en: ['NIS America · Cold Steel IV — Osborne', 'https://thelegendofheroes.com/tocs4/character/osborne.php'] }, ['cold-steel', 'cold-steel-4']),
+    { 'zh-Hant': s.branchCampusZh, ja: s.imperialHistory, en: ['NIS America · Cold Steel IV — Osborne', 'https://thelegendofheroes.com/tocs4/character/osborne.php'] }, ['cold-steel', 'cold-steel-4'], { appearances: [
+      ['sky-3rd', ['Falcom · 空の軌跡 the 3rd', 'https://www.falcom.co.jp/sora_3rd/character/sub02.html']],
+      ['cold-steel', s.classSevenJa], ['cold-steel-3', coldSteel3Cast],
+    ] }),
   character('samuel-rocksmith', 'calvard',
     text('洛克史密斯', '洛克史密斯', 'ロックスミス', 'Samuel Rocksmith'),
     text('卡爾瓦德共和國第 22 任總統。', '卡尔瓦德共和国第 22 任总统。', 'カルバード共和国第22代大統領。', 'The twenty-second president of the Republic of Calvard.'),
@@ -119,4 +129,5 @@ export const characters = [
     text('艾蕾因・奧克雷爾', '艾蕾因・奥克雷尔', 'エレイン・オークレール', 'Elaine Auclair'),
     text('卡爾瓦德的 A 級遊擊士，自幼就認識范恩。', '卡尔瓦德的 A 级游击士，自幼就认识范恩。', 'カルバードのA級遊撃士。ヴァンとは幼なじみ。', 'An A-rank bracer in Calvard and Van’s childhood friend.'),
     calvardNames('elaine'), ['daybreak', 'daybreak-2', 'horizon']),
+  ...extraCharacters,
 ];

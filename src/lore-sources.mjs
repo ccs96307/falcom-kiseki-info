@@ -42,10 +42,10 @@ export function skyNames(slug) {
   };
 }
 
-export function calvardNames(slug) {
+export function calvardNames(slug, family = 'kuro') {
   return {
-    'zh-Hant': ['雲豹娛樂 · 黎之軌跡', `${cle}/kuro/zh/character/${slug}.html`],
-    ja: ['Falcom · 黎の軌跡', `${falcom}/kuro/character/${slug}.html`],
+    'zh-Hant': ['雲豹娛樂 · 黎之軌跡', `${cle}/${family}/zh/character/${slug}.html`],
+    ja: ['Falcom · 黎の軌跡', `${falcom}/${family}/character/${slug}.html`],
     en: ['NIS America · Trails through Daybreak II', `${nis}/daybreak2/characters/${slug}`],
   };
 }

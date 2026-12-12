@@ -1,3 +1,4 @@
+import { expandedEvents } from './timeline-expansion.mjs';
 import { loreSources as s, text } from './lore-sources.mjs';
 
 function event(id, year, characters, game, sources, titles, summary, options = {}) {
@@ -63,7 +64,7 @@ export const timeline = [
     text('利貝爾第 60 屆女王誕生慶典', '利贝尔第 60 届女王诞生庆典', '第60回女王生誕祭', 'The 60th Queen’s Birthday Festival'),
     text('利貝爾舉辦第 60 屆女王誕生慶典。艾絲蒂爾與約書亞當時身在王都。', '利贝尔举办第 60 届女王诞生庆典。艾丝蒂尔与约书亚当时身在王都。', 'リベールで第60回女王生誕祭が開かれる。エステルとヨシュアは王都にいる。', 'Liberl holds the 60th Queen’s Birthday Festival. Estelle and Joshua are in the royal capital during the festivities.'),
     { spoiler: true }),
-  event('osborne-audience', 1203, ['giliath-osborne', 'alicia-ii'], 'sky-sc',
+  event('osborne-audience', 1203, ['giliath-osborne', 'alicia-ii'], 'sky-3rd',
     [s.imperialHistory],
     text('奧斯本在利貝爾覲見女王', '奥斯本在利贝尔觐见女王', 'オズボーンが女王に謁見', 'Osborne meets the Queen of Liberl'),
     text('帝國宰相奧斯本在利貝爾覲見艾莉西雅二世。', '帝国宰相奥斯本在利贝尔觐见艾莉茜雅二世。', '帝国宰相オズボーンがリベールでアリシアII世に謁見する。', 'Chancellor Osborne has an audience with Queen Alicia II in Liberl.'),
@@ -77,10 +78,10 @@ export const timeline = [
     text('克洛斯貝爾特務支援課成立', '克洛斯贝尔特务支援课成立', 'クロスベルの特務支援課が発足', 'Crossbell establishes the Special Support Section'),
     text('羅伊德、艾莉、緹歐與蘭迪被分派到警察局的新部門。官方序章將這段故事的開端標為 1204 年 1 月。', '罗伊德、艾莉、缇欧与兰迪被分派到警察局的新部门。官方序章将这段故事的开端标为 1204 年 1 月。', 'ロイド、エリィ、ティオ、ランディが警察の新部署に配属される。公式プロローグでは物語の開始を1204年1月としている。', 'Lloyd, Elie, Tio, and Randy are assigned to the new police unit. The official prologue dates the opening of the story to January 1204.'),
     { month: 1 }),
-  event('class-vii-founded', 1204, ['rean-schwarzer', 'alisa-reinford'], 'cold-steel',
-    [s.imperialHistory, s.classSeven],
+  event('class-vii-founded', 1204, ['rean-schwarzer', 'alisa-reinford', 'eliot-craig', 'laura-arseid', 'fie-claussell', 'machias-regnitz', 'emma-millstein', 'jusis-albarea', 'gaius-worzel', 'sara-valestein'], 'cold-steel',
+    [s.imperialHistory, s.classSeven, ['NIS America · Cold Steel I Prologue', 'https://thelegendofheroes.com/tocs4/introduction/digest/sen1_00.php']],
     text('托爾茲軍官學院成立Ⅶ班', '托尔兹军官学院成立Ⅶ班', 'トールズ士官学院にVII組が発足', 'Thors Military Academy forms Class VII'),
-    text('黎恩與亞莉莎加入托爾茲軍官學院新成立的特科班。', '黎恩与亚莉莎加入托尔兹军官学院新成立的特科班。', 'リィンとアリサがトールズ士官学院の新設特科クラスに加わる。', 'Rean and Alisa join the newly formed special class at Thors.')),
+    text('托爾茲軍官學院設立特科Ⅶ班，由莎拉擔任教官。黎恩、亞莉莎、艾略特、勞拉與菲均為首批學生。', '托尔兹军官学院设立特科Ⅶ班，由莎拉担任教官。黎恩、亚莉莎、艾略特、劳拉与菲均为首批学生。', 'トールズ士官学院が特科クラスVII組を新設し、サラが担任に就く。リィン、アリサ、エリオット、ラウラ、フィーらが当初の生徒となる。', 'Thors creates Class VII with Sara as its instructor. Rean, Alisa, Elliot, Laura, and Fie are among its first students.')),
   event('erebonian-civil-war', 1204, ['rean-schwarzer'], 'cold-steel-2',
     [s.republicHistory, s.republicHistoryZh, s.classSeven],
     text('埃雷波尼亞內戰爆發', '埃雷波尼亚内战爆发', 'エレボニアで内戦が勃発', 'The Erebonian Civil War breaks out'),
@@ -117,4 +118,6 @@ export const timeline = [
     [s.daybreak2Story, s.daybreak2StoryEn, ['NIS America · Daybreak II — Elaine', 'https://thelegendofheroes.com/daybreak2/characters/elaine']],
     text('范恩著手調查首都的新案件', '范恩着手调查首都的新案件', 'ヴァンが首都の新たな事件を調査', 'Van begins a new investigation in the capital'),
     text('首都發生涉及中央情報省的命案。艾蕾因收到事件報告，范恩也開始調查。', '首都发生涉及中央情报省的命案。艾蕾因收到事件报告，范恩也开始调查。', '首都で中央情報省が関わる殺人事件が発生する。エレインが報告を受け、ヴァンも調査を始める。', 'A murder case in the capital involves the Central Intelligence Department. Elaine receives a report of the incident, and Van begins investigating.')),
-];
+  ...expandedEvents(event),
+].sort((left, right) => (left.year ?? Infinity) - (right.year ?? Infinity) ||
+  (left.month ?? 13) - (right.month ?? 13));

@@ -17,7 +17,9 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 作品封面使用發行商提供的 Steam 圖像、官方預告縮圖或新聞稿宣傳圖。圖片來源記錄於 `src/game-covers.mjs`，每個有圖像的作品頁都連到原來源。尚未公布專屬主視覺的條目會顯示公告連結。
 
-年譜與角色分別位於各語言的 `timeline/`、`characters/`（個人檔案為 `characters/<id>/`）。事件、角色及引文來源分別維護在 `src/timeline.mjs`、`src/characters.mjs` 及 `src/lore-sources.mjs`。事件使用世界觀中的七耀曆，記錄來源能直接證實的年或月份。不同語系的年份若有出入，須保留原記載與對照來源。同一角色沿用固定 ID，簡體字轉寫、暫譯與官方表記在頁面各自標明。
+年譜與角色分別位於各語言的 `timeline/`、`characters/`（個人檔案為 `characters/<id>/`）。事件、角色及引文來源分別維護在 `src/timeline.mjs`、`src/characters.mjs` 及 `src/lore-sources.mjs`。事件使用世界觀中的七耀曆，記錄來源能直接證實的年或月份。不同語系的年份若有出入，須保留原記載與對照來源。同一角色沿用固定 ID，簡體字轉寫、暫譯與官方表記在頁面各自標明。 無法從來源確認年份時，事件列為「年份待核」。
+
+角色立繪按作品管理於 `src/portraits.mjs`，依作品首發日期由新到舊排列，並連回各自的官方角色頁。確認登場的作品個別列出佐證，背景設定提及的作品會另外標示。各篇章擴充資料維護在 `src/lore-expansion.mjs` 與 `src/timeline-expansion.mjs`。
 
 ## GitHub Pages
 

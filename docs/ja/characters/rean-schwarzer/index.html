@@ -30,11 +30,63 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">人物索引</a> <span aria-hidden="true">/</span> <a href="../#erebonia">エレボニア編</a></p>
-        <h1>リィン・シュバルツァー</h1>
-        <p>シュバルツァー男爵家の養子。八葉一刀流を学び、トールズ士官学院に入学する。</p>
+    <section class="game-cover character-cover erebonia">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">人物索引</a> <span aria-hidden="true">/</span> <a href="../#erebonia">エレボニア編</a></p>
+          <h1>リィン・シュバルツァー</h1>
+          <p class="cover-description">シュバルツァー男爵家の養子。八葉一刀流を学び、トールズ士官学院に入学する。</p>
+        </div>
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">公式立ち絵</h2>
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>
+            <button type="button" role="tab" id="art-tab-horizon" aria-controls="art-horizon"
+              aria-selected="true" tabindex="0">界の軌跡 — Farewell, O Zemuria</button>
+            <button type="button" role="tab" id="art-tab-reverie" aria-controls="art-reverie"
+              aria-selected="false" tabindex="-1">創の軌跡</button>
+            <button type="button" role="tab" id="art-tab-cold-steel-4" aria-controls="art-cold-steel-4"
+              aria-selected="false" tabindex="-1">閃の軌跡 IV — THE END OF SAGA</button>
+            <button type="button" role="tab" id="art-tab-cold-steel-3" aria-controls="art-cold-steel-3"
+              aria-selected="false" tabindex="-1">閃の軌跡 III</button>
+            <button type="button" role="tab" id="art-tab-cold-steel" aria-controls="art-cold-steel"
+              aria-selected="false" tabindex="-1">閃の軌跡</button>
+          </div>
+          <figure class="portrait-panel" id="art-horizon" role="tabpanel" aria-labelledby="art-tab-horizon" tabindex="0">
+            <div class="portrait-frame">
+              <img src="https://www.cloudedleopardent.com/game/kai/zh/assets/character/single/illust/rean.webp" alt="リィン・シュバルツァー · 界の軌跡 — Farewell, O Zemuria"
+                referrerpolicy="no-referrer" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/kai/zh/character/rean.html">Clouded Leopard Entertainment</a> · <a href="../../games/horizon/">界の軌跡 — Farewell, O Zemuria</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-reverie" role="tabpanel" aria-labelledby="art-tab-reverie" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/hajimari/zh/assets/story/erebonia/chr/visual/rean.png" alt="リィン・シュバルツァー · 創の軌跡"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/hajimari/zh/story/erebonia.html">Clouded Leopard Entertainment</a> · <a href="../../games/reverie/">創の軌跡</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-cold-steel-4" role="tabpanel" aria-labelledby="art-tab-cold-steel-4" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://thelegendofheroes.com/tocs4/assets/character/detail/visual/rean.png" alt="リィン・シュバルツァー · 閃の軌跡 IV — THE END OF SAGA"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://thelegendofheroes.com/tocs4/character/rean.php">NIS America</a> · <a href="../../games/cold-steel-4/">閃の軌跡 IV — THE END OF SAGA</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-cold-steel-3" role="tabpanel" aria-labelledby="art-tab-cold-steel-3" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/images/character/chara3-01.png" alt="リィン・シュバルツァー · 閃の軌跡 III"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/#character">Clouded Leopard Entertainment</a> · <a href="../../games/cold-steel-3/">閃の軌跡 III</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-cold-steel" role="tabpanel" aria-labelledby="art-tab-cold-steel" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/images/character/chara01.png" alt="リィン・シュバルツァー · 閃の軌跡"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/#character">Clouded Leopard Entertainment</a> · <a href="../../games/cold-steel/">閃の軌跡</a></figcaption>
+          </figure>
+        </section>
       </div>
     </section>
     <div class="wrap game-detail">
@@ -69,8 +121,12 @@
         <p class="name-variant">公式ストア紹介文での別表記 <strong lang="zh-Hans">雷恩・施瓦泽</strong> · <a href="https://store.steampowered.com/app/1198090/?l=schinese">NIS America · Steam Trails of Cold Steel IV</a></p>
       </section>
       <section class="panel">
-        <h2>関連作品</h2>
-        <ul class="lore-links"><li><a href="../../games/cold-steel/">閃の軌跡</a></li><li><a href="../../games/cold-steel-2/">閃の軌跡 II</a></li><li><a href="../../games/cold-steel-3/">閃の軌跡 III</a></li><li><a href="../../games/cold-steel-4/">閃の軌跡 IV — THE END OF SAGA</a></li><li><a href="../../games/reverie/">創の軌跡</a></li></ul>
+        <h2>出典を確認した登場作品</h2>
+        <ul class="lore-links"><li><a href="../../games/horizon/">界の軌跡 — Farewell, O Zemuria</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/kai/zh/character/rean.html" title="Clouded Leopard Entertainment">出典を確認</a></li><li><a href="../../games/reverie/">創の軌跡</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/hajimari/zh/story/erebonia.html" title="Clouded Leopard Entertainment">出典を確認</a></li><li><a href="../../games/cold-steel-4/">閃の軌跡 IV — THE END OF SAGA</a> <a class="appearance-source" href="https://thelegendofheroes.com/tocs4/character/rean.php" title="NIS America">出典を確認</a></li><li><a href="../../games/cold-steel-3/">閃の軌跡 III</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/#character" title="Clouded Leopard Entertainment">出典を確認</a></li><li><a href="../../games/cold-steel/">閃の軌跡</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/#character" title="Clouded Leopard Entertainment">出典を確認</a></li></ul>
+      </section>
+      <section class="panel">
+        <h2>その他の関連作品</h2>
+        <ul class="lore-links"><li><a href="../../games/cold-steel-2/">閃の軌跡 II</a></li></ul>
       </section>
       <section class="profile-events">
         <h2>人物年表</h2>
@@ -88,15 +144,43 @@
           <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen/world/zemlya.html">Falcom · 閃の軌跡 年表</a></li></ul></dd></div>
         </dl>
       </li>
-      <li class="panel lore-event" id="class-vii-founded" data-lore-item data-search="1204  七耀暦1204年 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 托爾茲軍官學院成立Ⅶ班 托尔兹军官学院成立Ⅶ班 トールズ士官学院にVII組が発足 Thors Military Academy forms Class VII 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽 亞莉莎・萊恩福爾特 亚莉莎・莱恩福尔特 アリサ・ラインフォルト Alisa Reinford"
-          data-facet="rean-schwarzer|alisa-reinford">
+      <li class="panel lore-event" id="heimdallr-summer-field-study" data-lore-item data-search="1204  七耀暦1204年 7月 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 海姆達爾夏至祭與實習 海姆达尔夏至祭与实习 帝都ヘイムダルの夏至祭と特別実習 The Heimdallr Summer Festival and field study 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽 勞拉・S・亞爾賽德 劳拉・S・亚尔赛德 ラウラ・S・アルゼイド Laura S. Arseid 菲・克勞賽爾 菲・克劳赛尔 フィー・クラウゼル Fie Claussell 艾爾芬・萊澤・亞諾爾 艾尔芬・莱泽・亚诺尔 アルフィン・ライゼ・アルノール Alfin Reise Arnor"
+          data-facet="rean-schwarzer|laura-arseid|fie-claussell|alfin-reise-arnor">
+        <p class="event-date">七耀暦1204年 7月</p>
+        <details class="event-spoiler">
+          <summary>ネタバレを表示</summary>
+        <h3>帝都ヘイムダルの夏至祭と特別実習</h3>
+        <p>Ⅶ組が帝都で特別実習を行う。ラウラとフィーの関係に変化が生まれ、夏至祭中には皇女アルフィンが誘拐される。</p>
+        <dl class="event-meta">
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li><li><a href="../../characters/laura-arseid/">ラウラ・S・アルゼイド</a></li><li><a href="../../characters/fie-claussell/">フィー・クラウゼル</a></li><li><a href="../../characters/alfin-reise-arnor/">アルフィン・ライゼ・アルノール</a></li></ul></dd></div>
+          <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/cold-steel/">閃の軌跡</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen/world/zemlya.html">Falcom · 閃の軌跡 年表</a></li><li><a href="https://thelegendofheroes.com/tocs4/introduction/digest/sen1_04.php">NIS America · Cold Steel I, Chapter 4 (July)</a></li></ul></dd></div>
+        </dl>
+        </details>
+      </li>
+      <li class="panel lore-event" id="crow-assists-rean-at-thors" data-lore-item data-search="1204  七耀暦1204年 7月 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 庫洛在托爾茲協助黎恩 库洛在托尔兹协助黎恩 トールズでクロウがリィンを助ける Crow comes to Rean’s aid at Thors 克洛・安布斯特 克洛・安布斯特 クロウ・アームブラスト Crow Armbrust 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽"
+          data-facet="crow-armbrust|rean-schwarzer">
+        <p class="event-date">七耀暦1204年 7月</p>
+        <details class="event-spoiler">
+          <summary>ネタバレを表示</summary>
+        <h3>トールズでクロウがリィンを助ける</h3>
+        <p>妹の危機を目にしたリィンが力の制御を一時失う。クロウが助けに入り、負傷者は出なかった。</p>
+        <dl class="event-meta">
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/crow-armbrust/">クロウ・アームブラスト</a></li><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li></ul></dd></div>
+          <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/cold-steel/">閃の軌跡</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen/world/zemlya.html">Falcom · 閃の軌跡 年表</a></li><li><a href="https://thelegendofheroes.com/tocs4/introduction/digest/sen1_04.php">NIS America · Cold Steel I, Chapter 4 (July)</a></li></ul></dd></div>
+        </dl>
+        </details>
+      </li>
+      <li class="panel lore-event" id="class-vii-founded" data-lore-item data-search="1204  七耀暦1204年 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 托爾茲軍官學院成立Ⅶ班 托尔兹军官学院成立Ⅶ班 トールズ士官学院にVII組が発足 Thors Military Academy forms Class VII 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽 亞莉莎・萊恩福爾特 亚莉莎・莱恩福尔特 アリサ・ラインフォルト Alisa Reinford 艾略特・克雷格 艾略特・克雷格 エリオット・クレイグ Elliot Craig Eliot Craig 勞拉・S・亞爾賽德 劳拉・S・亚尔赛德 ラウラ・S・アルゼイド Laura S. Arseid 菲・克勞賽爾 菲・克劳赛尔 フィー・クラウゼル Fie Claussell 馬奇亞斯・雷格尼茲 马奇亚斯・雷格尼兹 マキアス・レーグニッツ Machias Regnitz 艾瑪・米爾斯汀 艾玛・米尔斯汀 エマ・ミルスティン Emma Millstein 尤西斯・艾爾巴雷亞 尤西斯・艾尔巴雷亚 ユーシス・アルバレア Jusis Albarea 蓋烏斯・沃澤爾 盖乌斯・沃泽尔 ガイウス・ウォーゼル Gaius Worzel 莎拉・巴雷斯坦 莎拉・巴雷斯坦 サラ・バレスタイン Sara Valestein"
+          data-facet="rean-schwarzer|alisa-reinford|eliot-craig|laura-arseid|fie-claussell|machias-regnitz|emma-millstein|jusis-albarea|gaius-worzel|sara-valestein">
         <p class="event-date">七耀暦1204年</p>
         <h3>トールズ士官学院にVII組が発足</h3>
-        <p>リィンとアリサがトールズ士官学院の新設特科クラスに加わる。</p>
+        <p>トールズ士官学院が特科クラスVII組を新設し、サラが担任に就く。リィン、アリサ、エリオット、ラウラ、フィーらが当初の生徒となる。</p>
         <dl class="event-meta">
-          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li><li><a href="../../characters/alisa-reinford/">アリサ・ラインフォルト</a></li></ul></dd></div>
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li><li><a href="../../characters/alisa-reinford/">アリサ・ラインフォルト</a></li><li><a href="../../characters/eliot-craig/">エリオット・クレイグ</a></li><li><a href="../../characters/laura-arseid/">ラウラ・S・アルゼイド</a></li><li><a href="../../characters/fie-claussell/">フィー・クラウゼル</a></li><li><a href="../../characters/machias-regnitz/">マキアス・レーグニッツ</a></li><li><a href="../../characters/emma-millstein/">エマ・ミルスティン</a></li><li><a href="../../characters/jusis-albarea/">ユーシス・アルバレア</a></li><li><a href="../../characters/gaius-worzel/">ガイウス・ウォーゼル</a></li><li><a href="../../characters/sara-valestein/">サラ・バレスタイン</a></li></ul></dd></div>
           <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/cold-steel/">閃の軌跡</a></li></ul></dd></div>
-          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen/world/zemlya.html">Falcom · 閃の軌跡 年表</a></li><li><a href="https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/">雲豹娛樂 · 閃之軌跡 I・II：改</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen/world/zemlya.html">Falcom · 閃の軌跡 年表</a></li><li><a href="https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/">雲豹娛樂 · 閃之軌跡 I・II：改</a></li><li><a href="https://thelegendofheroes.com/tocs4/introduction/digest/sen1_00.php">NIS America · Cold Steel I Prologue</a></li></ul></dd></div>
         </dl>
       </li>
       <li class="panel lore-event" id="erebonian-civil-war" data-lore-item data-search="1204  七耀暦1204年 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 埃雷波尼亞內戰爆發 埃雷波尼亚内战爆发 エレボニアで内戦が勃発 The Erebonian Civil War breaks out 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽"
@@ -126,6 +210,39 @@
           <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen4/introduction/digest/sen3_00.html">Falcom · 閃の軌跡 III 序章回顧</a></li><li><a href="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/">雲豹娛樂 · 閃之軌跡 III・IV（含劇透）</a></li></ul></dd></div>
         </dl>
         </details>
+      </li>
+      <li class="panel lore-event" id="new-class-vii" data-lore-item data-search="1206  七耀暦1206年 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 第二分校成立新Ⅶ班 第二分校成立新Ⅶ班 第II分校に新VII組が発足 New Class VII is formed at the branch campus 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽 悠娜・克勞弗德 悠娜・克劳弗德 ユウナ・クロフォード Juna Crawford 悠娜・克勞福 悠娜・克劳福 庫爾特・范德爾 库尔特・范德尔 クルト・ヴァンダール Kurt Vander 亞爾緹娜・奧萊恩 亚尔缇娜・奥莱恩 アルティナ・オライオン Altina Orion"
+          data-facet="rean-schwarzer|juna-crawford|kurt-vander|altina-orion">
+        <p class="event-date">七耀暦1206年</p>
+        <h3>第II分校に新VII組が発足</h3>
+        <p>リィンが新VII組の教官となり、ユウナ、クルト、アルティナが当初の生徒となる。</p>
+        <dl class="event-meta">
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li><li><a href="../../characters/juna-crawford/">ユウナ・クロフォード</a></li><li><a href="../../characters/kurt-vander/">クルト・ヴァンダール</a></li><li><a href="../../characters/altina-orion/">アルティナ・オライオン</a></li></ul></dd></div>
+          <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/cold-steel-3/">閃の軌跡 III</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen4/introduction/digest/sen3_00.html">Falcom · 閃の軌跡 III 序章回顧</a></li><li><a href="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/">雲豹娛樂 · 閃之軌跡 III・IV（含劇透）</a></li><li><a href="https://thelegendofheroes.com/tocs4/introduction/digest/sen3_00.php">NIS America · Cold Steel IV, Cold Steel III Prologue</a></li></ul></dd></div>
+        </dl>
+      </li>
+      <li class="panel lore-event" id="new-class-vii-transfers" data-lore-item data-search="1206  七耀暦1206年 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 妙婕與亞修轉入新Ⅶ班 妙婕与亚修转入新Ⅶ班 ミュゼとアッシュが新VII組へ移籍 Musse and Ash transfer to New Class VII 妙婕・伊格瑞特 妙婕・伊格瑞特 ミュゼ・イーグレット Musse Egret 妙婕・伊格瑞 亞修・卡拜德 亚修・卡拜德 アッシュ・カーバイド Ash Carbide 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽"
+          data-facet="musse-egret|ash-carbide|rean-schwarzer">
+        <p class="event-date">七耀暦1206年</p>
+        <h3>ミュゼとアッシュが新VII組へ移籍</h3>
+        <p>IX組のミュゼとVIII組のアッシュが、リィンの担当する新VII組に移籍する。</p>
+        <dl class="event-meta">
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/musse-egret/">ミュゼ・イーグレット</a></li><li><a href="../../characters/ash-carbide/">アッシュ・カーバイド</a></li><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li></ul></dd></div>
+          <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/cold-steel-3/">閃の軌跡 III</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/sen4/introduction/digest/sen3_00.html">Falcom · 閃の軌跡 III 序章回顧</a></li><li><a href="https://www.cloudedleopardent.com/game/sen3sen4/nspc/zh/">雲豹娛樂 · 閃之軌跡 III・IV（含劇透）</a></li><li><a href="https://www.falcom.co.jp/sen4/introduction/digest/sen3_03.html">Falcom · 閃の軌跡 III 第3章回顧</a></li></ul></dd></div>
+        </dl>
+      </li>
+      <li class="panel lore-event" id="shizuna-reencounters-rean" data-lore-item data-search="  年次未確認 塞姆利亞 賽姆利亞 塞姆利亚 赛姆利亚 ゼムリア Zemuria 靜名與黎恩在共和國重逢 静名与黎恩在共和国重逢 シズナとリィンが共和国で再会 Shizuna encounters Rean again in Calvard 靜名・雷姆・御摺木 静名・雷姆・御摺木 シズナ・レム・ミスルギ Shizuna Rem Misurugi 黎恩・舒華澤 黎恩・舒华泽 リィン・シュバルツァー Rean Schwarzer 雷恩・施瓦泽"
+          data-facet="shizuna-rem-misurugi|rean-schwarzer">
+        <p class="event-date">年次未確認</p>
+        <h3>シズナとリィンが共和国で再会</h3>
+        <p>大統領府との契約で行動するシズナが、共和国でリィンと再会する。</p>
+        <dl class="event-meta">
+          <div><dt>関連人物</dt><dd><ul class="lore-links"><li><a href="../../characters/shizuna-rem-misurugi/">シズナ・レム・ミスルギ</a></li><li><a href="../../characters/rean-schwarzer/">リィン・シュバルツァー</a></li></ul></dd></div>
+          <div><dt>関連作品</dt><dd><ul class="lore-links"><li><a href="../../games/horizon/">界の軌跡 — Farewell, O Zemuria</a></li></ul></dd></div>
+          <div><dt>出来事の出典</dt><dd><ul class="lore-links"><li><a href="https://www.falcom.co.jp/kai/story/">Falcom · 界の軌跡 ストーリー</a></li><li><a href="https://www.falcom.co.jp/kai/character/shizuna.html">Falcom · 界の軌跡 キャラクター</a></li></ul></dd></div>
+        </dl>
       </li></ol>
       </section>
     </div>
@@ -137,5 +254,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js" defer></script>
+  <script src="../../../assets/portraits.js" defer></script>
 </body>
 </html>
