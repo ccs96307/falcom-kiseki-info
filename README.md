@@ -13,6 +13,8 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 本機預覽位於 [http://127.0.0.1:8080/](http://127.0.0.1:8080/)。繁中為根目錄，其餘語言位於 `zh-hans/`、`ja/`、`en/`。
 
+各語言下的 `games/` 是作品總覽，`games/<id>/` 是同一筆作品的四語詳情頁。作品、版本及來源維護在 `src/games.mjs`。版本資料以各地區發行商公告為準，作品標題的網站翻譯與遊戲本身的支援語言各自記錄。
+
 ## GitHub Pages
 
 [GitHub Pages](https://github.com/ccs96307/falcom-kiseki-info/settings/pages) 從 `gh-pages` 根目錄發布。網站網址為 [ccs96307.github.io/falcom-kiseki-info](https://ccs96307.github.io/falcom-kiseki-info/)。

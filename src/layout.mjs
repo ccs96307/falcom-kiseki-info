@@ -1,0 +1,72 @@
+import { locales } from './locales.mjs';
+
+const siteUrl = 'https://ccs96307.github.io/falcom-kiseki-info/';
+const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
+const sections = ['games', 'story', 'guides', 'news', 'merch'];
+const defaultLocale = 'zh-Hant';
+const paths = { 'zh-Hant': '', 'zh-Hans': 'zh-hans/', ja: 'ja/', en: 'en/' };
+export const languages = Object.keys(locales);
+
+export function pagePath(locale, route = '') {
+  return paths[locale] + route;
+}
+
+export function escapeHtml(value) {
+  return value.replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[char]);
+}
+
+export function renderLayout(locale, { route = '', title, description, content, script }) {
+  const t = locales[locale];
+  const path = pagePath(locale, route);
+  const depth = path.split('/').filter(Boolean).length;
+  const root = depth ? '../'.repeat(depth) : './';
+  const home = root + paths[locale];
+  const mark = '<span class="mark" aria-hidden="true">✦</span>';
+  const languageLinks = languages.map(lang => `
+        <a href="${root + pagePath(lang, route)}" lang="${lang}" hreflang="${lang}"${lang === locale ? ' aria-current="page"' : ''}>${escapeHtml(locales[lang].language)}</a>`).join('');
+  const alternateLinks = [...languages, 'x-default'].map(lang =>
+    `<link rel="alternate" hreflang="${lang}" href="${siteUrl + pagePath(lang === 'x-default' ? defaultLocale : lang, route)}">`).join('\n  ');
+  const nav = sections.map((section, i) => {
+    const active = i === 0 && route === 'games/' ? ' aria-current="page"' : '';
+    const href = i === 0 ? home + 'games/' : (route ? home : '') + '#' + section;
+    return `<a href="${href}"${active}>${escapeHtml(t.nav[i])}</a>`;
+  }).join('');
+
+  return `<!doctype html>
+<html lang="${locale}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="${escapeHtml(description)}">
+  <meta name="theme-color" content="#0b1522">
+  <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
+  <link rel="canonical" href="${siteUrl + path}">
+  ${alternateLinks}
+  <link rel="stylesheet" href="${root}assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">${escapeHtml(t.skip)}</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="${home}">${mark}<span>${escapeHtml(t.site)}</span></a>
+      <nav class="sections" aria-label="${escapeHtml(t.site)}">${nav}</nav>
+      <nav class="languages" aria-label="${escapeHtml(t.languageLabel)}">${languageLinks}
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+${content}
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
+      <a href="${repository}">GitHub</a>
+    </div>
+  </footer>
+  <script src="${root}assets/site.js" defer></script>${script ? `\n  <script src="${root}assets/${script}" defer></script>` : ''}
+</body>
+</html>
+`;
+}

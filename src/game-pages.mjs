@@ -1,0 +1,127 @@
+import { gameCopy } from './game-copy.mjs';
+import { editions, gameGroups, gameReferences, games } from './games.mjs';
+import { escapeHtml as esc, renderLayout } from './layout.mjs';
+
+const allPlatforms = [...new Set(games.flatMap(game => game.platforms))].sort();
+
+function dateLabel(date, t) {
+  return date ? `<time datetime="${date}">${date}</time>` : esc(t.undated);
+}
+
+function option(value, label) {
+  return `<option value="${esc(value)}">${esc(label)}</option>`;
+}
+
+export function renderCatalog(locale) {
+  const t = gameCopy[locale];
+  const groups = gameGroups.map((arc, i) => `
+    <section id="${arc}" class="game-group ${arc}" data-game-group>
+      <h2>${esc(t.groups[i])}</h2>
+      <ul class="game-grid">${games.filter(game => game.arc === arc).map(game => `
+        <li class="game-card" data-game data-titles="${esc(Object.values(game.title).join(' '))}"
+            data-arc="${arc}" data-type="${game.type}" data-platforms="${esc(game.platforms.join('|'))}">
+          <a href="${game.id}/">
+            <span class="game-meta">${esc(t.types[game.type])} · ${dateLabel(game.date, t)}</span>
+            <strong>${esc(game.title[locale])}</strong>
+            <span class="game-platforms">${esc(game.platforms.join(' · '))}</span>
+          </a>
+        </li>`).join('')}
+      </ul>
+    </section>`).join('');
+  const content = `
+    <section class="catalog-intro">
+      <div class="wrap">
+        <h1>${esc(t.heading)}</h1>
+        <p>${esc(t.intro)}</p>
+      </div>
+    </section>
+    <div class="wrap catalog">
+      <form class="filters" role="search" data-game-filters hidden>
+        <label class="filter-search">${esc(t.search)}
+          <input type="search" name="query">
+        </label>
+        <label>${esc(t.arc)}
+          <select name="arc">
+            ${option('', t.all)}${gameGroups.map((arc, i) => option(arc, t.groups[i])).join('')}
+          </select>
+        </label>
+        <label>${esc(t.type)}
+          <select name="type">
+            ${option('', t.all)}${Object.entries(t.types).map(([type, label]) => option(type, label)).join('')}
+          </select>
+        </label>
+        <label>${esc(t.platform)}
+          <select name="platform">
+            ${option('', t.all)}${allPlatforms.map(platform => option(platform, platform)).join('')}
+          </select>
+        </label>
+        <button type="reset" class="button secondary">${esc(t.clear)}</button>
+      </form>
+      <p class="game-count" role="status" data-game-count data-format="${esc(t.count)}" hidden></p>
+      <p class="panel" data-game-empty hidden>${esc(t.empty)}</p>${groups}
+    </div>`;
+  return renderLayout(locale, {
+    route: 'games/', title: t.heading, description: t.intro, content, script: 'games.js',
+  });
+}
+
+function renderEditions(locale, t, entries) {
+  const names = new Intl.DisplayNames(locale, { type: 'language' });
+  const rows = entries.map(edition => `
+          <tr>
+            <th scope="row"><a href="${esc(edition.url)}">${esc(edition.label[locale])}</a></th>
+            <td>${esc(t[edition.region])}</td>
+            <td>${dateLabel(edition.date, t)}</td>
+            <td>${esc(edition.platforms.join(' · '))}</td>
+            <td>${esc(edition.languages.map(code => names.of(code)).join(' · '))}</td>
+          </tr>`).join('');
+  return `
+      <section class="panel" aria-labelledby="editions-title">
+        <h2 id="editions-title">${esc(t.editions)}</h2>
+        <div class="edition-table" tabindex="0" role="region" aria-labelledby="editions-title">
+          <table>
+            <thead><tr>
+              ${[t.edition, t.region, t.editionDate, t.editionPlatform, t.languages].map(label => `<th scope="col">${esc(label)}</th>`).join('')}
+            </tr></thead>
+            <tbody>${rows}
+            </tbody>
+          </table>
+        </div>
+      </section>`;
+}
+
+export function renderGame(locale, game) {
+  const t = gameCopy[locale];
+  const title = game.title[locale];
+  const description = game.summary[locale];
+  const entries = editions[game.id] ?? [];
+  const related = games.filter(other => other.id === game.relation || other.relation === game.id);
+  const content = `
+    <section class="catalog-intro ${game.arc}">
+      <div class="wrap">
+        <p class="breadcrumbs"><a href="../">${esc(t.heading)}</a> <span aria-hidden="true">/</span>
+          <a href="../#${game.arc}">${esc(t.groups[gameGroups.indexOf(game.arc)])}</a></p>
+        <h1>${esc(title)}</h1>
+        <p>${esc(description)}</p>
+      </div>
+    </section>
+    <div class="wrap game-detail">
+      <dl class="game-facts">
+        <div><dt>${esc(t.type)}</dt><dd>${esc(t.types[game.type])}</dd></div>
+        <div><dt>${esc(t.date)}</dt><dd>${dateLabel(game.date, t)}</dd></div>
+        <div><dt>${esc(t.platform)}</dt><dd>${esc(game.platforms.join(' · ') || t.undated)}</dd></div>
+      </dl>${entries.length ? renderEditions(locale, t, entries) : ''}${related.length ? `
+      <section class="panel">
+        <h2>${esc(t.related)}</h2>
+        <ul class="detail-links">${related.map(other => `<li><a href="../${other.id}/">${esc(other.title[locale])}</a></li>`).join('')}</ul>
+      </section>` : ''}
+      <section class="panel">
+        <h2>${esc(t.sources)}</h2>
+        <ul class="detail-links">
+          <li><a href="${esc(game.source)}">${esc(t.primary)}</a></li>
+          ${Object.entries(gameReferences).map(([name, url]) => `<li><a href="${url}">${esc(t[name])}</a></li>`).join('')}
+        </ul>
+      </section>
+    </div>`;
+  return renderLayout(locale, { route: `games/${game.id}/`, title, description, content });
+}

@@ -6,7 +6,7 @@ function revealArc() {
 window.addEventListener('hashchange', revealArc);
 revealArc();
 
-document.querySelector('[data-open-arc]').addEventListener('click', () => {
+document.querySelector('[data-open-arc]')?.addEventListener('click', () => {
   document.getElementById('liberl').open = true;
 });
 
