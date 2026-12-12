@@ -1,15 +1,3 @@
-function revealArc(hash) {
-  const target = document.getElementById(hash.slice(1));
-  if (target instanceof HTMLDetailsElement) target.open = true;
-}
-
-window.addEventListener('hashchange', () => revealArc(location.hash));
-revealArc(location.hash);
-
-document.querySelectorAll('[data-open-arc], .atlas-readout-link').forEach(link => {
-  link.addEventListener('click', () => revealArc(link.hash));
-});
-
 document.querySelectorAll('.languages a').forEach(link => {
   link.addEventListener('click', () => {
     link.search = location.search;
@@ -31,7 +19,7 @@ if (atlas) {
       else link.removeAttribute('aria-current');
     }
     for (const panel of regionPanels) panel.hidden = panel !== active;
-    if (announce) status.textContent = active.querySelector('.atlas-region-copy p').textContent;
+    if (announce) status.textContent = active.querySelector('p').textContent;
   }
 
   for (const link of regionLinks) {
@@ -43,6 +31,53 @@ if (atlas) {
   }
   selectRegion(location.hash.slice(1));
   window.addEventListener('hashchange', () => selectRegion(location.hash.slice(1)));
+}
+
+const wikiSearch = document.querySelector('[data-wiki-search]');
+if (wikiSearch) {
+  const form = wikiSearch.querySelector('form');
+  const input = form.elements.q;
+  const status = wikiSearch.querySelector('[role="status"]');
+  const results = wikiSearch.querySelector('.wiki-search-results');
+  const normalize = value => value.normalize('NFKC').toLocaleLowerCase().replace(/[・·.]/gu, '').trim();
+  const records = JSON.parse(wikiSearch.querySelector('script').textContent).map(record => ({
+    ...record,
+    title: normalize(record.label),
+    normalizedTerms: record.terms.map(normalize),
+  }));
+
+  function findEntries() {
+    const query = normalize(input.value);
+    const tokens = query.split(/\s+/u);
+    const matches = query ? records.filter(record =>
+      tokens.every(token => record.normalizedTerms.some(term => term.includes(token)))) : [];
+    const score = record => record.title === query ? 2 : Number(record.title.startsWith(query));
+    matches.sort((a, b) => score(b) - score(a));
+    const visible = matches.slice(0, 8).map(record => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      const category = document.createElement('span');
+      link.href = record.href;
+      link.textContent = record.label;
+      category.textContent = record.category;
+      link.append(category);
+      item.append(link);
+      return item;
+    });
+    results.replaceChildren(...visible);
+    results.hidden = !visible.length;
+    status.textContent = query ? matches.length
+      ? status.dataset.count.replace('{shown}', visible.length).replace('{total}', matches.length)
+      : status.dataset.empty : '';
+  }
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    findEntries();
+    results.querySelector('a')?.focus();
+  });
+  input.addEventListener('input', findEntries);
+  wikiSearch.hidden = false;
 }
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');

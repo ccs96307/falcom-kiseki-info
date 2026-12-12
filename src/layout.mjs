@@ -2,10 +2,10 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { locales } from './locales.mjs';
 import { loreCopy } from './lore-copy.mjs';
+import { wikiCopy } from './wiki-copy.mjs';
 
 const siteUrl = 'https://ccs96307.github.io/falcom-kiseki-info/';
 const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
-const sections = ['games', 'story', 'guides', 'news', 'merch'];
 const defaultLocale = 'zh-Hant';
 const paths = { 'zh-Hant': '', 'zh-Hans': 'zh-hans/', ja: 'ja/', en: 'en/' };
 function versionedAsset(name) {
@@ -44,14 +44,19 @@ export function renderLayout(locale, { route = '', title, description, content, 
   const alternateLinks = [...languages, 'x-default'].map(lang =>
     `<link rel="alternate" hreflang="${lang}" href="${siteUrl + pagePath(lang === 'x-default' ? defaultLocale : lang, route)}">`).join('\n  ');
   const lore = loreCopy[locale];
+  const wiki = wikiCopy(locale);
   const navItems = [
     ['games/', t.nav[0]],
     ['timeline/', lore.timeline],
     ['characters/', lore.characters],
-    ...sections.slice(1).map((section, i) => ['#' + section, t.nav[i + 1]]),
+    ['story/', t.nav[1]],
+    ['guides/', wiki.guides],
+    ['#news', t.nav[3]],
+    ['#merch', t.nav[4]],
   ];
   const nav = navItems.map(([destination, label]) => {
-    const active = route === destination ? ' aria-current="page"' : '';
+    const active = route === destination ? ' aria-current="page"'
+      : route.startsWith(destination) ? ' aria-current="location"' : '';
     const href = destination.startsWith('#') && !route ? destination : home + destination;
     return `<a href="${href}"${active}>${escapeHtml(label)}</a>`;
   }).join('');

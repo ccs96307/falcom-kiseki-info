@@ -3,7 +3,10 @@ import { gameCopy } from './game-copy.mjs';
 import { gameMusic, musicCopy } from './game-music.mjs';
 import { editions, gameGroups, gameReferences, games } from './games.mjs';
 import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
+import { loreCopy } from './lore-copy.mjs';
 import { renderGameLore } from './lore-pages.mjs';
+import { renderGameWiki } from './wiki-pages.mjs';
+import { wikiCopy } from './wiki-copy.mjs';
 
 const allPlatforms = [...new Set(games.flatMap(game => game.platforms))].sort();
 
@@ -175,6 +178,8 @@ export function renderGame(locale, game) {
   const track = gameMusic[game.id];
   const music = musicCopy[locale];
   const lore = renderGameLore(locale, game.id);
+  const wiki = wikiCopy(locale);
+  const article = renderGameWiki(locale, game);
   const content = `
     <section class="game-cover game-feature ${game.arc}" aria-labelledby="game-title">
 ${cover ? `<div class="game-feature-backdrop" aria-hidden="true"><img ${coverImage(game, cover, assets)} alt="" decoding="async"></div>` : ''}
@@ -195,8 +200,18 @@ ${cover ? `<div class="game-feature-backdrop" aria-hidden="true"><img ${coverIma
         </div>${renderCover(game, title, t, assets, track ? null : music.pending)}
       </div>
     </section>
-    <div class="wrap game-detail">
-      <div class="game-reading">${lore}${entries.length ? renderEditions(locale, t, entries) : ''}</div>
+    <div class="wrap wiki-game-nav">
+      <nav class="wiki-toc" aria-label="${esc(wiki.contents)}">
+        <a href="#story">${esc(wiki.story)}</a>${lore ? `
+        <a href="#lore">${esc(loreCopy[locale].gameLore)}</a>` : ''}
+        <a href="#guide">${esc(wiki.guide)}</a>
+        <a href="#achievements">${esc(wiki.achievements)}</a>${entries.length ? `
+        <a href="#editions">${esc(t.editions)}</a>` : ''}
+        <a href="#sources">${esc(t.sources)}</a>
+      </nav>
+    </div>
+    <div class="wrap game-detail game-article">
+      <div class="game-reading">${article.story}${lore}${article.guide}${entries.length ? renderEditions(locale, t, entries) : ''}</div>
       <div class="game-rail">${related.length ? `
         <section class="panel">
           <h2>${esc(t.related)}</h2>

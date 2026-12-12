@@ -12,14 +12,14 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/">
-  <link rel="stylesheet" href="./assets/site.css?v=874ac64fbd5c">
+  <link rel="stylesheet" href="./assets/site.css?v=c70217a19873">
 </head>
 <body class="archive-home">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="./"><span class="mark" aria-hidden="true">✦</span><span>軌跡檔案館</span></a>
-      <nav class="sections" aria-label="軌跡檔案館"><a href="./games/">作品</a><a href="./timeline/">年譜</a><a href="./characters/">角色</a><a href="#story">劇情</a><a href="#guides">攻略</a><a href="#news">新聞</a><a href="#merch">周邊</a></nav>
+      <nav class="sections" aria-label="軌跡檔案館"><a href="./games/">作品</a><a href="./timeline/">年譜</a><a href="./characters/">角色</a><a href="./story/">劇情</a><a href="./guides/">攻略與成就</a><a href="#news">新聞</a><a href="#merch">周邊</a></nav>
       <nav class="languages" aria-label="網站語言">
         <a href="./" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
         <a href="./zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
@@ -30,154 +30,107 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">英雄傳說・軌跡系列</p>
-          <h1 id="hero-title">塞姆利亞<br><span>大陸圖鑑</span></h1>
-          <p class="hero-description">從利貝爾的第一趟旅程，到共和國的新篇章。查閱《英雄傳說 軌跡》系列的作品、故事與冒險資料。</p>
-          <div class="hero-actions">
-            <a class="button primary" href="games/">瀏覽系列作品</a>
-            <a class="button secondary" href="#story">從這裡入門</a>
-          </div>
+    <section class="wiki-masthead">
+      <div class="wrap">
+        <h1>軌跡檔案館</h1>
+          <section id="wiki-search" class="wiki-search" data-wiki-search hidden>
+            <form role="search">
+              <label for="wiki-query">搜尋百科</label>
+              <div><input id="wiki-query" type="search" name="q" placeholder="作品、角色或事件" autocomplete="off" required>
+                <button type="submit" class="button primary" aria-label="搜尋百科"><span aria-hidden="true">⌕</span></button></div>
+            </form>
+            <p class="wiki-search-status" role="status" data-count="顯示 {shown} 筆，共 {total} 筆" data-empty="找不到符合的條目。"></p>
+            <ul class="wiki-search-results" hidden></ul>
+            <script type="application/json">[{"label":"空之軌跡 FC","category":"作品","href":"games/sky-fc/","terms":["空之軌跡 FC","空之轨迹 FC","空の軌跡 FC","Trails in the Sky FC","sky-fc"]},{"label":"空之軌跡 SC","category":"作品","href":"games/sky-sc/","terms":["空之軌跡 SC","空之轨迹 SC","空の軌跡 SC","Trails in the Sky SC","sky-sc"]},{"label":"空之軌跡 the 3rd","category":"作品","href":"games/sky-3rd/","terms":["空之軌跡 the 3rd","空之轨迹 the 3rd","空の軌跡 the 3rd","Trails in the Sky the 3rd","sky-3rd"]},{"label":"空之軌跡 the 1st","category":"作品","href":"games/sky-1st/","terms":["空之軌跡 the 1st","空之轨迹 the 1st","空の軌跡 the 1st","Trails in the Sky 1st Chapter","sky-1st"]},{"label":"空之軌跡 the 2nd","category":"作品","href":"games/sky-2nd/","terms":["空之軌跡 the 2nd","空之轨迹 the 2nd","空の軌跡 the 2nd","Trails in the Sky 2nd Chapter","sky-2nd"]},{"label":"零之軌跡","category":"作品","href":"games/zero/","terms":["零之軌跡","零之轨迹","零の軌跡","Trails from Zero","zero"]},{"label":"碧之軌跡","category":"作品","href":"games/azure/","terms":["碧之軌跡","碧之轨迹","碧の軌跡","Trails to Azure","azure"]},{"label":"閃之軌跡","category":"作品","href":"games/cold-steel/","terms":["閃之軌跡","闪之轨迹","閃の軌跡","Trails of Cold Steel","cold-steel"]},{"label":"閃之軌跡 II","category":"作品","href":"games/cold-steel-2/","terms":["閃之軌跡 II","闪之轨迹 II","閃の軌跡 II","Trails of Cold Steel II","cold-steel-2"]},{"label":"閃之軌跡 III","category":"作品","href":"games/cold-steel-3/","terms":["閃之軌跡 III","闪之轨迹 III","閃の軌跡 III","Trails of Cold Steel III","cold-steel-3"]},{"label":"閃之軌跡 IV — THE END OF SAGA","category":"作品","href":"games/cold-steel-4/","terms":["閃之軌跡 IV — THE END OF SAGA","闪之轨迹 IV — THE END OF SAGA","閃の軌跡 IV — THE END OF SAGA","Trails of Cold Steel IV","cold-steel-4"]},{"label":"創之軌跡","category":"作品","href":"games/reverie/","terms":["創之軌跡","创之轨迹","創の軌跡","Trails into Reverie","reverie"]},{"label":"黎之軌跡","category":"作品","href":"games/daybreak/","terms":["黎之軌跡","黎之轨迹","黎の軌跡","Trails through Daybreak","daybreak"]},{"label":"黎之軌跡 II — CRIMSON SiN","category":"作品","href":"games/daybreak-2/","terms":["黎之軌跡 II — CRIMSON SiN","黎之轨迹 II — CRIMSON SiN","黎の軌跡 II — CRIMSON SiN","Trails through Daybreak II","daybreak-2"]},{"label":"界之軌跡 — 告別塞姆利亞","category":"作品","href":"games/horizon/","terms":["界之軌跡 — 告別塞姆利亞","界之轨迹 — 告别塞姆利亚","界の軌跡 — Farewell, O Zemuria","Trails beyond the Horizon","horizon"]},{"label":"界之軌跡續作","category":"作品","href":"games/horizon-sequel/","terms":["界之軌跡續作","界之轨迹续作","界の軌跡 続編","Trails beyond the Horizon sequel","horizon-sequel"]},{"label":"那由多之軌跡","category":"作品","href":"games/nayuta/","terms":["那由多之軌跡","那由多之轨迹","那由多の軌跡","The Legend of Nayuta: Boundless Trails","nayuta"]},{"label":"伊蘇 vs. 空之軌跡 Alternative Saga","category":"作品","href":"games/ys-vs-trails/","terms":["伊蘇 vs. 空之軌跡 Alternative Saga","伊苏 vs. 空之轨迹 Alternative Saga","イース vs. 空の軌跡 オルタナティブ・サーガ","Ys vs. Trails in the Sky: Alternative Saga","ys-vs-trails"]},{"label":"曉之軌跡","category":"作品","href":"games/akatsuki/","terms":["曉之軌跡","晓之轨迹","暁の軌跡","Akatsuki no Kiseki","akatsuki"]},{"label":"曉之軌跡 Mobile","category":"作品","href":"games/akatsuki-mobile/","terms":["曉之軌跡 Mobile","晓之轨迹 Mobile","暁の軌跡モバイル","Akatsuki no Kiseki Mobile","akatsuki-mobile"]},{"label":"閃之軌跡：Northern War","category":"作品","href":"games/northern-war/","terms":["閃之軌跡：Northern War","闪之轨迹：Northern War","閃の軌跡：Northern War","Trails of Cold Steel: Northern War","northern-war"]},{"label":"德萊凱爾斯","category":"角色","href":"characters/dreichels/","terms":["德萊凱爾斯","德莱凯尔斯","ドライケルス","Emperor Dreichels","德萊凱爾斯大帝","德莱凯尔斯大帝","Dreichels"]},{"label":"希娜・迪爾克","category":"角色","href":"characters/sheena-dirke/","terms":["希娜・迪爾克","希娜・迪尔克","シーナ・ディルク","Sheena Dirke"]},{"label":"C・愛普斯泰恩","category":"角色","href":"characters/c-epstein/","terms":["C・愛普斯泰恩","C・爱普斯泰恩","C・エプスタイン","C. Epstein","Professor Epstein","愛普斯泰恩博士","爱普斯泰恩博士"]},{"label":"艾莉西雅・馮・奧賽雷絲","category":"角色","href":"characters/alicia-ii/","terms":["艾莉西雅・馮・奧賽雷絲","艾莉茜雅・冯・奥赛雷丝","アリシア・フォン・アウスレーゼ","Queen Alicia II","Queen Alicia","Alicia II","艾莉西雅女王","艾莉茜雅女王","アリシアⅡ世"]},{"label":"艾絲蒂爾・布萊特","category":"角色","href":"characters/estelle-bright/","terms":["艾絲蒂爾・布萊特","艾丝蒂尔・布莱特","エステル・ブライト","Estelle Bright"]},{"label":"約書亞・布萊特","category":"角色","href":"characters/joshua-bright/","terms":["約書亞・布萊特","约书亚・布莱特","ヨシュア・ブライト","Joshua Bright"]},{"label":"卡西烏斯・布萊特","category":"角色","href":"characters/cassius-bright/","terms":["卡西烏斯・布萊特","卡西乌斯・布莱特","カシウス・ブライト","Cassius Bright"]},{"label":"凱文・格拉漢","category":"角色","href":"characters/kevin-graham/","terms":["凱文・格拉漢","凯文・格拉汉","ケビン・グラハム","Kevin Graham"]},{"label":"莉絲","category":"角色","href":"characters/ries-argent/","terms":["莉絲","莉丝","リース・アルジェント","Ries Argent"]},{"label":"羅伊德・班寧斯","category":"角色","href":"characters/lloyd-bannings/","terms":["羅伊德・班寧斯","罗伊德・班宁斯","ロイド・バニングス","Lloyd Bannings"]},{"label":"艾莉・麥克道爾","category":"角色","href":"characters/elie-macdowell/","terms":["艾莉・麥克道爾","艾莉・麦克道尔","エリィ・マクダエル","Elie MacDowell"]},{"label":"緹歐・普拉托","category":"角色","href":"characters/tio-plato/","terms":["緹歐・普拉托","缇欧・普拉托","ティオ・プラトー","Tio Plato"]},{"label":"蘭迪・奧蘭多","category":"角色","href":"characters/randy-orlando/","terms":["蘭迪・奧蘭多","兰迪・奥兰多","ランディ・オルランド","Randy Orlando"]},{"label":"蓋伊・班寧斯","category":"角色","href":"characters/guy-bannings/","terms":["蓋伊・班寧斯","盖伊・班宁斯","ガイ・バニングス","Guy Bannings"]},{"label":"黎恩・舒華澤","category":"角色","href":"characters/rean-schwarzer/","terms":["黎恩・舒華澤","黎恩・舒华泽","リィン・シュバルツァー","Rean Schwarzer","雷恩・施瓦泽"]},{"label":"亞莉莎・萊恩福爾特","category":"角色","href":"characters/alisa-reinford/","terms":["亞莉莎・萊恩福爾特","亚莉莎・莱恩福尔特","アリサ・ラインフォルト","Alisa Reinford"]},{"label":"雲・卡法伊","category":"角色","href":"characters/yun-ka-fai/","terms":["雲・卡法伊","云・卡法伊","ユン・カーファイ","Yun Ka-fai"]},{"label":"吉利亞斯・奧斯本","category":"角色","href":"characters/giliath-osborne/","terms":["吉利亞斯・奧斯本","吉利亚斯・奥斯本","ギリアス・オズボーン","Giliath Osborne"]},{"label":"洛克史密斯","category":"角色","href":"characters/samuel-rocksmith/","terms":["洛克史密斯","洛克史密斯","ロックスミス","Samuel Rocksmith"]},{"label":"洛伊・格蘭哈特","category":"角色","href":"characters/roy-gramheart/","terms":["洛伊・格蘭哈特","洛伊・格兰哈特","ロイ・グラムハート","Roy Gramheart"]},{"label":"范恩・亞克萊德","category":"角色","href":"characters/van-arkride/","terms":["范恩・亞克萊德","范恩・亚克莱德","ヴァン・アークライド","Van Arkride"]},{"label":"亞妮艾絲・克勞蒂爾","category":"角色","href":"characters/agnes-claudel/","terms":["亞妮艾絲・克勞蒂爾","亚妮艾丝・克劳蒂尔","アニエス・クローデル","Agnès Claudel"]},{"label":"艾蕾因・奧克雷爾","category":"角色","href":"characters/elaine-auclair/","terms":["艾蕾因・奧克雷爾","艾蕾因・奥克雷尔","エレイン・オークレール","Elaine Auclair"]},{"label":"雪拉紮德・哈維","category":"角色","href":"characters/scherazard-harvey/","terms":["雪拉紮德・哈維","雪拉扎德・哈维","シェラザード・ハーヴェイ","Scherazard Harvey"]},{"label":"奧利維爾・朗海姆","category":"角色","href":"characters/olivier-lenheim/","terms":["奧利維爾・朗海姆","奥利维尔・朗海姆","オリビエ・レンハイム","Olivier Lenheim"]},{"label":"克蘿賽・琳茲","category":"角色","href":"characters/kloe-rinz/","terms":["克蘿賽・琳茲","克萝赛・琳兹","クローゼ・リンツ","Kloe Rinz","Klose Rinz"]},{"label":"阿加特・科洛斯納","category":"角色","href":"characters/agate-crosner/","terms":["阿加特・科洛斯納","阿加特・科洛斯纳","アガット・クロスナー","Agate Crosner"]},{"label":"緹妲・拉賽爾","category":"角色","href":"characters/tita-russell/","terms":["緹妲・拉賽爾","缇妲・拉赛尔","ティータ・ラッセル","Tita Russell"]},{"label":"阿爾巴特・拉賽爾","category":"角色","href":"characters/albert-russell/","terms":["阿爾巴特・拉賽爾","阿尔巴特・拉赛尔","アルバート・ラッセル","Albert Russell"]},{"label":"蕾恩・布萊特","category":"角色","href":"characters/renne-bright/","terms":["蕾恩・布萊特","蕾恩・布莱特","レン・ブライト","Renne Bright","Renne","蕾恩","レン"]},{"label":"陣・瓦賽克","category":"角色","href":"characters/zin-vathek/","terms":["陣・瓦賽克","阵・瓦赛克","ジン・ヴァセック","Zin Vathek","Zane"]},{"label":"琪雅・班寧斯","category":"角色","href":"characters/kea/","terms":["琪雅・班寧斯","琪雅・班宁斯","キーア","KeA","KeA Bannings","琪雅班寧斯","琪雅班宁斯"]},{"label":"亞里歐斯・馬克萊因","category":"角色","href":"characters/arios-maclaine/","terms":["亞里歐斯・馬克萊因","亚里欧斯・马克莱因","アリオス・マクレイン","Arios MacLaine"]},{"label":"諾艾兒・希卡","category":"角色","href":"characters/noel-seeker/","terms":["諾艾兒・希卡","诺艾儿・希卡","ノエル・シーカー","Noel Seeker","Noël Seeker"]},{"label":"瓦奇・赫密士菲亞","category":"角色","href":"characters/wazy-hemisphere/","terms":["瓦奇・赫密士菲亞","瓦奇・赫密士菲亚","ワジ・ヘミスフィア","Wazy Hemisphere","Łazy Hemisphere","Lazy Hemisphere"]},{"label":"莉夏・毛","category":"角色","href":"characters/rixia-mao/","terms":["莉夏・毛","莉夏・毛","リーシャ・マオ","Rixia Mao"]},{"label":"迪塔・庫羅伊斯","category":"角色","href":"characters/dieter-crois/","terms":["迪塔・庫羅伊斯","迪塔・库罗伊斯","ディーター・クロイス","Dieter Crois"]},{"label":"艾略特・克雷格","category":"角色","href":"characters/eliot-craig/","terms":["艾略特・克雷格","艾略特・克雷格","エリオット・クレイグ","Elliot Craig","Eliot Craig"]},{"label":"勞拉・S・亞爾賽德","category":"角色","href":"characters/laura-arseid/","terms":["勞拉・S・亞爾賽德","劳拉・S・亚尔赛德","ラウラ・S・アルゼイド","Laura S. Arseid"]},{"label":"菲・克勞賽爾","category":"角色","href":"characters/fie-claussell/","terms":["菲・克勞賽爾","菲・克劳赛尔","フィー・クラウゼル","Fie Claussell"]},{"label":"馬奇亞斯・雷格尼茲","category":"角色","href":"characters/machias-regnitz/","terms":["馬奇亞斯・雷格尼茲","马奇亚斯・雷格尼兹","マキアス・レーグニッツ","Machias Regnitz"]},{"label":"艾瑪・米爾斯汀","category":"角色","href":"characters/emma-millstein/","terms":["艾瑪・米爾斯汀","艾玛・米尔斯汀","エマ・ミルスティン","Emma Millstein"]},{"label":"尤西斯・艾爾巴雷亞","category":"角色","href":"characters/jusis-albarea/","terms":["尤西斯・艾爾巴雷亞","尤西斯・艾尔巴雷亚","ユーシス・アルバレア","Jusis Albarea"]},{"label":"蓋烏斯・沃澤爾","category":"角色","href":"characters/gaius-worzel/","terms":["蓋烏斯・沃澤爾","盖乌斯・沃泽尔","ガイウス・ウォーゼル","Gaius Worzel"]},{"label":"莎拉・巴雷斯坦","category":"角色","href":"characters/sara-valestein/","terms":["莎拉・巴雷斯坦","莎拉・巴雷斯坦","サラ・バレスタイン","Sara Valestein"]},{"label":"克洛・安布斯特","category":"角色","href":"characters/crow-armbrust/","terms":["克洛・安布斯特","克洛・安布斯特","クロウ・アームブラスト","Crow Armbrust"]},{"label":"艾爾芬・萊澤・亞諾爾","category":"角色","href":"characters/alfin-reise-arnor/","terms":["艾爾芬・萊澤・亞諾爾","艾尔芬・莱泽・亚诺尔","アルフィン・ライゼ・アルノール","Alfin Reise Arnor"]},{"label":"悠娜・克勞弗德","category":"角色","href":"characters/juna-crawford/","terms":["悠娜・克勞弗德","悠娜・克劳弗德","ユウナ・クロフォード","Juna Crawford","悠娜・克勞福","悠娜・克劳福"]},{"label":"庫爾特・范德爾","category":"角色","href":"characters/kurt-vander/","terms":["庫爾特・范德爾","库尔特・范德尔","クルト・ヴァンダール","Kurt Vander"]},{"label":"亞爾緹娜・奧萊恩","category":"角色","href":"characters/altina-orion/","terms":["亞爾緹娜・奧萊恩","亚尔缇娜・奥莱恩","アルティナ・オライオン","Altina Orion"]},{"label":"妙婕・伊格瑞特","category":"角色","href":"characters/musse-egret/","terms":["妙婕・伊格瑞特","妙婕・伊格瑞特","ミュゼ・イーグレット","Musse Egret","妙婕・伊格瑞"]},{"label":"亞修・卡拜德","category":"角色","href":"characters/ash-carbide/","terms":["亞修・卡拜德","亚修・卡拜德","アッシュ・カーバイド","Ash Carbide"]},{"label":"盧法斯・艾爾巴雷亞","category":"角色","href":"characters/rufus-albarea/","terms":["盧法斯・艾爾巴雷亞","卢法斯・艾尔巴雷亚","ルーファス・アルバレア","Rufus Albarea"]},{"label":"斯溫・亞貝爾","category":"角色","href":"characters/swin-abel/","terms":["斯溫・亞貝爾","斯温・亚贝尔","スウィン・アーベル","Swin Abel"]},{"label":"娜狄雅・萊恩","category":"角色","href":"characters/nadia-rayne/","terms":["娜狄雅・萊恩","娜狄雅・莱恩","ナーディア・レイン","Nadia Rayne"]},{"label":"拉碧絲・羅贊貝爾克","category":"角色","href":"characters/lapis-rosenberg/","terms":["拉碧絲・羅贊貝爾克","拉碧丝・罗赞贝尔克","ラピス・ローゼンベルク","Lapis Rosenberg"]},{"label":"菲莉・阿爾法德","category":"角色","href":"characters/feri-al-fayed/","terms":["菲莉・阿爾法德","菲莉・阿尔法德","フェリ・アルファイド","Feri Al-Fayed"]},{"label":"亞倫・魏","category":"角色","href":"characters/aaron-wei/","terms":["亞倫・魏","亚伦・魏","アーロン・ウェイ","Aaron Wei"]},{"label":"莉婕特・唐寧","category":"角色","href":"characters/risette-twinings/","terms":["莉婕特・唐寧","莉婕特・唐宁","リゼット・トワイニング","Risette Twinings"]},{"label":"卡特爾・薩里西翁","category":"角色","href":"characters/quatre-salision/","terms":["卡特爾・薩里西翁","卡特尔・萨里西翁","カトル・サリシオン","Quatre Salision"]},{"label":"茱迪絲・蘭斯塔","category":"角色","href":"characters/judith-lanster/","terms":["茱迪絲・蘭斯塔","茱迪丝・兰斯塔","ジュディス・ランスター","Judith Lanster","Judith Ranster"]},{"label":"貝爾加德・哲曼","category":"角色","href":"characters/bergard-zeman/","terms":["貝爾加德・哲曼","贝尔加德・哲曼","ベルガルド・ゼーマン","Bergard Zeman"]},{"label":"盧尼・金凱德","category":"角色","href":"characters/rene-kincaid/","terms":["盧尼・金凱德","卢尼・金凯德","ルネ・キンケイド","René Kincaid"]},{"label":"靜名・雷姆・御摺木","category":"角色","href":"characters/shizuna-rem-misurugi/","terms":["靜名・雷姆・御摺木","静名・雷姆・御摺木","シズナ・レム・ミスルギ","Shizuna Rem Misurugi"]},{"label":"拉托雅・漢彌爾頓","category":"角色","href":"characters/latoya-hamilton/","terms":["拉托雅・漢彌爾頓","拉托雅・汉弥尔顿","ラトーヤ・ハミルトン","Latoya Hamilton"]},{"label":"妮娜・芬里","category":"角色","href":"characters/nina-fenly/","terms":["妮娜・芬里","妮娜・芬里","ニナ・フェンリィ","Nina Fenly"]},{"label":"拉薇安・溫斯蕾","category":"角色","href":"characters/lavian-winslet/","terms":["拉薇安・溫斯蕾","拉薇安","ラヴィアン・ウィンスレット","Lavian Winslet","拉薇","Lavie","ラヴィ","拉薇安・溫斯蕾特","拉薇安・溫斯雷特"]},{"label":"獅子戰役結束","category":"事件","href":"timeline/#war-of-the-lions-ends","terms":["獅子戰役結束","狮子战役结束","獅子戦役が終結","The War of the Lions ends","952"]},{"label":"卡爾瓦德革命","category":"事件","href":"timeline/#calvard-revolution","terms":["卡爾瓦德革命","卡尔瓦德革命","カルバード革命","The Calvardian Revolution","1100"]},{"label":"導力器問世","category":"事件","href":"timeline/#orbal-invention","terms":["導力器問世","导力器问世","導力器の発明","Invention of the orbment","1150"]},{"label":"愛普斯泰恩博士逝世","category":"事件","href":"timeline/#epstein-death","terms":["愛普斯泰恩博士逝世","爱普斯泰恩博士去世","エプスタイン博士が死去","Professor Epstein dies","1154"]},{"label":"愛普斯泰恩財團成立","category":"事件","href":"timeline/#epstein-foundation-established","terms":["愛普斯泰恩財團成立","爱普斯泰恩财团成立","エプスタイン財団が設立","The Epstein Foundation is established","1155"]},{"label":"蔡斯技術工房成立","category":"事件","href":"timeline/#zeiss-technology-workshop","terms":["蔡斯技術工房成立","蔡斯技术工房成立","ツァイス技術工房が設立","The Zeiss Technology Workshop is founded","1157"]},{"label":"艾莉西雅二世登基","category":"事件","href":"timeline/#alicia-accession","terms":["艾莉西雅二世登基","艾莉茜雅二世登基","アリシアII世が即位","Alicia II takes the throne","1162"]},{"label":"百日戰役爆發","category":"事件","href":"timeline/#hundred-days-war","terms":["百日戰役爆發","百日战役爆发","百日戦役が勃発","The Hundred Days War breaks out","1192"]},{"label":"洛克史密斯就任總統","category":"事件","href":"timeline/#rocksmith-takes-office","terms":["洛克史密斯就任總統","洛克史密斯就任总统","ロックスミスが大統領に就任","Rocksmith takes office","1196"]},{"label":"黎恩拜雲・卡法伊為師","category":"事件","href":"timeline/#rean-begins-training","terms":["黎恩拜雲・卡法伊為師","黎恩拜云・卡法伊为师","リィンがユンに師事","Rean begins training under Yun","1197"]},{"label":"約書亞成為布萊特家的養子","category":"事件","href":"timeline/#joshua-adoption","terms":["約書亞成為布萊特家的養子","约书亚成为布莱特家的养子","ヨシュアがブライト家の養子になる","Joshua is adopted into the Bright family","1197"]},{"label":"卡西烏斯升為 S 級遊擊士","category":"事件","href":"timeline/#cassius-s-rank","terms":["卡西烏斯升為 S 級遊擊士","卡西乌斯升为 S 级游击士","カシウスがS級遊撃士に昇格","Cassius reaches S rank","1198"]},{"label":"蓋伊在調查期間死亡","category":"事件","href":"timeline/#guy-death","terms":["蓋伊在調查期間死亡","盖伊在调查期间死亡","ガイが捜査中に死亡","Guy dies during an investigation","1201"]},{"label":"艾絲蒂爾與約書亞自洛連特出發","category":"事件","href":"timeline/#departure-from-rolent","terms":["艾絲蒂爾與約書亞自洛連特出發","艾丝蒂尔与约书亚从洛连特出发","エステルとヨシュアがロレントを出発","Estelle and Joshua leave Rolent","1202"]},{"label":"利貝爾巡旅的旅伴","category":"事件","href":"timeline/#liberl-travel-companions","terms":["利貝爾巡旅的旅伴","利贝尔巡旅的旅伴","リベールの旅で仲間と出会う","Companions on the journey through Liberl","1202"]},{"label":"凱文與莉絲前往利貝爾回收遺物","category":"事件","href":"timeline/#artifact-retrieval","terms":["凱文與莉絲前往利貝爾回收遺物","凯文与莉丝前往利贝尔回收遗物","ケビンとリースが遺物回収のためリベールへ","Kevin and Ries travel to Liberl to retrieve an artifact","1203"]},{"label":"克洛斯貝爾特務支援課成立","category":"事件","href":"timeline/#sss-founded","terms":["克洛斯貝爾特務支援課成立","克洛斯贝尔特务支援课成立","クロスベルの特務支援課が発足","Crossbell establishes the Special Support Section","1204"]},{"label":"托爾茲軍官學院成立Ⅶ班","category":"事件","href":"timeline/#class-vii-founded","terms":["托爾茲軍官學院成立Ⅶ班","托尔兹军官学院成立Ⅶ班","トールズ士官学院にVII組が発足","Thors Military Academy forms Class VII","1204"]},{"label":"莉夏登上彩虹劇團的舞台","category":"事件","href":"timeline/#crossbell-stage-dancer","terms":["莉夏登上彩虹劇團的舞台","莉夏登上彩虹剧团的舞台","リーシャがアルカンシェルの舞台に立つ","Rixia joins Arc en Ciel","1204"]},{"label":"諾艾兒與瓦奇加入特務支援課","category":"事件","href":"timeline/#crossbell-new-sss-members","terms":["諾艾兒與瓦奇加入特務支援課","诺艾儿与瓦奇加入特务支援课","ノエルとワジが特務支援課に加わる","Noel and Wazy join the Special Support Section","1204"]},{"label":"西塞姆利亞通商會議","category":"事件","href":"timeline/#west-zemuria-trade-conference","terms":["西塞姆利亞通商會議","西塞姆利亚通商会议","西ゼムリア通商会議","The West Zemuria Trade Conference","1204"]},{"label":"拉薇安受命調查帝國英雄","category":"事件","href":"timeline/#lavian-northern-war-mission","terms":["拉薇安受命調查帝國英雄","拉薇安受命调查帝国英雄","ラヴィアンが帝国の英雄の調査任務に就く","Lavian is assigned to investigate the Imperial Hero","1205"]},{"label":"卡爾瓦德總統選舉","category":"事件","href":"timeline/#calvard-election","terms":["卡爾瓦德總統選舉","卡尔瓦德总统选举","カルバード大統領選挙","Calvard’s presidential election","1206"]},{"label":"第二分校成立新Ⅶ班","category":"事件","href":"timeline/#new-class-vii","terms":["第二分校成立新Ⅶ班","第二分校成立新Ⅶ班","第II分校に新VII組が発足","New Class VII is formed at the branch campus","1206"]},{"label":"妙婕與亞修轉入新Ⅶ班","category":"事件","href":"timeline/#new-class-vii-transfers","terms":["妙婕與亞修轉入新Ⅶ班","妙婕与亚修转入新Ⅶ班","ミュゼとアッシュが新VII組へ移籍","Musse and Ash transfer to New Class VII","1206"]},{"label":"格蘭哈特就任總統","category":"事件","href":"timeline/#gramheart-takes-office","terms":["格蘭哈特就任總統","格兰哈特就任总统","グラムハートが大統領に就任","Gramheart takes office","1207"]},{"label":"亞妮艾絲委託范恩尋找導力器","category":"事件","href":"timeline/#agnes-first-request","terms":["亞妮艾絲委託范恩尋找導力器","亚妮艾丝委托范恩寻找导力器","アニエスがヴァンに導力器の捜索を依頼","Agnès asks Van to find an orbment","1208"]},{"label":"薩爾巴德導力電影節","category":"事件","href":"timeline/#salbad-film-festival","terms":["薩爾巴德導力電影節","萨尔巴德导力电影节","サルバッドで導力映画祭が開催","Salbad hosts an Orbal Film Festival","1208"]},{"label":"菲莉開始在亞克萊德事務所工作","category":"事件","href":"timeline/#feri-joins-arkride-solutions","terms":["菲莉開始在亞克萊德事務所工作","菲莉开始在亚克莱德事务所工作","フェリがアークライド解決事務所で働き始める","Feri starts working at Arkride Solutions","1208"]},{"label":"亞倫在煌都結識范恩","category":"事件","href":"timeline/#langport-case","terms":["亞倫在煌都結識范恩","亚伦在煌都结识范恩","アーロンが煌都でヴァンと出会う","Aaron meets Van in Langport","1208"]},{"label":"莉婕特由馬爾鐸克派駐事務所","category":"事件","href":"timeline/#risette-marduk-secondment","terms":["莉婕特由馬爾鐸克派駐事務所","莉婕特由马尔铎克派驻事务所","リゼットがアークライド解決事務所に出向","Marduk seconds Risette to Arkride Solutions","1208"]},{"label":"卡特爾加入亞克萊德事務所","category":"事件","href":"timeline/#quatre-research-and-arkride-solutions","terms":["卡特爾加入亞克萊德事務所","卡特尔加入亚克莱德事务所","カトルがアークライド解決事務所に加わる","Quatre joins Arkride Solutions","1208"]},{"label":"范恩著手調查首都的新案件","category":"事件","href":"timeline/#crimson-investigation","terms":["范恩著手調查首都的新案件","范恩着手调查首都的新案件","ヴァンが首都の新たな事件を調査","Van begins a new investigation in the capital","1209"]},{"label":"亞妮艾絲尋找第八個創世","category":"事件","href":"timeline/#search-for-last-genesis","terms":["亞妮艾絲尋找第八個創世","亚妮艾丝寻找第八个创世","アニエスが第8のゲネシスを探す","Agnès searches for the eighth Genesis","1209"]},{"label":"蕾恩在亞拉密斯學藝祭前返鄉","category":"事件","href":"timeline/#renne-before-aramis-school-festival","terms":["蕾恩在亞拉密斯學藝祭前返鄉","蕾恩在亚拉密斯学艺祭前返乡","レンがアラミス学藝祭を前に帰郷","Renne returns to Liberl ahead of the Aramis festival","1209"]},{"label":"貝爾加德再次與范恩會合","category":"事件","href":"timeline/#bergard-rejoins-van","terms":["貝爾加德再次與范恩會合","贝尔加德再次与范恩会合","ベルガルドがヴァンたちと再合流する","Bergard rejoins Van",""]},{"label":"靜名與黎恩在共和國重逢","category":"事件","href":"timeline/#shizuna-reencounters-rean","terms":["靜名與黎恩在共和國重逢","静名与黎恩在共和国重逢","シズナとリィンが共和国で再会","Shizuna encounters Rean again in Calvard",""]},{"label":"共和國準備發射導力火箭","category":"事件","href":"timeline/#startaker-launch-preparations","terms":["共和國準備發射導力火箭","共和国准备发射导力火箭","共和国が導力ロケットの打ち上げを準備","Calvard prepares to launch an orbal rocket",""]}]</script>
+          </section>
+        <nav class="wiki-directory" aria-label="頁面目錄"><a id="games" href="games/">系列作品總覽 <span aria-hidden="true">↗</span></a><a id="story" href="story/">劇情索引 <span aria-hidden="true">↗</span></a><a id="guides" href="guides/">攻略與成就 <span aria-hidden="true">↗</span></a><a id="chronology" href="timeline/">塞姆利亞大陸年譜 <span aria-hidden="true">↗</span></a><a id="characters" href="characters/">角色索引 <span aria-hidden="true">↗</span></a><a id="map-link" href="#zemuria-map">塞姆利亞大陸地圖 <span aria-hidden="true">↗</span></a></nav>
+      </div>
+    </section>
+    <div class="wrap wiki-home">
+      <section class="wiki-main" aria-labelledby="games-title">
+        <div class="section-heading">
+          <h2 id="games-title">系列篇章</h2>
+          <a href="games/">查看所有作品 ↗</a>
         </div>
-        <div class="hero-map" data-atlas>
+        <div class="wiki-arc-grid">
+          <section class="wiki-arc liberl" id="liberl">
+            <h3><a href="story/#liberl">利貝爾篇</a></h3>
+            <ul><li><a href="games/sky-fc/">空之軌跡 FC</a></li><li><a href="games/sky-sc/">空之軌跡 SC</a></li><li><a href="games/sky-3rd/">空之軌跡 the 3rd</a></li><li><a href="games/sky-1st/">空之軌跡 the 1st</a></li><li><a href="games/sky-2nd/">空之軌跡 the 2nd</a></li></ul>
+          </section>
+          <section class="wiki-arc crossbell" id="crossbell">
+            <h3><a href="story/#crossbell">克洛斯貝爾篇</a></h3>
+            <ul><li><a href="games/zero/">零之軌跡</a></li><li><a href="games/azure/">碧之軌跡</a></li></ul>
+          </section>
+          <section class="wiki-arc erebonia" id="erebonia">
+            <h3><a href="story/#erebonia">埃雷波尼亞篇</a></h3>
+            <ul><li><a href="games/cold-steel/">閃之軌跡</a></li><li><a href="games/cold-steel-2/">閃之軌跡 II</a></li><li><a href="games/cold-steel-3/">閃之軌跡 III</a></li><li><a href="games/cold-steel-4/">閃之軌跡 IV — THE END OF SAGA</a></li></ul>
+          </section>
+          <section class="wiki-arc bridge" id="bridge">
+            <h3><a href="story/#bridge">西塞姆利亞銜接篇</a></h3>
+            <ul><li><a href="games/reverie/">創之軌跡</a></li></ul>
+          </section>
+          <section class="wiki-arc calvard" id="calvard">
+            <h3><a href="story/#calvard">卡爾瓦德篇</a></h3>
+            <ul><li><a href="games/daybreak/">黎之軌跡</a></li><li><a href="games/daybreak-2/">黎之軌跡 II — CRIMSON SiN</a></li><li><a href="games/horizon/">界之軌跡 — 告別塞姆利亞</a></li><li><a href="games/horizon-sequel/">界之軌跡續作</a></li></ul>
+          </section>
+          <section class="wiki-arc spinoffs" id="spinoffs">
+            <h3><a href="story/#spinoffs">外傳與衍生作</a></h3>
+            <ul><li><a href="games/nayuta/">那由多之軌跡</a></li><li><a href="games/ys-vs-trails/">伊蘇 vs. 空之軌跡 Alternative Saga</a></li><li><a href="games/akatsuki/">曉之軌跡</a></li><li><a href="games/akatsuki-mobile/">曉之軌跡 Mobile</a></li><li><a href="games/northern-war/">閃之軌跡：Northern War</a></li></ul>
+          </section></div>
+        <p class="source"><a href="https://www.falcom.co.jp/kiseki">Falcom 官方系列入口</a></p>
+      </section>
+      <aside class="wiki-sidebar">
+        <section id="zemuria-map" class="panel wiki-atlas" data-atlas>
+          <h2>塞姆利亞大陸地圖</h2>
           <figure class="atlas-figure">
             <div class="hero-map-image">
               <a href="./assets/zemuria-map.webp" aria-label="放大塞姆利亞大陸地圖"><img src="./assets/zemuria-map.webp" width="1600" height="947" alt="塞姆利亞大陸地圖，標示利貝爾、克洛斯貝爾、埃雷波尼亞及卡爾瓦德等地" fetchpriority="high"></a>
-              <a class="map-marker liberl" href="#liberl" data-region="liberl" style="--x:28.9%;--y:70.5%"
-                aria-label="利貝爾王國" title="利貝爾王國" aria-current="true"><span aria-hidden="true"></span></a>
-              <a class="map-marker crossbell" href="#crossbell" data-region="crossbell" style="--x:41.8%;--y:46.2%"
-                aria-label="克洛斯貝爾自治州" title="克洛斯貝爾自治州"><span aria-hidden="true"></span></a>
-              <a class="map-marker erebonia" href="#erebonia" data-region="erebonia" style="--x:27.2%;--y:40.5%"
-                aria-label="埃雷波尼亞帝國" title="埃雷波尼亞帝國"><span aria-hidden="true"></span></a>
-              <a class="map-marker calvard" href="#calvard" data-region="calvard" style="--x:55.7%;--y:52.7%"
-                aria-label="卡爾瓦德共和國" title="卡爾瓦德共和國"><span aria-hidden="true"></span></a>
+            <a class="map-marker liberl" href="#liberl" data-region="liberl" style="--x:28.9%;--y:70.5%"
+              aria-label="利貝爾王國" title="利貝爾王國" aria-current="true"><span aria-hidden="true"></span></a>
+            <a class="map-marker crossbell" href="#crossbell" data-region="crossbell" style="--x:41.8%;--y:46.2%"
+              aria-label="克洛斯貝爾自治州" title="克洛斯貝爾自治州"><span aria-hidden="true"></span></a>
+            <a class="map-marker erebonia" href="#erebonia" data-region="erebonia" style="--x:27.2%;--y:40.5%"
+              aria-label="埃雷波尼亞帝國" title="埃雷波尼亞帝國"><span aria-hidden="true"></span></a>
+            <a class="map-marker calvard" href="#calvard" data-region="calvard" style="--x:55.7%;--y:52.7%"
+              aria-label="卡爾瓦德共和國" title="卡爾瓦德共和國"><span aria-hidden="true"></span></a>
             </div>
-            <figcaption>
-              <a href="./assets/zemuria-map.webp">放大塞姆利亞大陸地圖 <span aria-hidden="true">↗</span></a>
-              <a href="https://m.ruliweb.com/ps/board/300001/read/2310449">地圖：日本 Falcom · 圖片刊載於 Ruliweb</a>
-            </figcaption>
+            <figcaption><a href="https://m.ruliweb.com/ps/board/300001/read/2310449">地圖：日本 Falcom · 圖片刊載於 Ruliweb</a></figcaption>
           </figure>
           <nav class="atlas-regions" aria-label="區域導航">
-            <a href="#liberl" data-region="liberl" aria-current="true">利貝爾王國</a>
-            <a href="#crossbell" data-region="crossbell">克洛斯貝爾自治州</a>
-            <a href="#erebonia" data-region="erebonia">埃雷波尼亞帝國</a>
-            <a href="#calvard" data-region="calvard">卡爾瓦德共和國</a></nav>
-          <div class="atlas-readouts">
-            <article class="atlas-readout liberl" data-region-panel="liberl">
-              <a class="atlas-readout-art" href="games/sky-1st/" aria-label="空之軌跡"><img src="./assets/covers/sky-1st.webp" alt="" width="300" height="450" decoding="async"></a>
-              <div class="atlas-region-copy"><p>利貝爾王國</p><strong>空之軌跡</strong><p>見習遊擊士踏上旅程，系列故事由此展開。</p></div>
-              <a class="atlas-readout-link" href="#liberl">查看篇章 <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="atlas-readout crossbell" data-region-panel="crossbell" hidden>
-              <a class="atlas-readout-art" href="games/zero/" aria-label="零／碧之軌跡"><img src="./assets/covers/zero.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
-              <div class="atlas-region-copy"><p>克洛斯貝爾自治州</p><strong>零／碧之軌跡</strong><p>跟隨特務支援課，走進大國夾縫中的自治州。</p></div>
-              <a class="atlas-readout-link" href="#crossbell">查看篇章 <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="atlas-readout erebonia" data-region-panel="erebonia" hidden>
-              <a class="atlas-readout-art" href="games/cold-steel/" aria-label="閃之軌跡"><img src="./assets/covers/cold-steel.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
-              <div class="atlas-region-copy"><p>埃雷波尼亞帝國</p><strong>閃之軌跡</strong><p>從托爾茲軍官學院出發，見證帝國的變局。</p></div>
-              <a class="atlas-readout-link" href="#erebonia">查看篇章 <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="atlas-readout calvard" data-region-panel="calvard" hidden>
-              <a class="atlas-readout-art" href="games/daybreak/" aria-label="黎／界之軌跡"><img src="./assets/covers/daybreak.webp" alt="" width="300" height="450" decoding="async" loading="lazy"></a>
-              <div class="atlas-region-copy"><p>卡爾瓦德共和國</p><strong>黎／界之軌跡</strong><p>跟隨地下萬事屋，探索共和國與大陸的新篇章。</p></div>
-              <a class="atlas-readout-link" href="#calvard">查看篇章 <span aria-hidden="true">↗</span></a>
-            </article></div>
+          <a href="#liberl" data-region="liberl" aria-current="true">利貝爾王國</a>
+          <a href="#crossbell" data-region="crossbell">克洛斯貝爾自治州</a>
+          <a href="#erebonia" data-region="erebonia">埃雷波尼亞帝國</a>
+          <a href="#calvard" data-region="calvard">卡爾瓦德共和國</a></nav>
+          <div class="wiki-map-links" data-region-panel="liberl">
+            <a href="story/#liberl">空之軌跡 ↗</a><p>見習遊擊士踏上旅程，系列故事由此展開。</p>
+          </div>
+          <div class="wiki-map-links" data-region-panel="crossbell" hidden>
+            <a href="story/#crossbell">零／碧之軌跡 ↗</a><p>跟隨特務支援課，走進大國夾縫中的自治州。</p>
+          </div>
+          <div class="wiki-map-links" data-region-panel="erebonia" hidden>
+            <a href="story/#erebonia">閃之軌跡 ↗</a><p>從托爾茲軍官學院出發，見證帝國的變局。</p>
+          </div>
+          <div class="wiki-map-links" data-region-panel="calvard" hidden>
+            <a href="story/#calvard">黎／界之軌跡 ↗</a><p>跟隨地下萬事屋，探索共和國與大陸的新篇章。</p>
+          </div>
           <span class="visually-hidden" role="status" data-atlas-status></span>
-        </div>
-      </div>
-    </section>
-    <section id="games" class="wrap section" aria-labelledby="games-title">
-      <div class="section-heading">
-        <h2 id="games-title">系列篇章</h2>
-        <a href="games/">查看所有作品 <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="arc-grid">
-      <details class="arc arc-feature liberl" id="liberl">
-        <summary>
-          <img class="arc-art" src="./assets/covers/sky-1st.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
-          <span class="arc-region">利貝爾王國</span>
-          <span class="arc-title">空之軌跡</span>
-        </summary>
-        <p class="arc-description">見習遊擊士踏上旅程，系列故事由此展開。</p>
-        <ul class="arc-games">
-          <li><a href="games/sky-fc/">空之軌跡 FC</a></li><li><a href="games/sky-sc/">空之軌跡 SC</a></li><li><a href="games/sky-3rd/">空之軌跡 the 3rd</a></li><li><a href="games/sky-1st/">空之軌跡 the 1st</a></li><li><a href="games/sky-2nd/">空之軌跡 the 2nd</a></li>
-        </ul>
-      </details>
-      <details class="arc arc-feature crossbell" id="crossbell">
-        <summary>
-          <img class="arc-art" src="./assets/covers/zero.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
-          <span class="arc-region">克洛斯貝爾自治州</span>
-          <span class="arc-title">零／碧之軌跡</span>
-        </summary>
-        <p class="arc-description">跟隨特務支援課，走進大國夾縫中的自治州。</p>
-        <ul class="arc-games">
-          <li><a href="games/zero/">零之軌跡</a></li><li><a href="games/azure/">碧之軌跡</a></li>
-        </ul>
-      </details>
-      <details class="arc arc-feature erebonia" id="erebonia">
-        <summary>
-          <img class="arc-art" src="./assets/covers/cold-steel.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
-          <span class="arc-region">埃雷波尼亞帝國</span>
-          <span class="arc-title">閃之軌跡</span>
-        </summary>
-        <p class="arc-description">從托爾茲軍官學院出發，見證帝國的變局。</p>
-        <ul class="arc-games">
-          <li><a href="games/cold-steel/">閃之軌跡</a></li><li><a href="games/cold-steel-2/">閃之軌跡 II</a></li><li><a href="games/cold-steel-3/">閃之軌跡 III</a></li><li><a href="games/cold-steel-4/">閃之軌跡 IV — THE END OF SAGA</a></li>
-        </ul>
-      </details>
-      <details class="arc arc-feature calvard" id="calvard">
-        <summary>
-          <img class="arc-art" src="./assets/covers/daybreak.webp" alt="" width="300" height="450" loading="lazy" decoding="async">
-          <span class="arc-region">卡爾瓦德共和國</span>
-          <span class="arc-title">黎／界之軌跡</span>
-        </summary>
-        <p class="arc-description">跟隨地下萬事屋，探索共和國與大陸的新篇章。</p>
-        <ul class="arc-games">
-          <li><a href="games/daybreak/">黎之軌跡</a></li><li><a href="games/daybreak-2/">黎之軌跡 II — CRIMSON SiN</a></li><li><a href="games/horizon/">界之軌跡 — 告別塞姆利亞</a></li><li><a href="games/horizon-sequel/">界之軌跡續作</a></li>
-        </ul>
-      </details>
-      </div>
-      <p class="source"><a href="https://www.falcom.co.jp/kiseki">Falcom 官方系列入口</a></p>
-    </section>
-    <div class="wrap resource-grid">
-      <section id="story" class="panel">
-        <p class="eyebrow">劇情</p>
-        <h2>從哪一部開始？</h2>
-        <p>想按故事順序體驗，可以從《空之軌跡 FC》或其重製版《空之軌跡 the 1st》開始。接著探索利貝爾篇，再前往克洛斯貝爾。</p>
-        <ul class="lore-links">
-          <li><a href="timeline/">塞姆利亞大陸年譜</a></li>
-          <li><a href="characters/">角色索引</a></li>
-          <li><a href="#liberl" data-open-arc>查看利貝爾篇</a></li>
-        </ul>
-      </section>
-      <section id="guides" class="panel">
-        <p class="eyebrow">攻略</p>
-        <h2>第一次遊玩</h2>
-        <p>進入新章節時先查看委託公告板，並在推進主線前保留一個獨立存檔，方便補做限時任務。</p>
-        <a href="https://www.falcom.co.jp/archives/245314">看《空之軌跡 the 2nd》官方攻略本</a>
-      </section>
+        </section>
+        <section id="news" class="panel">
+          <h2>Falcom 官方消息</h2>
+          <ul class="headlines">
+            <li><time datetime="2026-11-26">2026-11-26</time><a href="https://www.falcom.co.jp/archives/245314">《空之軌跡 the 2nd》官方攻略本發售</a></li>
+            <li><time datetime="2026-10-30">2026-10-30</time><a href="https://www.falcom.co.jp/archives/248212">《空之軌跡 the 2nd》原聲帶發售日公布</a></li></ul>
+        </section>
+        <section id="merch" class="panel">
+          <h2>收藏與周邊</h2>
+          <p>從模型、原聲帶到紀念商品，透過官方商品頁查看發售資訊。</p>
+          <ul class="merch-links">
+            <li><a href="https://www.falcom.co.jp/goods-data/goodsmile_2026_estelle_nendroid">艾絲蒂爾・布萊特黏土人 the 1st Ver.</a></li>
+            <li><a href="https://www.falcom.co.jp/goods">瀏覽 Falcom 商品</a></li>
+          </ul>
+        </section>
+      </aside>
     </div>
-    <div class="wrap resource-grid updates">
-      <section id="news" class="panel">
-        <h2>Falcom 官方消息</h2>
-        <ul class="headlines">
-          <li><time datetime="2026-11-26">2026-11-26</time><a href="https://www.falcom.co.jp/archives/245314">《空之軌跡 the 2nd》官方攻略本發售</a></li>
-          <li><time datetime="2026-10-30">2026-10-30</time><a href="https://www.falcom.co.jp/archives/248212">《空之軌跡 the 2nd》原聲帶發售日公布</a></li>
-        </ul>
-      </section>
-      <section id="merch" class="panel">
-        <h2>收藏與周邊</h2>
-        <p>從模型、原聲帶到紀念商品，透過官方商品頁查看發售資訊。</p>
-        <ul class="merch-links">
-          <li><a href="https://www.falcom.co.jp/goods-data/goodsmile_2026_estelle_nendroid">艾絲蒂爾・布萊特黏土人 the 1st Ver.</a></li>
-          <li><a href="https://www.falcom.co.jp/goods">瀏覽 Falcom 商品</a></li>
-        </ul>
-      </section>
-    </div>
-
   </main>
   <footer>
     <div class="wrap footer-inner">
@@ -185,6 +138,6 @@
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
-  <script src="./assets/site.js?v=c6bc38de2b6a" defer></script>
+  <script src="./assets/site.js?v=b7fb397f71b3" defer></script>
 </body>
 </html>
