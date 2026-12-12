@@ -15,8 +15,19 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 ## GitHub Pages
 
-發布來源設為 [Settings → Pages](https://github.com/ccs96307/falcom-kiseki-info/settings/pages) 的 **Deploy from a branch**，分支選 `main`，目錄選 `/docs`。網站網址為 [ccs96307.github.io/falcom-kiseki-info](https://ccs96307.github.io/falcom-kiseki-info/)。
+[GitHub Pages](https://github.com/ccs96307/falcom-kiseki-info/settings/pages) 從 `gh-pages` 根目錄發布。網站網址為 [ccs96307.github.io/falcom-kiseki-info](https://ccs96307.github.io/falcom-kiseki-info/)。
+
+在 `main` 重新產生並提交更新後，推送程式碼並將 `docs/` 發布到 `gh-pages`。
+
+```sh
+git push origin main
+git subtree push --prefix=docs origin gh-pages
+```
 
 作品與公告的來源見各條連結與 [日本 Falcom 官方入口](https://www.falcom.co.jp/kiseki)。首頁的山谷主視覺為 ImageGen 生成的原創示意圖，檔案位於 `docs/assets/zemuria.webp`。
+
+主視覺生成提示詞如下。
+
+> Create a wide 3:2 original editorial hero illustration for a fan-made JRPG series encyclopedia. View from high above a fictional alpine continent at late twilight: forested valleys, meandering luminous river, a small warm-lit town on a promontory, distant jagged mountain silhouettes, atmospheric teal-blue mist, faint stars. Romantic landscape painting with fine-grained ink wash and subdued antique-gold glimmers. Main geographic detail to the right, left half very dark navy with low contrast for readable white text overlay, cinematic depth, high polish. Entirely fictional original geography. No letters, numbers, typography, icons, symbols, UI, borders, characters, logos, or existing game assets.
 
 後續項目見 [TODO.md](TODO.md)。
