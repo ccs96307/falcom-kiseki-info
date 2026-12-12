@@ -1,6 +1,8 @@
 export const gameCopy = {
   'zh-Hant': {
     heading: '系列作品總覽',
+    coverAlt: '《{title}》官方圖像', coverSource: '官方圖像來源',
+    coverPending: '專屬官方封面圖待公布', announcement: '查看 Falcom 公告',
     intro: '依篇章查找正傳、重製版與衍生作品，並比較已收錄的發售版本。',
     search: '搜尋作品名稱', arc: '篇章', type: '作品類型', platform: '首發平台',
     all: '全部', clear: '清除篩選', empty: '找不到符合條件的作品。',
@@ -16,6 +18,8 @@ export const gameCopy = {
   },
   'zh-Hans': {
     heading: '系列作品总览',
+    coverAlt: '《{title}》官方图像', coverSource: '官方图像来源',
+    coverPending: '专属官方封面图待公布', announcement: '查看 Falcom 公告',
     intro: '按篇章查找正传、重制版和衍生作品，并比较已收录的发售版本。',
     search: '搜索作品名称', arc: '篇章', type: '作品类型', platform: '首发平台',
     all: '全部', clear: '清除筛选', empty: '没有符合条件的作品。',
@@ -31,6 +35,8 @@ export const gameCopy = {
   },
   ja: {
     heading: 'シリーズ作品一覧',
+    coverAlt: '『{title}』公式ビジュアル', coverSource: '公式ビジュアルの出典',
+    coverPending: '作品専用の公式ビジュアルは未発表', announcement: '日本ファルコムの発表を見る',
     intro: '本編、リメイク、派生作品をシリーズごとに探し、掲載されている各版の情報を確認できます。',
     search: '作品名で検索', arc: 'シリーズ', type: '作品区分', platform: '初出の機種',
     all: 'すべて', clear: '絞り込みを解除', empty: '条件に一致する作品が見つかりません。',
@@ -46,6 +52,8 @@ export const gameCopy = {
   },
   en: {
     heading: 'Game catalog',
+    coverAlt: 'Official artwork for {title}', coverSource: 'Official artwork source',
+    coverPending: 'Official cover art has yet to be announced', announcement: 'Read Falcom’s announcement',
     intro: 'Browse the main series, remakes, and spin-offs by story arc, and compare editions where available.',
     search: 'Search game titles', arc: 'Story arc', type: 'Game type', platform: 'Launch platform',
     all: 'All', clear: 'Clear filters', empty: 'No games match your filters.',

@@ -1,3 +1,4 @@
+import { gameCovers } from './game-covers.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { editions, gameGroups, gameReferences, games } from './games.mjs';
 import { escapeHtml as esc, renderLayout } from './layout.mjs';
@@ -90,6 +91,23 @@ function renderEditions(locale, t, entries) {
       </section>`;
 }
 
+function renderCover(game, title, t) {
+  const cover = gameCovers[game.id];
+  if (!cover) {
+    return `
+        <div class="cover-announcement">
+          <p>${esc(t.coverPending)}</p>
+          <a href="${esc(game.source)}">${esc(t.announcement)}</a>
+        </div>`;
+  }
+  return `
+        <figure class="cover-art ${cover.width < cover.height ? 'portrait' : 'landscape'}">
+          <img src="${esc(cover.image)}" width="${cover.width}" height="${cover.height}"
+            alt="${esc(t.coverAlt.replace('{title}', title))}" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+          <figcaption><a href="${esc(cover.source)}">${esc(t.coverSource)} · ${esc(cover.credit)}</a></figcaption>
+        </figure>`;
+}
+
 export function renderGame(locale, game) {
   const t = gameCopy[locale];
   const title = game.title[locale];
@@ -97,12 +115,14 @@ export function renderGame(locale, game) {
   const entries = editions[game.id] ?? [];
   const related = games.filter(other => other.id === game.relation || other.relation === game.id);
   const content = `
-    <section class="catalog-intro ${game.arc}">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">${esc(t.heading)}</a> <span aria-hidden="true">/</span>
-          <a href="../#${game.arc}">${esc(t.groups[gameGroups.indexOf(game.arc)])}</a></p>
-        <h1>${esc(title)}</h1>
-        <p>${esc(description)}</p>
+    <section class="game-cover ${game.arc}" aria-labelledby="game-title">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">${esc(t.heading)}</a> <span aria-hidden="true">/</span>
+            <a href="../#${game.arc}">${esc(t.groups[gameGroups.indexOf(game.arc)])}</a></p>
+          <h1 id="game-title">${esc(title)}</h1>
+          <p class="cover-description">${esc(description)}</p>
+        </div>${renderCover(game, title, t)}
       </div>
     </section>
     <div class="wrap game-detail">

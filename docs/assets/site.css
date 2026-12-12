@@ -171,3 +171,47 @@ footer { border-top: 1px solid var(--line); }
   .game-grid { grid-template-columns: 1fr; }
   .game-facts { grid-template-columns: 1fr; gap: .75rem; }
 }
+
+.game-cover {
+  --tint: #18283b;
+  background: linear-gradient(115deg, var(--bg) 13%, var(--tint));
+  border-bottom: 1px solid var(--line);
+}
+.game-cover.liberl { --tint: #263929; }
+.game-cover.crossbell { --tint: #19404b; }
+.game-cover.erebonia { --tint: #442c39; }
+.game-cover.bridge { --tint: #21384e; }
+.game-cover.calvard { --tint: #3c3051; }
+.game-cover.spinoffs { --tint: #3c3224; }
+.game-cover-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, .85fr);
+  align-items: center;
+  gap: clamp(1.3rem, 5vw, 5rem);
+  padding-block: clamp(2rem, 5vw, 4.25rem);
+  min-height: 24rem;
+}
+.cover-copy .breadcrumbs { color: var(--muted); font-size: .875rem; margin-bottom: .85rem; }
+.cover-copy h1 { font-size: clamp(2.25rem, 6vw, 4.8rem); overflow-wrap: anywhere; }
+.cover-copy .cover-description { color: var(--muted); margin-top: .85rem; max-width: 36rem; }
+.cover-art { margin: 0; width: 100%; justify-self: center; }
+.cover-art.portrait { max-width: 18.75rem; }
+.cover-art.landscape { max-width: 28.75rem; }
+.cover-art img {
+  display: block;
+  border: 1px solid #778392;
+  border-radius: .5rem;
+  box-shadow: 0 1rem 2.4rem #0005;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+}
+.cover-art figcaption { margin-top: .7rem; font-size: .875rem; }
+.cover-announcement { padding: 1rem 1.2rem; border-block-start: 1px solid var(--gold); background: #0b152288; }
+.cover-announcement p { margin-bottom: .5rem; color: var(--muted); }
+
+@media (max-width: 42rem) {
+  .game-cover-inner { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .cover-art, .cover-announcement { justify-self: start; }
+  .cover-art.portrait { max-width: min(100%, 13rem); }
+}

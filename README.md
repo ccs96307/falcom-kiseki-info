@@ -15,11 +15,13 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 各語言下的 `games/` 是作品總覽，`games/<id>/` 是同一筆作品的四語詳情頁。作品、版本及來源維護在 `src/games.mjs`。版本資料以各地區發行商公告為準，作品標題的網站翻譯與遊戲本身的支援語言各自記錄。
 
+作品封面使用發行商提供的 Steam 圖像、官方預告縮圖或新聞稿宣傳圖。圖片來源記錄於 `src/game-covers.mjs`，每個有圖像的作品頁都連到原來源。尚未公布專屬主視覺的條目會顯示公告連結。
+
 ## GitHub Pages
 
 [GitHub Pages](https://github.com/ccs96307/falcom-kiseki-info/settings/pages) 從 `gh-pages` 根目錄發布。網站網址為 [ccs96307.github.io/falcom-kiseki-info](https://ccs96307.github.io/falcom-kiseki-info/)。
 
-在 `main` 重新產生並提交更新後，推送程式碼並將 `docs/` 發布到 `gh-pages`。
+在 `main` 重新產生並提交更新後，透過終端機推送程式碼，並將 `docs/` 推至 `gh-pages`。發布工作流程位於 `docs/.github/workflows/publish.yml`，分割後會出現在 `gh-pages` 分支的工作流程目錄，並於推送時部署。
 
 ```sh
 git push origin main
