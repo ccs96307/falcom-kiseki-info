@@ -113,12 +113,12 @@ export const editions = {
   zero: [
     edition('2012-10-18', 'jp', ['PS Vita'], jp, 'https://www.kadokawa.co.jp/product/game1533/', evolution),
     edition('2020-04-23', 'jp', ['PS4'], jp, falcom + '/games-data/zerokai', kai),
-    edition('2026-09-10', 'west', ['Switch 2', 'PS5'], ['en'], 'https://nisamerica.com/games/crossbell/', english),
+    edition('2026-09-10', 'west', ['Switch 2', 'PS5'], ['en'], 'https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch-2/', english),
   ],
   azure: [
     edition('2014-06-12', 'jp', ['PS Vita'], jp, 'https://www.kadokawa.co.jp/product/game1529/', evolution),
     edition('2020-05-28', 'jp', ['PS4'], jp, falcom + '/zeroao/', kai),
-    edition('2026-09-10', 'west', ['Switch 2', 'PS5'], ['en'], 'https://nisamerica.com/games/crossbell/', english),
+    edition('2026-09-10', 'west', ['Switch 2', 'PS5'], ['en'], 'https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-to-azure-switch-2/', english),
   ],
   'cold-steel': [edition('2018-03-08', 'jp', ['PS4'], jp, falcom + '/sen/product.html', kai)],
   'cold-steel-2': [edition('2018-04-26', 'jp', ['PS4'], jp, falcom + '/sen2/', kai)],
