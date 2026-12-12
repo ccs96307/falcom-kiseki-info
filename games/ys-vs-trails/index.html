@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/ys-vs-trails/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/ys-vs-trails/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/ys-vs-trails/">
-  <link rel="stylesheet" href="../../assets/site.css?v=ac404f645cb3">
+  <link rel="stylesheet" href="../../assets/site.css?v=f5f8038802a3">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -46,6 +46,27 @@
       </div>
     </section>
     <div class="wrap game-detail">
+      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
+        data-embed="https://embed.music.apple.com/us/album/493223842?i=493223843" data-track="D.A.Y./BREAK" data-autoplay="false">
+        <div class="music-strip">
+          <span class="music-symbol" aria-hidden="true">♫</span>
+          <div class="music-title">
+            <h2 id="game-music-title">作品音樂</h2>
+            <strong>D.A.Y./BREAK</strong>
+            <p>主題曲 · Falcom Sound Team jdk</p>
+          </div>
+          <div class="music-actions">
+            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
+              data-open="播放音樂" data-close="關閉播放器" aria-expanded="false" aria-controls="music-slot"><span>播放音樂</span></button>
+            <a href="https://music.apple.com/us/album/493223842?i=493223843">在 Apple Music 開啟 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="music-slot" id="music-slot" data-music-slot hidden></div>
+        <div class="music-preferences" data-music-preference hidden>
+          <label><input type="checkbox" data-music-auto> 進入作品頁時自動開啟播放器</label>
+          <p data-music-hint hidden>部分瀏覽器或音源需要在播放器內按下播放。</p>
+        </div>
+      </section>
       <dl class="game-facts">
         <div><dt>作品類型</dt><dd>外傳／衍生</dd></div>
         <div><dt>日本首發／開服日期</dt><dd><time datetime="2010-07-29">2010-07-29</time></dd></div>
@@ -67,5 +88,6 @@
     </div>
   </footer>
   <script src="../../assets/site.js?v=c6bc38de2b6a" defer></script>
+  <script src="../../assets/game-music.js" defer></script>
 </body>
 </html>

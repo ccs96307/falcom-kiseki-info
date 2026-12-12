@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/sky-2nd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/sky-2nd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/sky-2nd/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=ac404f645cb3">
+  <link rel="stylesheet" href="../../../assets/site.css?v=f5f8038802a3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,6 +46,27 @@
       </div>
     </section>
     <div class="wrap game-detail">
+      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
+        data-embed="https://www.youtube-nocookie.com/embed/6NiqCCKaed4?playsinline=1&amp;rel=0" data-track="銀の意志 金の翼" data-autoplay="true">
+        <div class="music-strip">
+          <span class="music-symbol" aria-hidden="true">♫</span>
+          <div class="music-title">
+            <h2 id="game-music-title">Game music</h2>
+            <strong>銀の意志 金の翼</strong>
+            <p>Opening theme · Nihon Falcom</p>
+          </div>
+          <div class="music-actions">
+            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
+              data-open="Play music" data-close="Close player" aria-expanded="false" aria-controls="music-slot"><span>Play music</span></button>
+            <a href="https://www.youtube.com/watch?v=6NiqCCKaed4">Open in YouTube <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="music-slot music-video" id="music-slot" data-music-slot hidden></div>
+        <div class="music-preferences" data-music-preference hidden>
+          <label><input type="checkbox" data-music-auto> Open the player automatically on game pages</label>
+          <p data-music-hint hidden>Some browsers and providers require you to press play in the player.</p>
+        </div>
+      </section>
       <dl class="game-facts">
         <div><dt>Game type</dt><dd>Remake</dd></div>
         <div><dt>Japanese launch date</dt><dd><time datetime="2026-09-17">2026-09-17</time></dd></div>
@@ -101,5 +122,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js?v=c6bc38de2b6a" defer></script>
+  <script src="../../../assets/game-music.js" defer></script>
 </body>
 </html>
