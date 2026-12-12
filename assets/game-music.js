@@ -8,8 +8,7 @@ const preferenceKey = 'trails-archive:music-auto';
 
 function rememberPreference(enabled) {
   try {
-    if (enabled) localStorage.setItem(preferenceKey, '1');
-    else localStorage.removeItem(preferenceKey);
+    localStorage.setItem(preferenceKey, enabled ? '1' : '0');
   } catch {
     // The controls still work when the browser blocks storage.
   }
@@ -20,14 +19,12 @@ function showPlayer() {
 
   const frame = document.createElement('iframe');
   const url = new URL(musicPanel.dataset.embed);
-  if (musicPanel.dataset.autoplay === 'true') url.searchParams.set('autoplay', '1');
+  url.searchParams.set('autoplay', '1');
   frame.title = musicPanel.dataset.track;
   frame.src = url.href;
   frame.referrerPolicy = 'strict-origin-when-cross-origin';
-  frame.allow = musicPanel.dataset.autoplay === 'true'
-    ? 'autoplay; encrypted-media; picture-in-picture; fullscreen'
-    : 'autoplay; encrypted-media';
-  frame.allowFullscreen = musicPanel.dataset.autoplay === 'true';
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.allowFullscreen = true;
   slot.replaceChildren(frame);
   slot.hidden = false;
   status.hidden = false;
@@ -43,11 +40,15 @@ function closePlayer() {
   toggleLabel.textContent = toggle.dataset.open;
 }
 
-try {
-  auto.checked = localStorage.getItem(preferenceKey) === '1';
-} catch {
-  auto.checked = false;
+function autoplayEnabled() {
+  try {
+    return localStorage.getItem(preferenceKey) !== '0';
+  } catch {
+    return true;
+  }
 }
+
+auto.checked = autoplayEnabled();
 if (auto.checked) showPlayer();
 
 toggle.addEventListener('click', () => {
@@ -68,11 +69,13 @@ auto.addEventListener('change', () => {
 
 window.addEventListener('pagehide', closePlayer);
 window.addEventListener('pageshow', event => {
-  if (event.persisted && auto.checked && slot.hidden) showPlayer();
+  if (!event.persisted) return;
+  auto.checked = autoplayEnabled();
+  if (auto.checked) showPlayer();
 });
 window.addEventListener('storage', event => {
   if (event.key !== preferenceKey && event.key !== null) return;
-  auto.checked = event.newValue === '1';
+  auto.checked = event.newValue !== '0';
   if (!auto.checked) closePlayer();
 });
 
