@@ -215,3 +215,38 @@ footer { border-top: 1px solid var(--line); }
   .cover-art, .cover-announcement { justify-self: start; }
   .cover-art.portrait { max-width: min(100%, 13rem); }
 }
+
+.lore-filters {
+  grid-template-columns: minmax(9rem, 2fr) minmax(10rem, 1fr) auto;
+  margin-top: 1.25rem;
+}
+.lore-note { margin-bottom: .55rem; color: var(--muted); }
+.year-group { margin: 2rem 0 0; }
+.year-group h2 { color: var(--gold); font-variant-numeric: tabular-nums; }
+.event-list { list-style: none; padding: 0; margin: .85rem 0 0; display: grid; gap: .75rem; }
+.lore-event { border-inline-start: 2px solid #88765b; }
+.lore-event:target { outline: 2px solid var(--gold); outline-offset: 3px; }
+.lore-event h3 { margin: 0 0 .45rem; font-size: 1.18rem; }
+.lore-event > p:not(.eyebrow) { margin: 0 0 .55rem; }
+.lore-event .event-date { color: var(--gold); font-size: .875rem; font-variant-numeric: tabular-nums; }
+.event-meta { display: grid; grid-template-columns: 1fr .8fr 1.35fr; gap: .7rem 1rem; margin: .9rem 0 0; }
+.event-meta dt { margin-bottom: .23rem; font-size: .875rem; color: var(--muted); font-weight: 600; }
+.event-meta dd { margin: 0; overflow-wrap: anywhere; }
+.lore-links { display: flex; flex-wrap: wrap; column-gap: 1.25rem; row-gap: .25rem; list-style: none; padding: 0; margin: .45rem 0; }
+.lore-event .lore-links { margin: 0; font-size: .9375rem; }
+.event-spoiler summary { cursor: pointer; color: var(--gold); width: fit-content; }
+.event-spoiler[open] summary { margin-bottom: .7rem; }
+.name-list { margin: .55rem 0 0; }
+.name-row { display: grid; grid-template-columns: minmax(6rem, .25fr) minmax(0, 1fr); gap: .5rem 1rem; border-bottom: 1px solid var(--line); padding: .7rem 0; }
+.name-row:last-child { border-bottom: none; padding-bottom: 0; }
+.name-row dt, .name-row span { color: var(--muted); font-size: .9375rem; }
+.name-row dd { display: grid; gap: .2rem; margin: 0; }
+.profile-events h2 { margin-bottom: .65rem; }
+
+@media (max-width: 39rem) {
+  .sections { justify-content: flex-start; gap: .05rem .5rem; }
+  .lore-filters { grid-template-columns: minmax(0, 1fr) auto; }
+  .lore-filters label:first-child { grid-column: 1 / -1; }
+  .event-meta { grid-template-columns: minmax(0, 1fr); }
+}
+.panel .name-variant { margin: .85rem 0 0; padding-top: .65rem; border-top: 1px solid var(--line); }

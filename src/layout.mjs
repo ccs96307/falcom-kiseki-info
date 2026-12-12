@@ -1,4 +1,5 @@
 import { locales } from './locales.mjs';
+import { loreCopy } from './lore-copy.mjs';
 
 const siteUrl = 'https://ccs96307.github.io/falcom-kiseki-info/';
 const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
@@ -28,10 +29,17 @@ export function renderLayout(locale, { route = '', title, description, content, 
         <a href="${root + pagePath(lang, route)}" lang="${lang}" hreflang="${lang}"${lang === locale ? ' aria-current="page"' : ''}>${escapeHtml(locales[lang].language)}</a>`).join('');
   const alternateLinks = [...languages, 'x-default'].map(lang =>
     `<link rel="alternate" hreflang="${lang}" href="${siteUrl + pagePath(lang === 'x-default' ? defaultLocale : lang, route)}">`).join('\n  ');
-  const nav = sections.map((section, i) => {
-    const active = i === 0 && route === 'games/' ? ' aria-current="page"' : '';
-    const href = i === 0 ? home + 'games/' : (route ? home : '') + '#' + section;
-    return `<a href="${href}"${active}>${escapeHtml(t.nav[i])}</a>`;
+  const lore = loreCopy[locale];
+  const navItems = [
+    ['games/', t.nav[0]],
+    ['timeline/', lore.timeline],
+    ['characters/', lore.characters],
+    ...sections.slice(1).map((section, i) => ['#' + section, t.nav[i + 1]]),
+  ];
+  const nav = navItems.map(([destination, label]) => {
+    const active = route === destination ? ' aria-current="page"' : '';
+    const href = destination.startsWith('#') && !route ? destination : home + destination;
+    return `<a href="${href}"${active}>${escapeHtml(label)}</a>`;
   }).join('');
 
   return `<!doctype html>

@@ -2,6 +2,9 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { locales } from './locales.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { games } from './games.mjs';
+import { characters } from './characters.mjs';
+import { loreCopy } from './lore-copy.mjs';
+import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
 import { renderCatalog, renderGame } from './game-pages.mjs';
 import { escapeHtml, languages, pagePath, renderLayout } from './layout.mjs';
 
@@ -14,6 +17,7 @@ const news = [
 function renderHome(locale) {
   const t = locales[locale];
   const gameText = gameCopy[locale];
+  const lore = loreCopy[locale];
   const [storyTitle, storyText, storyLink] = t.story.map(escapeHtml);
   const [guideTitle, guideText, guideLink] = t.guide.map(escapeHtml);
   const [merchTitle, merchText, merchLink, merchExample] = t.merch.map(escapeHtml);
@@ -56,7 +60,11 @@ function renderHome(locale) {
         <p class="eyebrow">${escapeHtml(t.nav[1])}</p>
         <h2>${storyTitle}</h2>
         <p>${storyText}</p>
-        <a href="#liberl" data-open-arc>${storyLink}</a>
+        <ul class="lore-links">
+          <li><a href="timeline/">${escapeHtml(lore.timelineTitle)}</a></li>
+          <li><a href="characters/">${escapeHtml(lore.characterTitle)}</a></li>
+          <li><a href="#liberl" data-open-arc>${storyLink}</a></li>
+        </ul>
       </section>
       <section id="guides" class="panel">
         <p class="eyebrow">${escapeHtml(t.nav[2])}</p>
@@ -93,6 +101,11 @@ async function writePage(locale, route, html) {
 for (const locale of languages) {
   await writePage(locale, '', renderHome(locale));
   await writePage(locale, 'games/', renderCatalog(locale));
+  await writePage(locale, 'timeline/', renderTimeline(locale));
+  await writePage(locale, 'characters/', renderCharacterIndex(locale));
+  for (const person of characters) {
+    await writePage(locale, `characters/${person.id}/`, renderCharacter(locale, person));
+  }
   for (const game of games) {
     await writePage(locale, `games/${game.id}/`, renderGame(locale, game));
   }

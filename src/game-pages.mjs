@@ -2,6 +2,7 @@ import { gameCovers } from './game-covers.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { editions, gameGroups, gameReferences, games } from './games.mjs';
 import { escapeHtml as esc, renderLayout } from './layout.mjs';
+import { renderGameLore } from './lore-pages.mjs';
 
 const allPlatforms = [...new Set(games.flatMap(game => game.platforms))].sort();
 
@@ -130,7 +131,7 @@ export function renderGame(locale, game) {
         <div><dt>${esc(t.type)}</dt><dd>${esc(t.types[game.type])}</dd></div>
         <div><dt>${esc(t.date)}</dt><dd>${dateLabel(game.date, t)}</dd></div>
         <div><dt>${esc(t.platform)}</dt><dd>${esc(game.platforms.join(' · ') || t.undated)}</dd></div>
-      </dl>${entries.length ? renderEditions(locale, t, entries) : ''}${related.length ? `
+      </dl>${renderGameLore(locale, game.id)}${entries.length ? renderEditions(locale, t, entries) : ''}${related.length ? `
       <section class="panel">
         <h2>${esc(t.related)}</h2>
         <ul class="detail-links">${related.map(other => `<li><a href="../${other.id}/">${esc(other.title[locale])}</a></li>`).join('')}</ul>

@@ -12,6 +12,7 @@ document.querySelector('[data-open-arc]')?.addEventListener('click', () => {
 
 document.querySelectorAll('.languages a').forEach(link => {
   link.addEventListener('click', () => {
+    link.search = location.search;
     link.hash = location.hash;
   });
 });
