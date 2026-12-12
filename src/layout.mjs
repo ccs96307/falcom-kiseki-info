@@ -8,8 +8,13 @@ const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
 const sections = ['games', 'story', 'guides', 'news', 'merch'];
 const defaultLocale = 'zh-Hant';
 const paths = { 'zh-Hant': '', 'zh-Hans': 'zh-hans/', ja: 'ja/', en: 'en/' };
-const stylesheet = readFileSync(new URL('../docs/assets/site.css', import.meta.url));
-const stylesheetVersion = createHash('sha256').update(stylesheet).digest('hex').slice(0, 12);
+function versionedAsset(name) {
+  const asset = readFileSync(new URL(`../docs/assets/${name}`, import.meta.url));
+  const version = createHash('sha256').update(asset).digest('hex').slice(0, 12);
+  return `assets/${name}?v=${version}`;
+}
+const stylesheet = versionedAsset('site.css');
+const siteScript = versionedAsset('site.js');
 export const languages = Object.keys(locales);
 
 export function pagePath(locale, route = '') {
@@ -60,7 +65,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
   <link rel="canonical" href="${siteUrl + path}">
   ${alternateLinks}
-  <link rel="stylesheet" href="${root}assets/site.css?v=${stylesheetVersion}">
+  <link rel="stylesheet" href="${root + stylesheet}">
 </head>
 <body>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>
@@ -81,7 +86,7 @@ ${content}
       <a href="${repository}">GitHub</a>
     </div>
   </footer>
-  <script src="${root}assets/site.js" defer></script>${script ? `\n  <script src="${root}assets/${script}" defer></script>` : ''}
+  <script src="${root + siteScript}" defer></script>${script ? `\n  <script src="${root}assets/${script}" defer></script>` : ''}
 </body>
 </html>
 `;

@@ -381,3 +381,158 @@ footer { border-top: 1px solid var(--line); }
   .cover-card-copy { padding: .65rem; }
   .cover-card-copy .game-platforms { font-size: .75rem; }
 }
+
+/* Atmosphere and interaction */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero::before {
+  background:
+    radial-gradient(ellipse at 74% 52%, transparent 0 39%, #d5a66d25 39.2% 39.4%, transparent 39.6% 48%, #d5a66d1c 48.2% 48.4%, transparent 48.6%),
+    repeating-linear-gradient(90deg, #a6c4d70e 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(0deg, #a6c4d70e 0 1px, transparent 1px 64px);
+}
+.hero::after {
+  background:
+    radial-gradient(circle at 8% 23%, #eacf98 0 1px, transparent 3px),
+    radial-gradient(circle at 30% 12%, #cb9e63 0 2px, transparent 6px),
+    radial-gradient(circle at 47% 73%, #eacf98 0 2px, transparent 6px),
+    radial-gradient(circle at 58% 10%, #e7a962 0 1px, transparent 5px),
+    radial-gradient(circle at 85% 89%, #e7a962 0 2px, transparent 6px),
+    radial-gradient(circle at 94% 17%, #eacf98 0 2px, transparent 5px),
+    radial-gradient(ellipse at 61% 48%, #3a7a8b45, transparent 60%);
+  opacity: .65;
+}
+.hero-map-image {
+  position: relative;
+  isolation: isolate;
+}
+.hero-map-image::before,
+.hero-map-image::after,
+.cover-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+}
+.hero-map-image::before {
+  background: linear-gradient(115deg, transparent 20%, #ffe8bd26 47%, #ffdfa564 49%, #fff3db29 52%, transparent 65%);
+}
+.hero-map-image::after,
+.cover-tile::after {
+  background: radial-gradient(circle at var(--pointer-x, 50%) var(--pointer-y, 50%), #fff7da6e, transparent 55%);
+}
+.cover-tile { overflow: clip; }
+
+.sections a {
+  position: relative;
+}
+.sections a::after {
+  content: "";
+  position: absolute;
+  inset: auto .38rem .15rem;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.sections a:is(:hover, :focus-visible, [aria-current])::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero::after { animation: drift-light 4s ease-out 1; }
+  .hero-copy > *, .hero-map, .catalog-intro .wrap, .game-cover .cover-copy {
+    animation: arrive .57s cubic-bezier(.16, 1, .3, 1) backwards;
+  }
+  .hero-copy h1 { animation-delay: 60ms; }
+  .hero-description { animation-delay: 130ms; }
+  .hero-actions { animation-delay: 195ms; }
+  .hero-map { animation-delay: 145ms; }
+  .hero-map-image::before { animation: map-sweep 1.35s .45s ease-in-out backwards; }
+  .motion-entered { animation: arrive .47s var(--reveal-delay, 0ms) cubic-bezier(.16, 1, .3, 1) backwards; }
+  .lore-event.motion-entered { animation-name: arrive-event; }
+  .portrait-panel[role="tabpanel"] img { animation: portrait-appear .38s ease-out both; }
+  .arc[open] .arc-games, .event-spoiler[open] > :not(summary) { animation: arrive .27s ease-out backwards; }
+
+  .sections a::after, .arc summary::after { transition: transform .22s ease; }
+  .button, .portrait-tabs button { transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .2s ease; }
+  .button:active, .portrait-tabs button:active { transform: translateY(1px); }
+
+  @media (min-width: 52rem) {
+    .hero-map-image, .cover-tile img { transition: transform .28s ease-out; }
+    .hero-map-image::after, .cover-tile::after { transition: opacity .3s ease; }
+    .hero-map.motion-pointed .hero-map-image {
+      transform: perspective(1100px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+    }
+    .motion-pointed.cover-tile img {
+      transform: perspective(750px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) scale(1.045);
+    }
+    .hero-map.motion-pointed .hero-map-image::after, .motion-pointed.cover-tile::after { opacity: .75; }
+  }
+  @media (hover: hover) { .hero-actions .button:hover { transform: translateY(-2px); } }
+
+  @supports (animation-timeline: scroll()) {
+    .site-header::after {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 5;
+      height: 2px;
+      background: linear-gradient(90deg, #a18253, #ffdca0 70%, #fff4d8);
+      box-shadow: 0 0 9px #ebba73ad;
+      pointer-events: none;
+      transform-origin: left;
+      animation: scroll-meter linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) {
+    animation-duration: .22s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-card { transition: none; }
+}
+
+@keyframes arrive {
+  from { opacity: .45; transform: translateY(13px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes arrive-event {
+  from { opacity: .5; transform: translateY(12px); border-inline-start-color: #d09c54; }
+  to { opacity: 1; transform: none; }
+}
+@keyframes portrait-appear {
+  from { opacity: .25; transform: scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes map-sweep {
+  0% { opacity: 0; transform: translateX(-95%); }
+  34% { opacity: .9; }
+  100% { opacity: 0; transform: translateX(93%); }
+}
+@keyframes drift-light {
+  from { opacity: .16; transform: translateY(19px); }
+  60% { opacity: .88; }
+  to { opacity: .65; transform: none; }
+}
+@keyframes scroll-meter {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
