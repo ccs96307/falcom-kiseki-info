@@ -30,11 +30,45 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">人物索引</a> <span aria-hidden="true">/</span> <a href="../#crossbell">クロスベル編</a></p>
-        <h1>ランディ・オルランド</h1>
-        <p>クロスベル警備隊の元隊員で、のちに特務支援課に加わる。</p>
+    <section class="game-cover character-cover crossbell">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">人物索引</a> <span aria-hidden="true">/</span> <a href="../#crossbell">クロスベル編</a></p>
+          <h1>ランディ・オルランド</h1>
+          <p class="cover-description">クロスベル警備隊の元隊員で、のちに特務支援課に加わる。</p>
+        </div>
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">公式立ち絵</h2>
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>
+            <button type="button" role="tab" id="art-tab-reverie" aria-controls="art-reverie"
+              aria-selected="true" tabindex="0">創の軌跡</button>
+            <button type="button" role="tab" id="art-tab-azure" aria-controls="art-azure"
+              aria-selected="false" tabindex="-1">碧の軌跡</button>
+            <button type="button" role="tab" id="art-tab-zero" aria-controls="art-zero"
+              aria-selected="false" tabindex="-1">零の軌跡</button>
+          </div>
+          <figure class="portrait-panel" id="art-reverie" role="tabpanel" aria-labelledby="art-tab-reverie" tabindex="0">
+            <div class="portrait-frame">
+              <img src="https://www.cloudedleopardent.com/game/hajimari/zh/assets/story/crossbell/chr/visual/randy.png" alt="ランディ・オルランド · 創の軌跡"
+                referrerpolicy="no-referrer" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/hajimari/zh/story/crossbell.html">Clouded Leopard Entertainment</a> · <a href="../../games/reverie/">創の軌跡</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-azure" role="tabpanel" aria-labelledby="art-tab-azure" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://thelegendofheroes.com/crossbell/azure/img/characters/randy.webp" alt="ランディ・オルランド · 碧の軌跡"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://thelegendofheroes.com/crossbell/azure/character">NIS America</a> · <a href="../../games/azure/">碧の軌跡</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-zero" role="tabpanel" aria-labelledby="art-tab-zero" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/images/character/randy.png" alt="ランディ・オルランド · 零の軌跡"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立ち絵の出典 · <a href="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/#character">Clouded Leopard Entertainment</a> · <a href="../../games/zero/">零の軌跡</a></figcaption>
+          </figure>
+        </section>
       </div>
     </section>
     <div class="wrap game-detail">
@@ -68,8 +102,8 @@
         </dl>
       </section>
       <section class="panel">
-        <h2>関連作品</h2>
-        <ul class="lore-links"><li><a href="../../games/zero/">零の軌跡</a></li><li><a href="../../games/azure/">碧の軌跡</a></li><li><a href="../../games/reverie/">創の軌跡</a></li></ul>
+        <h2>出典を確認した登場作品</h2>
+        <ul class="lore-links"><li><a href="../../games/reverie/">創の軌跡</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/hajimari/zh/story/crossbell.html" title="Clouded Leopard Entertainment">出典を確認</a></li><li><a href="../../games/azure/">碧の軌跡</a> <a class="appearance-source" href="https://thelegendofheroes.com/crossbell/azure/character" title="NIS America">出典を確認</a></li><li><a href="../../games/zero/">零の軌跡</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/#character" title="Clouded Leopard Entertainment">出典を確認</a></li></ul>
       </section>
       <section class="profile-events">
         <h2>人物年表</h2>
@@ -111,5 +145,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js" defer></script>
+  <script src="../../../assets/portraits.js" defer></script>
 </body>
 </html>

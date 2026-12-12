@@ -30,11 +30,54 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">Character index</a> <span aria-hidden="true">/</span> <a href="../#crossbell">Crossbell arc</a></p>
-        <h1>Elie MacDowell</h1>
-        <p>Mayor MacDowell’s granddaughter, who joins the Special Support Section after studying abroad.</p>
+    <section class="game-cover character-cover crossbell">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">Character index</a> <span aria-hidden="true">/</span> <a href="../#crossbell">Crossbell arc</a></p>
+          <h1>Elie MacDowell</h1>
+          <p class="cover-description">Mayor MacDowell’s granddaughter, who joins the Special Support Section after studying abroad.</p>
+        </div>
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">Official character art</h2>
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>
+            <button type="button" role="tab" id="art-tab-reverie" aria-controls="art-reverie"
+              aria-selected="true" tabindex="0">Trails into Reverie</button>
+            <button type="button" role="tab" id="art-tab-cold-steel-4" aria-controls="art-cold-steel-4"
+              aria-selected="false" tabindex="-1">Trails of Cold Steel IV</button>
+            <button type="button" role="tab" id="art-tab-azure" aria-controls="art-azure"
+              aria-selected="false" tabindex="-1">Trails to Azure</button>
+            <button type="button" role="tab" id="art-tab-zero" aria-controls="art-zero"
+              aria-selected="false" tabindex="-1">Trails from Zero</button>
+          </div>
+          <figure class="portrait-panel" id="art-reverie" role="tabpanel" aria-labelledby="art-tab-reverie" tabindex="0">
+            <div class="portrait-frame">
+              <img src="https://www.cloudedleopardent.com/game/hajimari/zh/assets/story/crossbell/chr/visual/elie.png" alt="Elie MacDowell · Trails into Reverie"
+                referrerpolicy="no-referrer" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>Artwork source · <a href="https://www.cloudedleopardent.com/game/hajimari/zh/story/crossbell.html">Clouded Leopard Entertainment</a> · <a href="../../games/reverie/">Trails into Reverie</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-cold-steel-4" role="tabpanel" aria-labelledby="art-tab-cold-steel-4" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://thelegendofheroes.com/tocs4/assets/character/detail/visual/elie.png" alt="Elie MacDowell · Trails of Cold Steel IV"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>Artwork source · <a href="https://thelegendofheroes.com/tocs4/character/elie.php">NIS America</a> · <a href="../../games/cold-steel-4/">Trails of Cold Steel IV</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-azure" role="tabpanel" aria-labelledby="art-tab-azure" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://thelegendofheroes.com/crossbell/azure/img/characters/elie.webp" alt="Elie MacDowell · Trails to Azure"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>Artwork source · <a href="https://thelegendofheroes.com/crossbell/azure/character">NIS America</a> · <a href="../../games/azure/">Trails to Azure</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-zero" role="tabpanel" aria-labelledby="art-tab-zero" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/images/character/elie.png" alt="Elie MacDowell · Trails from Zero"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>Artwork source · <a href="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/#character">Clouded Leopard Entertainment</a> · <a href="../../games/zero/">Trails from Zero</a></figcaption>
+          </figure>
+        </section>
       </div>
     </section>
     <div class="wrap game-detail">
@@ -68,8 +111,8 @@
         </dl>
       </section>
       <section class="panel">
-        <h2>Related games</h2>
-        <ul class="lore-links"><li><a href="../../games/zero/">Trails from Zero</a></li><li><a href="../../games/azure/">Trails to Azure</a></li><li><a href="../../games/reverie/">Trails into Reverie</a></li></ul>
+        <h2>Verified appearances</h2>
+        <ul class="lore-links"><li><a href="../../games/reverie/">Trails into Reverie</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/hajimari/zh/story/crossbell.html" title="Clouded Leopard Entertainment">View source</a></li><li><a href="../../games/cold-steel-4/">Trails of Cold Steel IV</a> <a class="appearance-source" href="https://thelegendofheroes.com/tocs4/character/elie.php" title="NIS America">View source</a></li><li><a href="../../games/azure/">Trails to Azure</a> <a class="appearance-source" href="https://thelegendofheroes.com/crossbell/azure/character" title="NIS America">View source</a></li><li><a href="../../games/zero/">Trails from Zero</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/zeroao/nspc/zh/#character" title="Clouded Leopard Entertainment">View source</a></li></ul>
       </section>
       <section class="profile-events">
         <h2>Character chronology</h2>
@@ -125,5 +168,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js" defer></script>
+  <script src="../../../assets/portraits.js" defer></script>
 </body>
 </html>

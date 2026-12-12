@@ -30,11 +30,45 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">Character index</a> <span aria-hidden="true">/</span> <a href="../#calvard">Calvard arc</a></p>
-        <h1>Elaine Auclair</h1>
-        <p>An A-rank bracer in Calvard and Van’s childhood friend.</p>
+    <section class="game-cover character-cover calvard">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">Character index</a> <span aria-hidden="true">/</span> <a href="../#calvard">Calvard arc</a></p>
+          <h1>Elaine Auclair</h1>
+          <p class="cover-description">An A-rank bracer in Calvard and Van’s childhood friend.</p>
+        </div>
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">Official character art</h2>
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>
+            <button type="button" role="tab" id="art-tab-horizon" aria-controls="art-horizon"
+              aria-selected="true" tabindex="0">Trails beyond the Horizon</button>
+            <button type="button" role="tab" id="art-tab-daybreak-2" aria-controls="art-daybreak-2"
+              aria-selected="false" tabindex="-1">Trails through Daybreak II</button>
+            <button type="button" role="tab" id="art-tab-daybreak" aria-controls="art-daybreak"
+              aria-selected="false" tabindex="-1">Trails through Daybreak</button>
+          </div>
+          <figure class="portrait-panel" id="art-horizon" role="tabpanel" aria-labelledby="art-tab-horizon" tabindex="0">
+            <div class="portrait-frame">
+              <img src="https://www.cloudedleopardent.com/game/kai/zh/assets/character/single/illust/elaine.webp" alt="Elaine Auclair · Trails beyond the Horizon"
+                referrerpolicy="no-referrer" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>Artwork source · <a href="https://www.cloudedleopardent.com/game/kai/zh/character/elaine.html">Clouded Leopard Entertainment</a> · <a href="../../games/horizon/">Trails beyond the Horizon</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-daybreak-2" role="tabpanel" aria-labelledby="art-tab-daybreak-2" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/kuro2/zh/assets/character/single/illust/elaine.webp" alt="Elaine Auclair · Trails through Daybreak II"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>Artwork source · <a href="https://www.cloudedleopardent.com/game/kuro2/zh/character/elaine.html">Clouded Leopard Entertainment</a> · <a href="../../games/daybreak-2/">Trails through Daybreak II</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-daybreak" role="tabpanel" aria-labelledby="art-tab-daybreak" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.cloudedleopardent.com/game/kuro/zh/assets/character/individual/chara/sub/elaine.png" alt="Elaine Auclair · Trails through Daybreak"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>Artwork source · <a href="https://www.cloudedleopardent.com/game/kuro/zh/character/elaine.html">Clouded Leopard Entertainment</a> · <a href="../../games/daybreak/">Trails through Daybreak</a></figcaption>
+          </figure>
+        </section>
       </div>
     </section>
     <div class="wrap game-detail">
@@ -68,8 +102,8 @@
         </dl>
       </section>
       <section class="panel">
-        <h2>Related games</h2>
-        <ul class="lore-links"><li><a href="../../games/daybreak/">Trails through Daybreak</a></li><li><a href="../../games/daybreak-2/">Trails through Daybreak II</a></li><li><a href="../../games/horizon/">Trails beyond the Horizon</a></li></ul>
+        <h2>Verified appearances</h2>
+        <ul class="lore-links"><li><a href="../../games/horizon/">Trails beyond the Horizon</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/kai/zh/character/elaine.html" title="Clouded Leopard Entertainment">View source</a></li><li><a href="../../games/daybreak-2/">Trails through Daybreak II</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/kuro2/zh/character/elaine.html" title="Clouded Leopard Entertainment">View source</a></li><li><a href="../../games/daybreak/">Trails through Daybreak</a> <a class="appearance-source" href="https://www.cloudedleopardent.com/game/kuro/zh/character/elaine.html" title="Clouded Leopard Entertainment">View source</a></li></ul>
       </section>
       <section class="profile-events">
         <h2>Character chronology</h2>
@@ -97,5 +131,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js" defer></script>
+  <script src="../../../assets/portraits.js" defer></script>
 </body>
 </html>

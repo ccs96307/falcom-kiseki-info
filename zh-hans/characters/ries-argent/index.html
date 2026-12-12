@@ -30,11 +30,36 @@
   </header>
   <main id="main" tabindex="-1">
 
-    <section class="catalog-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">角色索引</a> <span aria-hidden="true">/</span> <a href="../#liberl">利贝尔篇</a></p>
-        <h1>莉丝</h1>
-        <p>七耀教会的修女。与凯文前往利贝尔执行任务。</p>
+    <section class="game-cover character-cover liberl">
+      <div class="wrap game-cover-inner">
+        <div class="cover-copy">
+          <p class="breadcrumbs"><a href="../">角色索引</a> <span aria-hidden="true">/</span> <a href="../#liberl">利贝尔篇</a></p>
+          <h1>莉丝</h1>
+          <p class="cover-description">七耀教会的修女。与凯文前往利贝尔执行任务。</p>
+        </div>
+        <section class="character-art" aria-labelledby="portrait-heading" data-portrait-gallery>
+          <h2 id="portrait-heading">官方立绘</h2>
+          <div class="portrait-tabs" role="tablist" aria-labelledby="portrait-heading" hidden>
+            <button type="button" role="tab" id="art-tab-azure" aria-controls="art-azure"
+              aria-selected="true" tabindex="0">碧之轨迹</button>
+            <button type="button" role="tab" id="art-tab-sky-3rd" aria-controls="art-sky-3rd"
+              aria-selected="false" tabindex="-1">空之轨迹 the 3rd</button>
+          </div>
+          <figure class="portrait-panel" id="art-azure" role="tabpanel" aria-labelledby="art-tab-azure" tabindex="0">
+            <div class="portrait-frame">
+              <img src="https://thelegendofheroes.com/crossbell/azure/img/characters/full/ries.webp" alt="莉丝 · 碧之轨迹"
+                referrerpolicy="no-referrer" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>立绘来源 · <a href="https://thelegendofheroes.com/crossbell/azure/character">NIS America</a> · <a href="../../games/azure/">碧之轨迹</a></figcaption>
+          </figure>
+          <figure class="portrait-panel" id="art-sky-3rd" role="tabpanel" aria-labelledby="art-tab-sky-3rd" tabindex="0" hidden>
+            <div class="portrait-frame">
+              <img data-src="https://www.falcom.co.jp/sora_3rd/character/detail/ries_01.gif" alt="莉丝 · 空之轨迹 the 3rd"
+                referrerpolicy="no-referrer" decoding="async">
+            </div>
+            <figcaption>立绘来源 · <a href="https://www.falcom.co.jp/sora_3rd/character/ries.html">Falcom</a> · <a href="../../games/sky-3rd/">空之轨迹 the 3rd</a></figcaption>
+          </figure>
+        </section>
       </div>
     </section>
     <div class="wrap game-detail">
@@ -68,8 +93,8 @@
         </dl>
       </section>
       <section class="panel">
-        <h2>相关作品</h2>
-        <ul class="lore-links"><li><a href="../../games/sky-3rd/">空之轨迹 the 3rd</a></li></ul>
+        <h2>已核实的登场作品</h2>
+        <ul class="lore-links"><li><a href="../../games/azure/">碧之轨迹</a> <a class="appearance-source" href="https://thelegendofheroes.com/crossbell/azure/character" title="NIS America">查看来源</a></li><li><a href="../../games/sky-3rd/">空之轨迹 the 3rd</a> <a class="appearance-source" href="https://www.falcom.co.jp/sora_3rd/character/ries.html" title="Falcom">查看来源</a></li></ul>
       </section>
       <section class="profile-events">
         <h2>角色年谱</h2>
@@ -97,5 +122,6 @@
     </div>
   </footer>
   <script src="../../../assets/site.js" defer></script>
+  <script src="../../../assets/portraits.js" defer></script>
 </body>
 </html>
