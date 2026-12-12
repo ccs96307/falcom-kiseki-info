@@ -16,6 +16,11 @@ export function pagePath(locale, route = '') {
   return paths[locale] + route;
 }
 
+export function pageRoot(locale, route) {
+  const depth = pagePath(locale, route).split('/').filter(Boolean).length;
+  return depth ? '../'.repeat(depth) : './';
+}
+
 export function escapeHtml(value) {
   return value.replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -25,8 +30,7 @@ export function escapeHtml(value) {
 export function renderLayout(locale, { route = '', title, description, content, script }) {
   const t = locales[locale];
   const path = pagePath(locale, route);
-  const depth = path.split('/').filter(Boolean).length;
-  const root = depth ? '../'.repeat(depth) : './';
+  const root = pageRoot(locale, route);
   const home = root + paths[locale];
   const mark = '<span class="mark" aria-hidden="true">✦</span>';
   const languageLinks = languages.map(lang => `

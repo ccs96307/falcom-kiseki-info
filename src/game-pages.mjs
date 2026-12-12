@@ -1,7 +1,7 @@
 import { gameCovers } from './game-covers.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { editions, gameGroups, gameReferences, games } from './games.mjs';
-import { escapeHtml as esc, renderLayout } from './layout.mjs';
+import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
 import { renderGameLore } from './lore-pages.mjs';
 
 const allPlatforms = [...new Set(games.flatMap(game => game.platforms))].sort();
@@ -37,20 +37,22 @@ function renderCoverTile(game, locale, link, assets, filterAttributes = '') {
 }
 
 export function renderFeaturedCovers(locale, ids) {
+  const assets = pageRoot(locale, '') + 'assets/';
   return `<ul class="game-grid cover-grid featured-covers">${ids.map(id => {
     const game = games.find(game => game.id === id);
-    return renderCoverTile(game, locale, `games/${game.id}/`, 'assets/');
+    return renderCoverTile(game, locale, `games/${game.id}/`, assets);
   }).join('')}
       </ul>`;
 }
 
 export function renderCatalog(locale) {
   const t = gameCopy[locale];
+  const assets = pageRoot(locale, 'games/') + 'assets/';
   const groups = gameGroups.map((arc, i) => `
     <section id="${arc}" class="game-group ${arc}" data-game-group>
       <h2>${esc(t.groups[i])}</h2>
       <ul class="game-grid cover-grid">${games.filter(game => game.arc === arc).map(game =>
-        renderCoverTile(game, locale, `${game.id}/`, '../assets/',
+        renderCoverTile(game, locale, `${game.id}/`, assets,
           ` data-game data-titles="${esc(Object.values(game.title).join(' '))}" data-arc="${arc}" data-type="${game.type}" data-platforms="${esc(game.platforms.join('|'))}"`)).join('')}
       </ul>
     </section>`).join('');
@@ -116,7 +118,7 @@ function renderEditions(locale, t, entries) {
       </section>`;
 }
 
-function renderCover(game, title, t) {
+function renderCover(game, title, t, assets) {
   const cover = gameCovers[game.id];
   if (!cover) {
     return `
@@ -127,7 +129,7 @@ function renderCover(game, title, t) {
   }
   return `
         <figure class="cover-art ${cover.width < cover.height ? 'portrait' : 'landscape'}">
-          <img ${coverImage(game, cover, '../../assets/')} alt="${esc(t.coverAlt.replace('{title}', title))}"
+          <img ${coverImage(game, cover, assets)} alt="${esc(t.coverAlt.replace('{title}', title))}"
             fetchpriority="high" decoding="async">
           <figcaption><a href="${esc(cover.source)}">${esc(t.coverSource)} · ${esc(cover.credit)}</a></figcaption>
         </figure>`;
@@ -137,6 +139,7 @@ export function renderGame(locale, game) {
   const t = gameCopy[locale];
   const title = game.title[locale];
   const description = game.summary[locale];
+  const route = `games/${game.id}/`;
   const entries = editions[game.id] ?? [];
   const related = games.filter(other => other.id === game.relation || other.relation === game.id);
   const content = `
@@ -147,7 +150,7 @@ export function renderGame(locale, game) {
             <a href="../#${game.arc}">${esc(t.groups[gameGroups.indexOf(game.arc)])}</a></p>
           <h1 id="game-title">${esc(title)}</h1>
           <p class="cover-description">${esc(description)}</p>
-        </div>${renderCover(game, title, t)}
+        </div>${renderCover(game, title, t, pageRoot(locale, route) + 'assets/')}
       </div>
     </section>
     <div class="wrap game-detail">
@@ -168,5 +171,5 @@ export function renderGame(locale, game) {
         </ul>
       </section>
     </div>`;
-  return renderLayout(locale, { route: `games/${game.id}/`, title, description, content });
+  return renderLayout(locale, { route, title, description, content });
 }
