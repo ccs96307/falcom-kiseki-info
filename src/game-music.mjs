@@ -38,30 +38,26 @@ export const gameMusic = {
 export const musicCopy = {
   'zh-Hant': {
     heading: '作品音樂', opening: '片頭曲', soundtrack: '原聲帶曲目', trailer: '官方預告配樂',
-    open: '播放音樂', close: '關閉播放器', source: '在 YouTube 開啟',
-    auto: '進入作品頁時自動播放',
-    hint: '如果瀏覽器擋住有聲自動播放，請在影片上按播放。',
+    close: '關閉播放器', source: '在 YouTube 開啟',
+    auto: '自動播放', autoLabel: '進入作品頁時自動播放',
     pending: '官方尚未公開主題曲。',
   },
   'zh-Hans': {
     heading: '作品音乐', opening: '片头曲', soundtrack: '原声带曲目', trailer: '官方预告配乐',
-    open: '播放音乐', close: '关闭播放器', source: '在 YouTube 打开',
-    auto: '进入作品页时自动播放',
-    hint: '如果浏览器阻止有声自动播放，请在视频上点击播放。',
+    close: '关闭播放器', source: '在 YouTube 打开',
+    auto: '自动播放', autoLabel: '进入作品页时自动播放',
     pending: '官方尚未公开主题曲。',
   },
   ja: {
     heading: '作品の音楽', opening: 'オープニング曲', soundtrack: 'サウンドトラック収録曲', trailer: '公式PVの楽曲',
-    open: '音楽を再生', close: 'プレーヤーを閉じる', source: 'YouTubeで開く',
-    auto: '作品ページで自動再生する',
-    hint: '自動再生がブロックされた場合は動画の再生ボタンを押してください。',
+    close: 'プレーヤーを閉じる', source: 'YouTubeで開く',
+    auto: '自動再生', autoLabel: '作品ページで自動再生する',
     pending: '公式の主題曲は未発表です。',
   },
   en: {
     heading: 'Game music', opening: 'Opening theme', soundtrack: 'Soundtrack track', trailer: 'Music from the official trailer',
-    open: 'Play music', close: 'Close player', source: 'Open on YouTube',
-    auto: 'Autoplay on game pages',
-    hint: 'If your browser blocks autoplay with sound, press play in the video.',
+    close: 'Close player', source: 'Open on YouTube',
+    auto: 'Autoplay', autoLabel: 'Autoplay on game pages',
     pending: 'The official theme has yet to be announced.',
   },
 };

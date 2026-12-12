@@ -33,7 +33,7 @@ export function escapeHtml(value) {
   })[char]);
 }
 
-export function renderLayout(locale, { route = '', title, description, content, script }) {
+export function renderLayout(locale, { route = '', title, description, content, script, floating = '' }) {
   const t = locales[locale];
   const path = pagePath(locale, route);
   const root = pageRoot(locale, route);
@@ -86,7 +86,7 @@ ${content}
       <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
       <a href="${repository}">GitHub</a>
     </div>
-  </footer>
+  </footer>${floating}
   <script src="${root + siteScript}" defer></script>${script ? `\n  <script src="${root + (script === 'game-music.js' ? musicScript : `assets/${script}`)}" defer></script>` : ''}
 </body>
 </html>

@@ -249,11 +249,20 @@ export function renderGameLore(locale, id) {
   const events = timeline.filter(event => event.game === id);
   if (!people.length && !events.length) return '';
   return `
-      <section class="panel" id="lore">
-        <h2>${esc(t.gameLore)}</h2>
-        ${linkedList([
-          ...people.map(person => personLink(person.id, locale, '../../')),
-          ...events.map(event => `<a href="../../timeline/#${event.id}">${esc(eventDate(event, locale, t))} · ${esc(event.spoiler ? t.spoilers : event.titles[locale])}</a>`),
-        ])}
+      <section class="panel game-lore" id="lore">
+        <h2>${esc(t.gameLore)}</h2>${people.length ? `
+        <div class="game-lore-group">
+          <h3>${esc(t.characters)}</h3>
+          <ul class="cast-grid">${people.map(person => `<li>${personLink(person.id, locale, '../../')}</li>`).join('')}</ul>
+        </div>` : ''}${events.length ? `
+        <div class="game-lore-group">
+          <h3>${esc(t.timeline)}</h3>
+          <ol class="game-event-list">${events.map(event => `
+            <li><a href="../../timeline/#${event.id}">
+              <span class="game-event-date">${esc(eventDate(event, locale, t))}</span>
+              <span>${esc(event.spoiler ? t.spoilers : event.titles[locale])}</span>
+            </a></li>`).join('')}
+          </ol>
+        </div>` : ''}
       </section>`;
 }

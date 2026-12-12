@@ -23,7 +23,7 @@ function renderCoverTile(game, locale, link, assets, filterAttributes = '') {
   const t = gameCopy[locale];
   const cover = gameCovers[game.id];
   return `
-        <li class="game-card cover-card ${game.arc}"${filterAttributes}>
+        <li class="game-card cover-card ${game.arc}${cover ? '' : ' cover-unannounced'}"${filterAttributes}>
           <a href="${link}">
             <div class="cover-tile">${cover
               ? `<img ${coverImage(game, cover, assets)} alt="" loading="lazy" decoding="async">`
@@ -96,7 +96,7 @@ function renderEditions(locale, t, entries) {
             <td>${esc(edition.languages.map(code => names.of(code)).join(' · '))}</td>
           </tr>`).join('');
   return `
-      <section class="panel" aria-labelledby="editions-title">
+      <section class="panel" id="editions" aria-labelledby="editions-title">
         <h2 id="editions-title">${esc(t.editions)}</h2>
         <div class="edition-table" tabindex="0" role="region" aria-labelledby="editions-title">
           <table>
@@ -110,13 +110,14 @@ function renderEditions(locale, t, entries) {
       </section>`;
 }
 
-function renderCover(game, title, t, assets) {
+function renderCover(game, title, t, assets, musicPending) {
   const cover = gameCovers[game.id];
   if (!cover) {
     return `
         <div class="cover-announcement">
           <p>${esc(t.coverPending)}</p>
-          <a href="${esc(game.source)}">${esc(t.announcement)}</a>
+          <a href="${esc(game.source)}">${esc(t.announcement)}</a>${musicPending ? `
+          <p>${esc(musicPending)}</p>` : ''}
         </div>`;
   }
   return `
@@ -127,78 +128,91 @@ function renderCover(game, title, t, assets) {
         </figure>`;
 }
 
-function renderMusic(game, locale, gameTitle) {
-  const t = musicCopy[locale];
-  const track = gameMusic[game.id];
-  if (!track) {
-    return `
-      <section class="panel game-music" aria-labelledby="game-music-title">
-        <h2 id="game-music-title">${esc(t.heading)}</h2>
-        <p>${esc(t.pending)}</p>
-      </section>`;
-  }
+function musicLauncher(track, t) {
+  if (!track) return '';
+  return `
+          <button type="button" class="sound-launch" data-music-toggle hidden
+            aria-expanded="false" aria-controls="sound-dock">
+            <span aria-hidden="true">♫</span> ${esc(t.heading)}
+          </button>
+          <noscript><a class="sound-launch" href="${esc(track.source)}">${esc(t.source)} ↗</a></noscript>`;
+}
 
+function renderMusic(track, t, gameTitle) {
+  if (!track) return '';
   const title = track.title ?? gameTitle;
   return `
-      <section class="panel game-music" aria-labelledby="game-music-title" data-game-music
-        data-embed="${esc(track.embed)}" data-track="${esc(title)}">
-        <div class="music-strip">
-          <span class="music-symbol" aria-hidden="true">♫</span>
-          <div class="music-title">
-            <h2 id="game-music-title">${esc(t.heading)}</h2>
-            <strong>${esc(title)}</strong>
-            <p>${esc(t[track.kind])} · ${esc(track.credit)}</p>
-          </div>
-          <div class="music-actions">
-            <button type="button" class="button secondary music-toggle" data-music-toggle data-music-controls hidden
-              data-open="${esc(t.open)}" data-close="${esc(t.close)}" aria-expanded="false" aria-controls="music-slot"><span>${esc(t.open)}</span></button>
-            <a href="${esc(track.source)}">${esc(t.source)} <span aria-hidden="true">↗</span></a>
-          </div>
+    <aside id="sound-dock" class="sound-dock" aria-label="${esc(t.heading)}" data-game-music
+      data-embed="${esc(track.embed)}" data-track="${esc(title)}" hidden>
+      <div class="sound-header">
+        <span class="sound-icon" aria-hidden="true">♫</span>
+        <div class="sound-title">
+          <strong title="${esc(title)}">${esc(title)}</strong>
+          <small title="${esc(t[track.kind])} · ${esc(track.credit)}">${esc(t[track.kind])} · ${esc(track.credit)}</small>
         </div>
-        <div class="music-slot" id="music-slot" data-music-slot hidden></div>
-        <div class="music-preferences" data-music-preference hidden>
-          <label><input type="checkbox" data-music-auto> ${esc(t.auto)}</label>
-          <p data-music-hint hidden>${esc(t.hint)}</p>
-        </div>${track.soundtrack ? `
-        <p class="music-track-source">${esc(t.soundtrack)} · <a href="${esc(track.soundtrack.url)}">${esc(track.soundtrack.title)}</a></p>` : ''}
-      </section>`;
+        <button type="button" class="sound-close" data-music-close title="${esc(t.close)}"
+          aria-label="${esc(t.close)}"><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="sound-video" data-music-slot></div>
+      <div class="sound-settings">
+        <label><input type="checkbox" data-music-auto aria-label="${esc(t.autoLabel)}"> ${esc(t.auto)}</label>
+        <a href="${esc(track.source)}" aria-label="${esc(t.source)}">YouTube <span aria-hidden="true">↗</span></a>
+      </div>${track.soundtrack ? `
+      <p class="sound-source">${esc(t.soundtrack)} · <a href="${esc(track.soundtrack.url)}">${esc(track.soundtrack.title)}</a></p>` : ''}
+    </aside>`;
 }
 
 export function renderGame(locale, game) {
   const t = gameCopy[locale];
   const title = game.title[locale];
   const description = game.summary[locale];
+  const [mainTitle, subtitle] = title.split(' — ');
   const route = `games/${game.id}/`;
   const entries = editions[game.id] ?? [];
   const related = games.filter(other => other.id === game.relation || other.relation === game.id);
+  const assets = pageRoot(locale, route) + 'assets/';
+  const cover = gameCovers[game.id];
+  const track = gameMusic[game.id];
+  const music = musicCopy[locale];
+  const lore = renderGameLore(locale, game.id);
   const content = `
-    <section class="game-cover ${game.arc}" aria-labelledby="game-title">
+    <section class="game-cover game-feature ${game.arc}" aria-labelledby="game-title">
+${cover ? `<div class="game-feature-backdrop" aria-hidden="true"><img ${coverImage(game, cover, assets)} alt="" decoding="async"></div>` : ''}
       <div class="wrap game-cover-inner">
         <div class="cover-copy">
           <p class="breadcrumbs"><a href="../">${esc(t.heading)}</a> <span aria-hidden="true">/</span>
             <a href="../#${game.arc}">${esc(t.groups[gameGroups.indexOf(game.arc)])}</a></p>
-          <h1 id="game-title">${esc(title)}</h1>
+          <h1 id="game-title">${esc(mainTitle)}${subtitle ? ` <span class="game-subtitle">— ${esc(subtitle)}</span>` : ''}</h1>
           <p class="cover-description">${esc(description)}</p>
-        </div>${renderCover(game, title, t, pageRoot(locale, route) + 'assets/')}
+          <dl class="game-facts">
+            <div><dt>${esc(t.type)}</dt><dd>${esc(t.types[game.type])}</dd></div>
+            <div><dt>${esc(t.date)}</dt><dd>${dateLabel(game.date, t)}</dd></div>
+            <div><dt>${esc(t.platform)}</dt><dd>${esc(game.platforms.join(' · ') || t.undated)}</dd></div>
+          </dl>
+          <div class="game-actions">${musicLauncher(track, music)}
+            <a class="game-official" href="${esc(game.source)}">${esc(t.primary)} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>${renderCover(game, title, t, assets, track ? null : music.pending)}
       </div>
     </section>
-    <div class="wrap game-detail">${renderMusic(game, locale, title)}
-      <dl class="game-facts">
-        <div><dt>${esc(t.type)}</dt><dd>${esc(t.types[game.type])}</dd></div>
-        <div><dt>${esc(t.date)}</dt><dd>${dateLabel(game.date, t)}</dd></div>
-        <div><dt>${esc(t.platform)}</dt><dd>${esc(game.platforms.join(' · ') || t.undated)}</dd></div>
-      </dl>${renderGameLore(locale, game.id)}${entries.length ? renderEditions(locale, t, entries) : ''}${related.length ? `
-      <section class="panel">
-        <h2>${esc(t.related)}</h2>
-        <ul class="detail-links">${related.map(other => `<li><a href="../${other.id}/">${esc(other.title[locale])}</a></li>`).join('')}</ul>
-      </section>` : ''}
-      <section class="panel">
-        <h2>${esc(t.sources)}</h2>
-        <ul class="detail-links">
-          <li><a href="${esc(game.source)}">${esc(t.primary)}</a></li>
-          ${Object.entries(gameReferences).map(([name, url]) => `<li><a href="${url}">${esc(t[name])}</a></li>`).join('')}
-        </ul>
-      </section>
+    <div class="wrap game-detail">
+      <div class="game-reading">${lore}${entries.length ? renderEditions(locale, t, entries) : ''}</div>
+      <div class="game-rail">${related.length ? `
+        <section class="panel">
+          <h2>${esc(t.related)}</h2>
+          <ul class="related-grid">${related.map(other => renderCoverTile(other, locale, `../${other.id}/`, assets)).join('')}</ul>
+        </section>` : ''}
+        <section class="panel" id="sources">
+          <h2>${esc(t.sources)}</h2>
+          <ul class="game-source-list">
+            <li><a href="${esc(game.source)}">${esc(t.primary)}</a></li>
+            ${Object.entries(gameReferences).map(([name, url]) => `<li><a href="${url}">${esc(t[name])}</a></li>`).join('')}
+          </ul>
+        </section>
+      </div>
     </div>`;
-  return renderLayout(locale, { route, title, description, content, script: gameMusic[game.id] ? 'game-music.js' : undefined });
+  return renderLayout(locale, {
+    route, title, description, content, floating: renderMusic(track, music, title),
+    script: track ? 'game-music.js' : undefined,
+  });
 }
