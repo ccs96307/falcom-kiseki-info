@@ -6,9 +6,10 @@ import { characters } from './characters.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
 import { renderCatalog, renderFeaturedCovers, renderGame } from './game-pages.mjs';
-import { escapeHtml, languages, pagePath, renderLayout } from './layout.mjs';
+import { escapeHtml, languages, pagePath, pageRoot, renderLayout } from './layout.mjs';
 
 const falcom = 'https://www.falcom.co.jp';
+const mapPublication = 'https://m.ruliweb.com/ps/board/300001/read/2310449';
 const arcs = ['liberl', 'crossbell', 'erebonia', 'calvard'];
 const news = [
   ['2026-11-26', falcom + '/archives/245314'],
@@ -18,6 +19,7 @@ function renderHome(locale) {
   const t = locales[locale];
   const gameText = gameCopy[locale];
   const lore = loreCopy[locale];
+  const map = `${pageRoot(locale, '')}assets/zemuria-map.webp`;
   const [storyTitle, storyText, storyLink] = t.story.map(escapeHtml);
   const [guideTitle, guideText, guideLink] = t.guide.map(escapeHtml);
   const [merchTitle, merchText, merchLink, merchExample] = t.merch.map(escapeHtml);
@@ -39,13 +41,21 @@ function renderHome(locale) {
   const content = `
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <p class="eyebrow">${escapeHtml(t.series)}</p>
-        <h1 id="hero-title">${escapeHtml(t.headline[0])}<br><span>${escapeHtml(t.headline[1])}</span></h1>
-        <p class="hero-description">${escapeHtml(t.intro)}</p>
-        <div class="hero-actions">
-          <a class="button primary" href="games/">${escapeHtml(t.browse)}</a>
-          <a class="button secondary" href="#story">${escapeHtml(t.start)}</a>
+        <div class="hero-copy">
+          <p class="eyebrow">${escapeHtml(t.series)}</p>
+          <h1 id="hero-title">${escapeHtml(t.headline[0])}<br><span>${escapeHtml(t.headline[1])}</span></h1>
+          <p class="hero-description">${escapeHtml(t.intro)}</p>
+          <div class="hero-actions">
+            <a class="button primary" href="games/">${escapeHtml(t.browse)}</a>
+            <a class="button secondary" href="#story">${escapeHtml(t.start)}</a>
+          </div>
         </div>
+        <figure class="hero-map">
+          <a class="hero-map-image" href="${map}" aria-label="${escapeHtml(t.mapOpen)}">
+            <img src="${map}" width="1600" height="947" alt="${escapeHtml(t.mapAlt)}" fetchpriority="high">
+          </a>
+          <figcaption><a href="${mapPublication}">${escapeHtml(t.mapSource)}</a></figcaption>
+        </figure>
       </div>
     </section>
     <section id="games" class="wrap section" aria-labelledby="games-title">

@@ -32,7 +32,7 @@ git push origin main
 git subtree push --prefix=docs origin gh-pages
 ```
 
-作品與公告的來源見各條連結與 [日本 Falcom 官方入口](https://www.falcom.co.jp/kiseki)。首頁的山谷主視覺為 ImageGen 生成的原創示意圖，檔案位於 `docs/assets/zemuria.webp`。
+作品與公告的來源見各條連結與 [日本 Falcom 官方入口](https://www.falcom.co.jp/kiseki)。首頁使用日本 Falcom 公開的塞姆利亞大陸地圖，圖檔取自 [Ruliweb 刊載版本](https://m.ruliweb.com/ps/board/300001/read/2310449)，以 WebP 收錄於 `docs/assets/zemuria-map.webp`。索引頁的山谷背景為 ImageGen 生成的原創示意圖，檔案位於 `docs/assets/zemuria.webp`。
 
 主視覺生成提示詞如下。
 
