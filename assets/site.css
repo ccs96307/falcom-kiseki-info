@@ -765,8 +765,8 @@ footer { border-top: 1px solid var(--line); }
 .game-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; margin-top: 1.15rem; }
 .game-official { font-size: .88rem; }
 .game-detail { display: grid; }
-.game-feature + .game-detail { grid-template-columns: minmax(0, 1fr) minmax(15rem, .38fr); align-items: start; gap: 1.25rem; }
-.game-reading, .game-rail { display: grid; gap: 1.25rem; min-width: 0; }
+.game-article { grid-template-columns: minmax(0, 1fr) minmax(15rem, .38fr); align-items: start; gap: 1.25rem; }
+.game-reading, .game-rail { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; min-width: 0; }
 .game-reading:empty { display: none; }
 .game-reading:empty + .game-rail { grid-column: 1 / -1; }
 .game-detail .panel {
@@ -839,7 +839,7 @@ footer { border-top: 1px solid var(--line); }
 .edition-table tbody tr:hover { background: #20324688; }
 
 @media (max-width: 56rem) {
-  .game-feature + .game-detail { grid-template-columns: minmax(0, 1fr); }
+  .game-article { grid-template-columns: minmax(0, 1fr); }
   .game-rail { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 }
 @media (max-width: 42rem) {
@@ -940,3 +940,155 @@ footer { border-top: 1px solid var(--line); }
   from { opacity: 0; transform: translateY(.5rem); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Wiki directory and articles */
+.wiki-masthead {
+  padding-block: clamp(1.6rem, 4vw, 3.35rem) 1.25rem;
+  background: linear-gradient(90deg, #101c2bef 24%, #0b1726c9), url("atlas-night.webp") center 42% / cover;
+  border-bottom: 1px solid var(--line);
+}
+.wiki-masthead h1 { font-size: clamp(2.25rem, 5.2vw, 4.25rem); letter-spacing: -.04em; color: #fff1db; }
+.wiki-search { width: min(100%, 44rem); margin-top: 1.3rem; }
+.wiki-search label { display: inline-block; margin-bottom: .35rem; color: #b9cddd; font-size: .87rem; }
+.wiki-search form > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.wiki-search input {
+  min-width: 0;
+  padding: .78rem .9rem;
+  background: #0b1322;
+  border: 1px solid #547182;
+  border-radius: .45rem 0 0 .45rem;
+  color: var(--text);
+  font: inherit;
+}
+.wiki-search input::placeholder { color: #a6b7c5; }
+.wiki-search button { border-radius: 0 .45rem .45rem 0; cursor: pointer; font-size: 1.3rem; padding: .28rem 1rem; }
+.wiki-search-status { color: var(--muted); margin-top: .45rem; font-size: .83rem; }
+.wiki-search-status:empty { display: none; }
+.wiki-search-results { list-style: none; padding: 0; margin: .35rem 0 0; border: 1px solid var(--line); border-radius: .45rem; background: var(--surface); }
+.wiki-search-results li + li { border-top: 1px solid var(--line); }
+.wiki-search-results a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: .48rem .75rem;
+  text-decoration: none;
+}
+.wiki-search-results a:hover { background: #23374b; }
+.wiki-search-results span { color: var(--muted); font-size: .77rem; flex: none; }
+.wiki-directory, .wiki-toc { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .45rem; }
+.wiki-directory { margin-top: 1.12rem; }
+.wiki-directory a, .wiki-toc a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .35rem .68rem;
+  min-height: 2.2rem;
+  border: 1px solid #5270836c;
+  background: #122235;
+  border-radius: .35rem;
+  color: #dfedf4;
+  font-size: .84rem;
+  text-decoration: none;
+}
+.wiki-directory a:hover, .wiki-toc a:hover { border-color: #82b9c4; color: #fff1d7; }
+.wiki-directory a span { color: #a9cfd4; }
+.wiki-home { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, .47fr); gap: 1.4rem; padding-block: 1.55rem 3rem; }
+.wiki-main, .wiki-sidebar { min-width: 0; }
+.wiki-main .section-heading { padding-bottom: .65rem; border-bottom: 1px solid var(--line); }
+.wiki-main .section-heading > a { font-size: .86rem; }
+.wiki-arc-grid { columns: 2; column-gap: .85rem; margin-top: .85rem; }
+.wiki-arc {
+  --accent: #e4c18c;
+  background: linear-gradient(145deg, #162538, #101a28 60%);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
+  border-radius: .65rem;
+  padding: .88rem;
+  break-inside: avoid;
+  margin-bottom: .85rem;
+}
+.wiki-arc.liberl { --accent: #c3db9e; }
+.wiki-arc.crossbell { --accent: #a2e1ec; }
+.wiki-arc.erebonia { --accent: #f3b8bc; }
+.wiki-arc.calvard { --accent: #d8c0f4; }
+.wiki-arc:target, .wiki-index-group:target { outline: 2px solid var(--accent, var(--gold)); outline-offset: 3px; }
+.wiki-arc h3 { margin: 0 0 .46rem; font: 700 1.15rem/1.35 var(--serif); }
+.wiki-arc h3 a { color: var(--accent); text-decoration: none; }
+.wiki-arc ul, .wiki-index-group ul { list-style: none; padding: 0; margin: 0; }
+.wiki-arc li a { display: block; padding: .35rem 0; color: #ebedf3; text-decoration: none; border-top: 1px solid var(--line); font-size: .88rem; }
+.wiki-arc li a:hover { text-decoration: underline; color: var(--accent); }
+.wiki-sidebar { display: grid; gap: .8rem; align-content: start; }
+.wiki-sidebar .panel { border-radius: .65rem; padding: .95rem; background: linear-gradient(130deg, #152436, #101a28 66%); }
+.wiki-sidebar h2 { font-size: 1.2rem; }
+.wiki-atlas .atlas-figure { margin-top: .75rem; }
+.wiki-atlas .atlas-figure figcaption { margin-top: .35rem; font-size: .72rem; }
+.wiki-atlas .map-marker { max-width: 34px; max-height: 34px; }
+.wiki-atlas .atlas-regions { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem; }
+.wiki-atlas .atlas-regions a { font-size: .73rem; padding: .32rem .4rem; }
+.wiki-map-links { display: grid; gap: .25rem; margin-top: .55rem; font-size: .82rem; }
+.wiki-map-links p { color: var(--muted); }
+.wiki-sidebar .headlines li { grid-template-columns: 1fr; gap: .1rem; }
+.wiki-sidebar :is(.headlines, .merch-links) { font-size: .84rem; }
+.wiki-index { display: grid; gap: 1rem; padding-block: 1.3rem 3rem; }
+.wiki-index-group {
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  padding: clamp(.9rem, 2.8vw, 1.55rem);
+  background: linear-gradient(125deg, #152236, #101a28 70%);
+}
+.wiki-index-group h2 { padding-bottom: .3rem; margin-bottom: .35rem; font-size: 1.4rem; color: var(--accent, var(--gold)); }
+.wiki-index-group li { padding-block: .65rem .75rem; border-top: 1px solid var(--line); }
+.wiki-index-group h3 { font-weight: 650; font-size: 1rem; margin: 0 0 .2rem; }
+.wiki-index-group p { max-width: 76ch; color: #d0dbe5; font-size: .92rem; }
+.wiki-index-meta { display: inline-block; font-size: .79rem; margin-top: .3rem; color: #a5d2d6; }
+.wiki-game-nav { padding-top: .86rem; }
+.game-article { padding-top: .9rem; }
+.wiki-article h3 { font: 650 1rem/1.4 system-ui, sans-serif; margin: .9rem 0 .4rem; }
+.wiki-article > p:not(.eyebrow) { max-width: 72ch; color: #e0e7ee; margin-block: .75rem; }
+.wiki-spoiler { display: block; margin-top: .65rem; color: #e2c998; font-size: .77rem; }
+.wiki-links { list-style: none; padding: 0; margin: .8rem 0 0; display: flex; flex-wrap: wrap; gap: .25rem .9rem; font-size: .85rem; }
+.wiki-checklist { margin: .45rem 0 0; padding-inline-start: 1.25rem; max-width: 72ch; }
+.wiki-checklist li + li { margin-top: .5rem; }
+.wiki-achievements {
+  background: #0b1b2b;
+  border: 1px solid #55798c62;
+  border-inline-start: 2px solid #83c6c9;
+  border-radius: .48rem;
+  padding: .78rem .9rem;
+  margin-top: 1.1rem;
+}
+.wiki-achievements h3 { margin-top: 0; color: #c9eeeb; }
+.wiki-achievements a { display: inline-block; margin-top: .45rem; font-size: .86rem; }
+.wiki-note { color: var(--muted); font-size: .82rem; margin-top: .35rem; }
+@media (max-width: 53rem) {
+  .wiki-home { grid-template-columns: minmax(0, 1fr); }
+  .wiki-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wiki-atlas { grid-column: 1 / -1; }
+}
+@media (max-width: 35rem) {
+  .wiki-sidebar { grid-template-columns: minmax(0, 1fr); }
+  .wiki-arc-grid { columns: 1; }
+  .wiki-directory { gap: .3rem; }
+}
+
+.catalog .filters {
+  padding: .8rem;
+  background: #142134;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+.catalog .game-group > h2, .catalog .year-group > h2 {
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+}
+[data-lore-group] .game-card {
+  background: linear-gradient(135deg, #17263a, var(--surface) 70%);
+  border-radius: .58rem;
+}
+[data-lore-group] .game-card a:hover { color: var(--light-gold); }
+.catalog .lore-event { border-radius: .62rem; }
+.character-detail .profile-events { min-width: 0; }
+.edition-table th { white-space: nowrap; }
+.wiki-achievements .wiki-links { margin-top: .35rem; }
+.wiki-achievements .wiki-links a { margin-top: 0; }
