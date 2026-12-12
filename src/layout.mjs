@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { locales } from './locales.mjs';
 import { loreCopy } from './lore-copy.mjs';
 
@@ -6,6 +8,8 @@ const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
 const sections = ['games', 'story', 'guides', 'news', 'merch'];
 const defaultLocale = 'zh-Hant';
 const paths = { 'zh-Hant': '', 'zh-Hans': 'zh-hans/', ja: 'ja/', en: 'en/' };
+const stylesheet = readFileSync(new URL('../docs/assets/site.css', import.meta.url));
+const stylesheetVersion = createHash('sha256').update(stylesheet).digest('hex').slice(0, 12);
 export const languages = Object.keys(locales);
 
 export function pagePath(locale, route = '') {
@@ -48,11 +52,11 @@ export function renderLayout(locale, { route = '', title, description, content, 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${escapeHtml(description)}">
-  <meta name="theme-color" content="#0b1522">
+  <meta name="theme-color" content="#121e2b">
   <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
   <link rel="canonical" href="${siteUrl + path}">
   ${alternateLinks}
-  <link rel="stylesheet" href="${root}assets/site.css">
+  <link rel="stylesheet" href="${root}assets/site.css?v=${stylesheetVersion}">
 </head>
 <body>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>

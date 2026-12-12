@@ -14,20 +14,44 @@ function option(value, label) {
   return `<option value="${esc(value)}">${esc(label)}</option>`;
 }
 
+function coverImage(game, cover, assets) {
+  return `src="${assets}covers/${game.id}.webp" width="${cover.width}" height="${cover.height}"`;
+}
+
+function renderCoverTile(game, locale, link, assets, filterAttributes = '') {
+  const t = gameCopy[locale];
+  const cover = gameCovers[game.id];
+  return `
+        <li class="game-card cover-card ${game.arc}"${filterAttributes}>
+          <a href="${link}">
+            <div class="cover-tile">${cover
+              ? `<img ${coverImage(game, cover, assets)} alt="" loading="lazy" decoding="async">`
+              : `<span>${esc(t.coverPending)}</span>`}</div>
+            <div class="cover-card-copy">
+              <strong>${esc(game.title[locale])}</strong>
+              <span class="game-meta">${esc(t.types[game.type])} · ${dateLabel(game.date, t)}</span>
+              <span class="game-platforms">${esc(game.platforms.join(' · '))}</span>
+            </div>
+          </a>
+        </li>`;
+}
+
+export function renderFeaturedCovers(locale, ids) {
+  return `<ul class="game-grid cover-grid featured-covers">${ids.map(id => {
+    const game = games.find(game => game.id === id);
+    return renderCoverTile(game, locale, `games/${game.id}/`, 'assets/');
+  }).join('')}
+      </ul>`;
+}
+
 export function renderCatalog(locale) {
   const t = gameCopy[locale];
   const groups = gameGroups.map((arc, i) => `
     <section id="${arc}" class="game-group ${arc}" data-game-group>
       <h2>${esc(t.groups[i])}</h2>
-      <ul class="game-grid">${games.filter(game => game.arc === arc).map(game => `
-        <li class="game-card" data-game data-titles="${esc(Object.values(game.title).join(' '))}"
-            data-arc="${arc}" data-type="${game.type}" data-platforms="${esc(game.platforms.join('|'))}">
-          <a href="${game.id}/">
-            <span class="game-meta">${esc(t.types[game.type])} · ${dateLabel(game.date, t)}</span>
-            <strong>${esc(game.title[locale])}</strong>
-            <span class="game-platforms">${esc(game.platforms.join(' · '))}</span>
-          </a>
-        </li>`).join('')}
+      <ul class="game-grid cover-grid">${games.filter(game => game.arc === arc).map(game =>
+        renderCoverTile(game, locale, `${game.id}/`, '../assets/',
+          ` data-game data-titles="${esc(Object.values(game.title).join(' '))}" data-arc="${arc}" data-type="${game.type}" data-platforms="${esc(game.platforms.join('|'))}"`)).join('')}
       </ul>
     </section>`).join('');
   const content = `
@@ -103,8 +127,8 @@ function renderCover(game, title, t) {
   }
   return `
         <figure class="cover-art ${cover.width < cover.height ? 'portrait' : 'landscape'}">
-          <img src="${esc(cover.image)}" width="${cover.width}" height="${cover.height}"
-            alt="${esc(t.coverAlt.replace('{title}', title))}" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+          <img ${coverImage(game, cover, '../../assets/')} alt="${esc(t.coverAlt.replace('{title}', title))}"
+            fetchpriority="high" decoding="async">
           <figcaption><a href="${esc(cover.source)}">${esc(t.coverSource)} · ${esc(cover.credit)}</a></figcaption>
         </figure>`;
 }

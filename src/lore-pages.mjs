@@ -144,9 +144,12 @@ function officialPortraits(person) {
 
 function renderPortraits(records, locale, title) {
   const t = loreCopy[locale];
-  const tabs = records.map(({ game }, i) => `
+  const tabs = records.map(({ game }, i) => {
+    const title = gamesById.get(game).title[locale];
+    return `
             <button type="button" role="tab" id="art-tab-${game}" aria-controls="art-${game}"
-              aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(gamesById.get(game).title[locale])}</button>`).join('');
+              aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-label="${esc(title)}">${esc(title.split(' — ')[0])}</button>`;
+  }).join('');
   const figures = records.map(({ game, image, source }, i) => {
     const gameTitle = gamesById.get(game).title[locale];
     return `
@@ -216,13 +219,15 @@ export function renderCharacter(locale, person) {
         </div>${artwork.length ? renderPortraits(artwork, locale, title) : ''}
       </div>
     </section>
-    <div class="wrap game-detail">
+    <div class="wrap game-detail character-detail">
+      <div class="character-facts">
       <section class="panel">
         <h2>${esc(t.named)}</h2>
         <dl class="name-list">${nameRows}
         </dl>${(person.variants ?? []).map(([name, lang, source]) => `
         <p class="name-variant">${esc(t.storeVariant)} <strong lang="${lang}">${esc(name)}</strong> · ${sourceLink(source)}</p>`).join('')}
       </section>${renderAppearances(person, artwork, locale)}
+      </div>
       <section class="profile-events">
         <h2>${esc(t.events)}</h2>
         <p class="lore-note">${esc(t.spoilerIntro)}</p>

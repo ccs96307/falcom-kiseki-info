@@ -5,7 +5,7 @@ import { games } from './games.mjs';
 import { characters } from './characters.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
-import { renderCatalog, renderGame } from './game-pages.mjs';
+import { renderCatalog, renderFeaturedCovers, renderGame } from './game-pages.mjs';
 import { escapeHtml, languages, pagePath, renderLayout } from './layout.mjs';
 
 const falcom = 'https://www.falcom.co.jp';
@@ -49,11 +49,15 @@ function renderHome(locale) {
       </div>
     </section>
     <section id="games" class="wrap section" aria-labelledby="games-title">
-      <h2 id="games-title">${escapeHtml(t.arcsHeading)}</h2>
+      <div class="section-heading">
+        <h2 id="games-title">${escapeHtml(t.arcsHeading)}</h2>
+        <a href="games/">${escapeHtml(gameText.allGames)} <span aria-hidden="true">↗</span></a>
+      </div>
+      ${renderFeaturedCovers(locale, ['sky-1st', 'zero', 'cold-steel', 'daybreak'])}
       <p class="section-description">${escapeHtml(t.arcsIntro)}</p>
       <div class="arc-grid">${arcCards}
       </div>
-      <p class="source"><a href="games/">${escapeHtml(gameText.allGames)}</a> · <a href="${falcom}/kiseki">${escapeHtml(t.official)}</a></p>
+      <p class="source"><a href="${falcom}/kiseki">${escapeHtml(t.official)}</a></p>
     </section>
     <div class="wrap resource-grid">
       <section id="story" class="panel">
