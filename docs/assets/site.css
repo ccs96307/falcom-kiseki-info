@@ -392,15 +392,15 @@ body::after {
 }
 body::before {
   background:
-    radial-gradient(ellipse at 18% 36%, #1a697b68, transparent 49%),
-    radial-gradient(ellipse at 83% 67%, #57468b5c, transparent 52%),
-    radial-gradient(ellipse at 48% 99%, #b687463b, transparent 54%);
+    radial-gradient(ellipse at 18% 36%, var(--atmosphere-near, #1a697b68), transparent 49%),
+    radial-gradient(ellipse at 83% 67%, var(--atmosphere-far, #57468b5c), transparent 52%),
+    radial-gradient(ellipse at 48% 99%, var(--atmosphere-floor, #b687463b), transparent 54%);
 }
 body::after {
   background:
-    radial-gradient(circle at 2.6rem 3.2rem, #d4e7f0b0 0 1px, transparent 1.7px) 0 0 / 10rem 11rem,
-    radial-gradient(circle at 5.1rem 2rem, #f3cb878f 0 1px, transparent 2px) 2rem 3rem / 15rem 13rem,
-    radial-gradient(circle at 1.5rem 6rem, #8ad2dc89 0 1px, transparent 1.7px) 5rem 0 / 18rem 16rem;
+    radial-gradient(circle at 2.6rem 3.2rem, var(--spark, #d4e7f0b0) 0 1px, transparent 1.7px) 0 0 / 10rem 11rem,
+    radial-gradient(circle at 5.1rem 2rem, var(--spark-warm, #f3cb878f) 0 1px, transparent 2px) 2rem 3rem / 15rem 13rem,
+    radial-gradient(circle at 1.5rem 6rem, var(--spark, #8ad2dc89) 0 1px, transparent 1.7px) 5rem 0 / 18rem 16rem;
   opacity: .42;
 }
 :is(.hero, .catalog-intro, .wiki-masthead, .game-cover) {
@@ -472,10 +472,10 @@ body::after {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  body::before { animation: aurora-drift 21s ease-in-out infinite alternate; }
-  body::after { animation: star-drift 32s linear infinite alternate; }
+  body::before { animation: aurora-drift var(--aurora-duration, 10s) ease-in-out infinite alternate; }
+  body::after { animation: star-drift var(--star-duration, 14s) linear infinite alternate; }
   :is(.hero, .catalog-intro, .wiki-masthead, .game-cover)::after {
-    animation: masthead-drift 14s ease-in-out infinite alternate;
+    animation: masthead-drift 7s ease-in-out infinite alternate;
   }
   .hero-copy > *, .hero-map, .catalog-intro .wrap, .game-cover .cover-copy {
     animation: arrive .57s cubic-bezier(.16, 1, .3, 1) backwards;
@@ -1184,3 +1184,147 @@ body::after {
 .completion-version { padding: .65rem .8rem; border-inline-start: 2px solid #80bdbc; background: #102335; }
 .completion-milestone { margin-top: .38rem; color: var(--muted); font-size: .84rem; }
 .completion-milestone a { display: inline-block; }
+
+/* Each work takes its palette from its cover and setting. */
+.game-sky-fc          { --theme-color: #318aaa; --theme-secondary: #82ba63; }
+.game-sky-sc          { --theme-color: #9b70ce; --theme-secondary: #e3b369; }
+.game-sky-3rd         { --theme-color: #8e5078; --theme-secondary: #dbac7d; }
+.game-sky-1st         { --theme-color: #2fa47c; --theme-secondary: #6eafea; }
+.game-sky-2nd         { --theme-color: #666bd1; --theme-secondary: #f29a73; }
+.game-zero            { --theme-color: #587edd; --theme-secondary: #67c9ef; }
+.game-azure           { --theme-color: #249dba; --theme-secondary: #54d9ce; }
+.game-cold-steel      { --theme-color: #a14366; --theme-secondary: #80afd9; }
+.game-cold-steel-2    { --theme-color: #b9553a; --theme-secondary: #e3a34b; }
+.game-cold-steel-3    { --theme-color: #476996; --theme-secondary: #d9a961; }
+.game-cold-steel-4    { --theme-color: #8b668f; --theme-secondary: #ed844a; }
+.game-reverie         { --theme-color: #927ddf; --theme-secondary: #e790bd; }
+.game-daybreak        { --theme-color: #52699e; --theme-secondary: #d29364; }
+.game-daybreak-2      { --theme-color: #c1314b; --theme-secondary: #ff7d50; }
+.game-horizon         { --theme-color: #4b70c7; --theme-secondary: #a8c7ff; }
+.game-horizon-sequel  { --theme-color: #7463ba; --theme-secondary: #6ebfc6; }
+.game-nayuta          { --theme-color: #348dbe; --theme-secondary: #e7b56d; }
+.game-ys-vs-trails    { --theme-color: #b97149; --theme-secondary: #7dadd8; }
+.game-akatsuki       { --theme-color: #439694; --theme-secondary: #ceb27b; }
+.game-akatsuki-mobile { --theme-color: #5b91c1; --theme-secondary: #eb9cc0; }
+.game-northern-war    { --theme-color: #5e8293; --theme-secondary: #bad8d8; }
+
+.game-page {
+  --bg: color-mix(in srgb, var(--theme-color) 11%, #09090e);
+  --surface: color-mix(in srgb, var(--theme-color) 19%, #101017);
+  --line: color-mix(in srgb, var(--theme-color) 42%, #22212b);
+  --muted: color-mix(in srgb, var(--theme-color) 24%, #e1dfe3);
+  --gold: color-mix(in srgb, var(--theme-color) 31%, #fff5ee);
+  --light-gold: color-mix(in srgb, var(--theme-secondary) 37%, #fff8f2);
+  --theme-edge: color-mix(in srgb, var(--theme-color) 69%, #e3c7c7);
+  --theme-pattern-ink: color-mix(in srgb, var(--theme-edge) 18%, transparent);
+  --atmosphere-near: color-mix(in srgb, var(--theme-color) 40%, transparent);
+  --atmosphere-far: color-mix(in srgb, var(--theme-secondary) 23%, transparent);
+  --atmosphere-floor: color-mix(in srgb, var(--theme-color) 24%, transparent);
+  --spark: color-mix(in srgb, var(--theme-edge) 83%, transparent);
+  --spark-warm: color-mix(in srgb, var(--theme-secondary) 78%, transparent);
+  --theme-control: color-mix(in srgb, var(--theme-color) 24%, var(--bg));
+  --theme-hover: color-mix(in srgb, var(--theme-color) 37%, var(--bg));
+  --aurora-duration: 8s;
+  --star-duration: 11s;
+  background: var(--bg);
+}
+.game-page :focus-visible { outline-color: var(--gold); }
+.game-page .site-header {
+  background: linear-gradient(110deg, var(--surface), var(--bg) 78%);
+  border-color: var(--line);
+}
+.game-page .mark { border-color: var(--theme-edge); }
+.game-page .site-header::after {
+  background: linear-gradient(90deg, var(--theme-color), var(--light-gold));
+  box-shadow: 0 0 9px var(--theme-edge);
+}
+.game-page .game-feature {
+  border-image: linear-gradient(90deg, transparent, var(--theme-edge), var(--theme-secondary), transparent) 1;
+  background: radial-gradient(ellipse at 86% 24%, var(--theme-control), var(--bg) 75%);
+}
+.game-page .game-feature-backdrop::after {
+  background: linear-gradient(90deg, var(--bg) 8%, color-mix(in srgb, var(--bg) 83%, transparent) 42%, transparent 86%),
+    linear-gradient(0deg, var(--bg), transparent 78%);
+}
+.game-page .game-feature::after {
+  background:
+    radial-gradient(circle at 68% 24%, var(--light-gold) 0 1px, transparent 3px),
+    radial-gradient(circle at 84% 48%, var(--gold) 0 1px, transparent 3px),
+    radial-gradient(circle at 94% 71%, var(--light-gold) 0 1px, transparent 2.5px),
+    var(--game-pattern, linear-gradient(135deg, transparent 48%, var(--theme-pattern-ink) 66%, transparent 78%)),
+    radial-gradient(ellipse at 88% 34%, var(--atmosphere-near), transparent 50%),
+    radial-gradient(ellipse at 62% 95%, var(--atmosphere-far), transparent 47%);
+}
+.game-page:is(.game-sky-fc, .game-sky-sc, .game-sky-1st, .game-nayuta, .game-akatsuki, .game-akatsuki-mobile) {
+  --game-pattern: repeating-linear-gradient(151deg, transparent 0 3.9rem, var(--theme-pattern-ink) 4rem 4.05rem, transparent 4.15rem 7rem);
+}
+.game-page:is(.game-sky-3rd, .game-reverie, .game-horizon, .game-horizon-sequel) {
+  --game-pattern: radial-gradient(ellipse at 84% 51%, transparent 35%, var(--theme-pattern-ink) 35.2% 35.5%, transparent 35.7% 49%, var(--theme-pattern-ink) 49.2% 49.5%, transparent 49.7% 64%, var(--theme-pattern-ink) 64.2% 64.5%, transparent 64.7%);
+}
+.game-page:is(.game-zero, .game-azure, .game-daybreak, .game-cold-steel-3) {
+  --game-pattern: repeating-linear-gradient(90deg, var(--theme-pattern-ink) 0 1px, transparent 1px 4.2rem),
+    repeating-linear-gradient(0deg, var(--theme-pattern-ink) 0 1px, transparent 1px 4.2rem);
+}
+.game-page:is(.game-sky-2nd, .game-cold-steel-2, .game-cold-steel-4, .game-daybreak-2, .game-ys-vs-trails, .game-northern-war) {
+  --game-pattern: linear-gradient(119deg, transparent 45%, var(--theme-pattern-ink) 54%, transparent 54.4% 61%, var(--theme-pattern-ink) 61.2% 61.7%, transparent 68% 73%, var(--theme-pattern-ink) 75.3%, transparent 75.6%);
+}
+.game-page.game-daybreak-2 {
+  --atmosphere-near: color-mix(in srgb, var(--theme-color) 52%, transparent);
+  --atmosphere-far: #a51e364d;
+  --theme-pattern-ink: #ff5e7773;
+  --aurora-duration: 6s;
+  --star-duration: 9s;
+}
+.game-page .game-subtitle { color: var(--light-gold); }
+.game-page .game-facts { border-color: var(--line); }
+.game-page :is(.game-facts dt, .game-lore-group h3, .cover-art figcaption a) { color: var(--muted); }
+.game-page .game-feature .cover-art img {
+  border-color: var(--theme-edge);
+  box-shadow: 0 1.25rem 3rem #03060ac7, 0 0 2.2rem var(--atmosphere-near);
+}
+.game-page .game-detail .panel {
+  background: linear-gradient(135deg, var(--surface), color-mix(in srgb, var(--surface) 57%, var(--bg)) 84%);
+  border-inline-start-color: var(--theme-edge);
+}
+.game-page .game-source-list a { color: var(--gold); }
+.game-page .game-rail .cover-card-copy { background: var(--surface); }
+.game-page .wiki-achievements {
+  background: var(--theme-control);
+  border-color: var(--line);
+  border-inline-start-color: var(--theme-edge);
+}
+.game-page :is(.wiki-achievements h3, .wiki-spoiler) { color: var(--light-gold); }
+.game-page .edition-table thead { background: var(--bg); }
+.game-page .edition-table tbody tr:hover { background: var(--theme-control); }
+.game-page :is(.wiki-toc a, .cast-grid a, .sound-launch, .bgm-speaker, .sound-icon) {
+  background: var(--theme-control);
+  border-color: var(--line);
+  color: var(--gold);
+}
+.game-page :is(.wiki-toc a, .cast-grid a, .sound-launch, .bgm-speaker):is(:hover, :focus-visible, [aria-expanded="true"]) {
+  background: var(--theme-hover);
+  border-color: var(--theme-edge);
+  color: var(--light-gold);
+}
+.game-page .cast-grid a::before { background: var(--theme-edge); }
+.game-page .sound-dock {
+  background: linear-gradient(150deg, var(--surface), var(--bg) 85%);
+  border-color: var(--theme-edge);
+}
+.game-page .sound-close:hover { background: var(--theme-control); border-color: var(--line); }
+.game-page :is(.sound-settings, .bgm-credit) a { color: var(--gold); }
+.game-page .bgm-speaker[data-silent] { color: var(--muted); }
+
+@media (max-width: 42rem) {
+  .game-page .game-feature-backdrop::after {
+    background: linear-gradient(0deg, var(--bg), color-mix(in srgb, var(--bg) 70%, transparent) 68%, color-mix(in srgb, var(--bg) 58%, transparent));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .game-page .game-feature::after { animation: game-light-sweep var(--game-light-duration, 5.6s) ease-in-out infinite alternate; }
+  .game-page.game-daybreak-2 { --game-light-duration: 4.2s; }
+}
+@keyframes game-light-sweep {
+  from { opacity: .57; transform: translate(7%, 5%); }
+  to { opacity: .95; transform: translate(-8%, -5%); }
+}

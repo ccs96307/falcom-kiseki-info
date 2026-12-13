@@ -226,6 +226,7 @@ ${cover ? `<div class="game-feature-backdrop" aria-hidden="true"><img ${coverIma
       </div>
     </div>`;
   return renderLayout(locale, {
-    route, title, description, content, floating: renderMusic(track, music, game.id, title),
+    route, title, description, content, gameId: game.id,
+    floating: renderMusic(track, music, game.id, title),
   });
 }

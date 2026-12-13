@@ -36,11 +36,12 @@ export function escapeHtml(value) {
   })[char]);
 }
 
-export function renderLayout(locale, { route = '', title, description, content, script, floating = '' }) {
+export function renderLayout(locale, { route = '', title, description, content, script, floating = '', gameId }) {
   const t = locales[locale];
   const path = pagePath(locale, route);
   const root = pageRoot(locale, route);
   const home = root + paths[locale];
+  const bodyClass = gameId ? `game-page game-${escapeHtml(gameId)}` : route ? '' : 'archive-home';
   const mark = '<span class="mark" aria-hidden="true">✦</span>';
   const languageLinks = languages.map(lang => `
         <a href="${root + pagePath(lang, route)}" lang="${lang}" hreflang="${lang}"${lang === locale ? ' aria-current="page"' : ''}>${escapeHtml(locales[lang].language)}</a>`).join('');
@@ -77,7 +78,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   ${alternateLinks}
   <link rel="stylesheet" href="${root + stylesheet}">
 </head>
-<body${route ? '' : ' class="archive-home"'}>
+<body${bodyClass ? ` class="${bodyClass}"` : ''}>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>
   <header class="site-header">
     <div class="wrap header-inner">
