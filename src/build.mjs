@@ -7,7 +7,7 @@ import { characters } from './characters.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
 import { renderCatalog, renderGame } from './game-pages.mjs';
-import { escapeHtml as esc, languages, pagePath, pageRoot, renderLayout } from './layout.mjs';
+import { alternatePageUrls, escapeHtml as esc, languages, pagePath, pageRoot, pageUrl, renderLayout } from './layout.mjs';
 import { renderNews, renderNewsPreview } from './news-pages.mjs';
 import { wikiCopy } from './wiki-copy.mjs';
 import { renderWikiIndex, renderWikiSearch } from './wiki-pages.mjs';
@@ -95,10 +95,20 @@ ${renderNewsPreview(locale)}
   return renderLayout(locale, { title: t.series, description: t.intro, content });
 }
 
+const sitemapEntries = [];
+
 async function writePage(locale, route, html) {
   const folder = new URL(`../docs/${pagePath(locale, route)}`, import.meta.url);
   await mkdir(folder, { recursive: true });
   await writeFile(new URL('index.html', folder), html, 'utf8');
+  const alternates = alternatePageUrls(route).map(([lang, url]) =>
+    `    <xhtml:link rel="alternate" hreflang="${lang}" href="${esc(url)}"/>`);
+  sitemapEntries.push([
+    '  <url>',
+    `    <loc>${esc(pageUrl(locale, route))}</loc>`,
+    ...alternates,
+    '  </url>',
+  ].join('\n'));
 }
 
 for (const locale of languages) {
@@ -117,3 +127,11 @@ for (const locale of languages) {
     await writePage(locale, `guides/${game.id}/`, renderCompletionPage(locale, game));
   }
 }
+
+await writeFile(new URL('../docs/sitemap.xml', import.meta.url), [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  ...sitemapEntries,
+  '</urlset>',
+  '',
+].join('\n'), 'utf8');

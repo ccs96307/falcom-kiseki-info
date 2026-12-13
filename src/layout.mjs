@@ -25,6 +25,15 @@ export function pagePath(locale, route = '') {
   return paths[locale] + route;
 }
 
+export function pageUrl(locale, route) {
+  return siteUrl + pagePath(locale, route);
+}
+
+export function alternatePageUrls(route) {
+  return [...languages, 'x-default'].map(lang =>
+    [lang, pageUrl(lang === 'x-default' ? defaultLocale : lang, route)]);
+}
+
 export function pageRoot(locale, route) {
   const depth = pagePath(locale, route).split('/').filter(Boolean).length;
   return depth ? '../'.repeat(depth) : './';
@@ -38,15 +47,14 @@ export function escapeHtml(value) {
 
 export function renderLayout(locale, { route = '', title, description, content, script, floating = '', gameId }) {
   const t = locales[locale];
-  const path = pagePath(locale, route);
   const root = pageRoot(locale, route);
   const home = root + paths[locale];
   const bodyClass = gameId ? `game-page game-${escapeHtml(gameId)}` : route ? '' : 'archive-home';
   const mark = '<span class="mark" aria-hidden="true">✦</span>';
   const languageLinks = languages.map(lang => `
         <a href="${root + pagePath(lang, route)}" lang="${lang}" hreflang="${lang}"${lang === locale ? ' aria-current="page"' : ''}>${escapeHtml(locales[lang].language)}</a>`).join('');
-  const alternateLinks = [...languages, 'x-default'].map(lang =>
-    `<link rel="alternate" hreflang="${lang}" href="${siteUrl + pagePath(lang === 'x-default' ? defaultLocale : lang, route)}">`).join('\n  ');
+  const alternateLinks = alternatePageUrls(route).map(([lang, url]) =>
+    `<link rel="alternate" hreflang="${lang}" href="${escapeHtml(url)}">`).join('\n  ');
   const lore = loreCopy[locale];
   const wiki = wikiCopy(locale);
   const music = musicCopy[locale];
@@ -81,7 +89,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   <meta name="description" content="${escapeHtml(description)}">
   <meta name="theme-color" content="#121e2b">
   <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
-  <link rel="canonical" href="${siteUrl + path}">
+  <link rel="canonical" href="${escapeHtml(pageUrl(locale, route))}">
   ${alternateLinks}
   <link rel="stylesheet" href="${root + stylesheet}">
 </head>
