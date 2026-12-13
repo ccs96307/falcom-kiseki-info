@@ -141,6 +141,7 @@ function enhancePage(signal) {
 const siteRoot = new URL('../', import.meta.url);
 const pageSelectors = ['.site-header', '#main', 'footer'];
 const metadata = 'meta[name="description"], link[rel="canonical"], link[rel="alternate"]';
+const stylesheet = document.querySelector('link[rel="stylesheet"]').href;
 let pageEvents;
 let request;
 let displayedPath = location.pathname;
@@ -192,8 +193,10 @@ async function navigate(url, restoring = false) {
     const page = new DOMParser().parseFromString(await response.text(), 'text/html');
     const sections = pageSelectors.map(selector => page.querySelector(selector));
     const incomingScript = page.querySelector('script[data-wiki-script]')?.getAttribute('src');
-    if (sections.some(section => !section) || !incomingScript
-      || new URL(incomingScript, destination).href !== import.meta.url) {
+    const incomingStylesheet = page.querySelector('link[rel="stylesheet"]')?.getAttribute('href');
+    if (sections.some(section => !section) || !incomingScript || !incomingStylesheet
+      || new URL(incomingScript, destination).href !== import.meta.url
+      || new URL(incomingStylesheet, destination).href !== stylesheet) {
       throw new Error('A full page load is required');
     }
 
