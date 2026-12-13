@@ -1328,3 +1328,18 @@ body::after {
   from { opacity: .57; transform: translate(7%, 5%); }
   to { opacity: .95; transform: translate(-8%, -5%); }
 }
+
+/* Series news */
+.news-archive {
+  display: grid;
+  gap: .9rem;
+  max-width: 54rem;
+  padding-block: 1.35rem 3rem;
+}
+.news-entry {
+  border-inline-start: 2px solid #83b0b9;
+  border-radius: .65rem;
+  scroll-margin-top: 1rem;
+}
+.news-entry time { display: block; margin-bottom: .45rem; color: var(--muted); font-size: .86rem; font-variant-numeric: tabular-nums; }
+.news-entry > p { max-width: 70ch; }
