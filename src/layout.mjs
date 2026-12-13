@@ -56,7 +56,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
     ['characters/', lore.characters],
     ['story/', t.nav[1]],
     ['guides/', wiki.guides],
-    ['#news', t.nav[3]],
+    ['news/', t.nav[3]],
     ['#merch', t.nav[4]],
   ];
   const nav = navItems.map(([destination, label]) => {

@@ -8,6 +8,7 @@ import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
 import { renderCatalog, renderGame } from './game-pages.mjs';
 import { escapeHtml as esc, languages, pagePath, pageRoot, renderLayout } from './layout.mjs';
+import { renderNews, renderNewsPreview } from './news-pages.mjs';
 import { wikiCopy } from './wiki-copy.mjs';
 import { renderWikiIndex, renderWikiSearch } from './wiki-pages.mjs';
 
@@ -18,10 +19,6 @@ const arcs = [
   { id: 'crossbell', x: 41.8, y: 46.2 },
   { id: 'erebonia', x: 27.2, y: 40.5 },
   { id: 'calvard', x: 55.7, y: 52.7 },
-];
-const news = [
-  ['2026-11-26', falcom + '/archives/245314'],
-  ['2026-10-30', falcom + '/archives/248212'],
 ];
 function renderHome(locale) {
   const t = locales[locale];
@@ -54,8 +51,6 @@ function renderHome(locale) {
     ['characters', 'characters/', lore.characterTitle],
     ['map-link', '#zemuria-map', wiki.map],
   ];
-  const headlines = news.map(([date, url], i) => `
-            <li><time datetime="${date}">${date}</time><a href="${url}">${esc(t.news[i])}</a></li>`).join('');
   const [merchTitle, merchText, merchLink, merchExample] = t.merch.map(esc);
   const content = `
     <section class="wiki-masthead">
@@ -86,10 +81,7 @@ function renderHome(locale) {
           <nav class="atlas-regions" aria-label="${esc(t.atlasLabel)}">${regionLinks}</nav>${mapReadouts}
           <span class="visually-hidden" role="status" data-atlas-status></span>
         </section>
-        <section id="news" class="panel">
-          <h2>${esc(t.newsHeading)}</h2>
-          <ul class="headlines">${headlines}</ul>
-        </section>
+${renderNewsPreview(locale)}
         <section id="merch" class="panel">
           <h2>${merchTitle}</h2>
           <p>${merchText}</p>
@@ -111,6 +103,7 @@ async function writePage(locale, route, html) {
 
 for (const locale of languages) {
   await writePage(locale, '', renderHome(locale));
+  await writePage(locale, 'news/', renderNews(locale));
   await writePage(locale, 'games/', renderCatalog(locale));
   await writePage(locale, 'story/', renderWikiIndex(locale, 'story'));
   await writePage(locale, 'guides/', renderWikiIndex(locale, 'guides'));
