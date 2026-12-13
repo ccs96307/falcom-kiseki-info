@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/characters/fie-claussell/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/characters/fie-claussell/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/characters/fie-claussell/">
-  <link rel="stylesheet" href="../../assets/site.css?v=9d8eef4c7a8f">
+  <link rel="stylesheet" href="../../assets/site.css?v=fec6fb7c93ec">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -28,7 +28,8 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
+  <main id="main" tabindex="-1" data-enhancer="../../assets/portraits.js?v=67674fb197cd"
+    data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
 
     <section class="game-cover character-cover erebonia">
       <div class="wrap game-cover-inner">
@@ -168,7 +169,25 @@
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
-  <script src="../../assets/site.js?v=b7fb397f71b3" defer></script>
-  <script src="../../assets/portraits.js" defer></script>
+  <div class="sound-stage">
+    <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="https://www.youtube-nocookie.com/embed/6Dve35fRF6M?playsinline=1&amp;rel=0" aria-label="女神之歌（器樂版）" hidden>
+      <div class="sound-video" data-bgm-slot></div>
+      <div class="bgm-credit">
+        <a href="https://www.youtube.com/watch?v=6Dve35fRF6M" data-bgm-title>女神之歌（器樂版）</a>
+        <a href="https://www.falcom.co.jp/music-data/mu-0111-00">Falcom Sound Team jdk ↗</a>
+      </div>
+    </aside>
+    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
+    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="播放背景音樂" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3z"/>
+        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
+        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
+      </svg>
+    </button>
+  </div>
+  <script src="../../assets/game-music.js?v=26045dbe6ad7" defer></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=93dbdc80ba41"></script>
 </body>
 </html>

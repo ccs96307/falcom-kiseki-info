@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/reverie/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/reverie/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/reverie/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=9d8eef4c7a8f">
+  <link rel="stylesheet" href="../../../assets/site.css?v=fec6fb7c93ec">
 </head>
 <body>
   <a class="skip" href="#main">跳转至主要内容</a>
@@ -28,7 +28,8 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
+  <main id="main" tabindex="-1"
+    data-bgm-title="女神之歌（器乐版）" data-bgm-mute="静音背景音乐" data-bgm-enable="播放背景音乐">
 
     <section class="game-cover game-feature bridge" aria-labelledby="game-title">
 <div class="game-feature-backdrop" aria-hidden="true"><img src="../../../assets/covers/reverie.webp" width="300" height="450" alt="" decoding="async"></div>
@@ -143,15 +144,8 @@
         </section>
       </div>
     </div>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 轨迹档案馆 <span class="footer-note">玩家维护的非官方资料站</span></span>
-      <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
-    </div>
-  </footer>
-    <aside id="sound-dock" class="sound-dock" aria-label="作品音乐" data-game-music
-      data-embed="https://www.youtube-nocookie.com/embed/LuPkbBSSQF0?playsinline=1&amp;rel=0" data-track="NO END NO WORLD" hidden>
+    <template data-game-music="reverie" data-label="作品音乐"
+      data-embed="https://www.youtube-nocookie.com/embed/LuPkbBSSQF0?playsinline=1&amp;rel=0" data-track="NO END NO WORLD">
       <div class="sound-header">
         <span class="sound-icon" aria-hidden="true">♫</span>
         <div class="sound-title">
@@ -163,11 +157,35 @@
       </div>
       <div class="sound-video" data-music-slot></div>
       <div class="sound-settings">
-        <label><input type="checkbox" data-music-auto aria-label="进入作品页时自动播放"> 自动播放</label>
         <a href="https://www.youtube.com/watch?v=LuPkbBSSQF0" aria-label="在 YouTube 打开">YouTube <span aria-hidden="true">↗</span></a>
       </div>
+    </template>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span><span class="mark" aria-hidden="true">✦</span> 轨迹档案馆 <span class="footer-note">玩家维护的非官方资料站</span></span>
+      <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
+    </div>
+  </footer>
+  <div class="sound-stage">
+    <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="https://www.youtube-nocookie.com/embed/6Dve35fRF6M?playsinline=1&amp;rel=0" aria-label="女神之歌（器乐版）" hidden>
+      <div class="sound-video" data-bgm-slot></div>
+      <div class="bgm-credit">
+        <a href="https://www.youtube.com/watch?v=6Dve35fRF6M" data-bgm-title>女神之歌（器乐版）</a>
+        <a href="https://www.falcom.co.jp/music-data/mu-0111-00">Falcom Sound Team jdk ↗</a>
+      </div>
     </aside>
-  <script src="../../../assets/site.js?v=b7fb397f71b3" defer></script>
-  <script src="../../../assets/game-music.js?v=b72994f007bc" defer></script>
+    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
+    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="播放背景音乐" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3z"/>
+        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
+        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
+      </svg>
+    </button>
+  </div>
+  <script src="../../../assets/game-music.js?v=26045dbe6ad7" defer></script>
+  <script type="module" data-wiki-script src="../../../assets/site.js?v=93dbdc80ba41"></script>
 </body>
 </html>

@@ -141,12 +141,12 @@ function musicLauncher(track, t) {
           <noscript><a class="sound-launch" href="${esc(track.source)}">${esc(t.source)} ↗</a></noscript>`;
 }
 
-function renderMusic(track, t, gameTitle) {
+function renderMusic(track, t, gameId, gameTitle) {
   if (!track) return '';
   const title = track.title ?? gameTitle;
   return `
-    <aside id="sound-dock" class="sound-dock" aria-label="${esc(t.heading)}" data-game-music
-      data-embed="${esc(track.embed)}" data-track="${esc(title)}" hidden>
+    <template data-game-music="${esc(gameId)}" data-label="${esc(t.heading)}"
+      data-embed="${esc(track.embed)}" data-track="${esc(title)}">
       <div class="sound-header">
         <span class="sound-icon" aria-hidden="true">♫</span>
         <div class="sound-title">
@@ -158,11 +158,10 @@ function renderMusic(track, t, gameTitle) {
       </div>
       <div class="sound-video" data-music-slot></div>
       <div class="sound-settings">
-        <label><input type="checkbox" data-music-auto aria-label="${esc(t.autoLabel)}"> ${esc(t.auto)}</label>
         <a href="${esc(track.source)}" aria-label="${esc(t.source)}">YouTube <span aria-hidden="true">↗</span></a>
       </div>${track.soundtrack ? `
       <p class="sound-source">${esc(t.soundtrack)} · <a href="${esc(track.soundtrack.url)}">${esc(track.soundtrack.title)}</a></p>` : ''}
-    </aside>`;
+    </template>`;
 }
 
 export function renderGame(locale, game) {
@@ -227,7 +226,6 @@ ${cover ? `<div class="game-feature-backdrop" aria-hidden="true"><img ${coverIma
       </div>
     </div>`;
   return renderLayout(locale, {
-    route, title, description, content, floating: renderMusic(track, music, title),
-    script: track ? 'game-music.js' : undefined,
+    route, title, description, content, floating: renderMusic(track, music, game.id, title),
   });
 }

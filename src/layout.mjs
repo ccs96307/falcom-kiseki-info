@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { locales } from './locales.mjs';
 import { loreCopy } from './lore-copy.mjs';
 import { wikiCopy } from './wiki-copy.mjs';
+import { backgroundMusic, musicCopy } from './game-music.mjs';
 
 const siteUrl = 'https://ccs96307.github.io/falcom-kiseki-info/';
 const repository = 'https://github.com/ccs96307/falcom-kiseki-info';
@@ -16,6 +17,8 @@ function versionedAsset(name) {
 const stylesheet = versionedAsset('site.css');
 const siteScript = versionedAsset('site.js');
 const musicScript = versionedAsset('game-music.js');
+const enhancers = Object.fromEntries(['games.js', 'lore.js', 'portraits.js']
+  .map(name => [name, versionedAsset(name)]));
 export const languages = Object.keys(locales);
 
 export function pagePath(locale, route = '') {
@@ -45,6 +48,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
     `<link rel="alternate" hreflang="${lang}" href="${siteUrl + pagePath(lang === 'x-default' ? defaultLocale : lang, route)}">`).join('\n  ');
   const lore = loreCopy[locale];
   const wiki = wikiCopy(locale);
+  const music = musicCopy[locale];
   const navItems = [
     ['games/', t.nav[0]],
     ['timeline/', lore.timeline],
@@ -83,16 +87,36 @@ export function renderLayout(locale, { route = '', title, description, content, 
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
-${content}
+  <main id="main" tabindex="-1"${script ? ` data-enhancer="${root + enhancers[script]}"` : ''}
+    data-bgm-title="${escapeHtml(music.background)}" data-bgm-mute="${escapeHtml(music.mute)}" data-bgm-enable="${escapeHtml(music.enable)}">
+${content}${floating}
   </main>
   <footer>
     <div class="wrap footer-inner">
       <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
       <a href="${repository}">GitHub</a>
     </div>
-  </footer>${floating}
-  <script src="${root + siteScript}" defer></script>${script ? `\n  <script src="${root + (script === 'game-music.js' ? musicScript : `assets/${script}`)}" defer></script>` : ''}
+  </footer>
+  <div class="sound-stage">
+    <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="${escapeHtml(backgroundMusic.embed)}" aria-label="${escapeHtml(music.background)}" hidden>
+      <div class="sound-video" data-bgm-slot></div>
+      <div class="bgm-credit">
+        <a href="${backgroundMusic.source}" data-bgm-title>${escapeHtml(music.background)}</a>
+        <a href="${backgroundMusic.album}">${backgroundMusic.credit} ↗</a>
+      </div>
+    </aside>
+    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
+    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="${escapeHtml(music.enable)}" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3z"/>
+        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
+        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
+      </svg>
+    </button>
+  </div>
+  <script src="${root + musicScript}" defer></script>
+  <script type="module" data-wiki-script src="${root + siteScript}"></script>
 </body>
 </html>
 `;

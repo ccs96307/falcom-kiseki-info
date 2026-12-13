@@ -9,6 +9,11 @@ function youtube(id, title, kind = 'opening', credit = falcom) {
   };
 }
 
+export const backgroundMusic = {
+  ...youtube('6Dve35fRF6M', '女神の唄 -Instrumental Ver.-', 'soundtrack', soundtrack),
+  album: 'https://www.falcom.co.jp/music-data/mu-0111-00',
+};
+
 export const gameMusic = {
   'sky-fc': youtube('p5itmzOja90', '空の軌跡', 'opening', soundtrack),
   'sky-sc': youtube('HCNW7NBWsCw', '銀の意志 金の翼', 'opening', soundtrack),
@@ -39,25 +44,25 @@ export const musicCopy = {
   'zh-Hant': {
     heading: '作品音樂', opening: '片頭曲', soundtrack: '原聲帶曲目', trailer: '官方預告配樂',
     close: '關閉播放器', source: '在 YouTube 開啟',
-    auto: '自動播放', autoLabel: '進入作品頁時自動播放',
+    background: '女神之歌（器樂版）', mute: '靜音背景音樂', enable: '播放背景音樂',
     pending: '官方尚未公開主題曲。',
   },
   'zh-Hans': {
     heading: '作品音乐', opening: '片头曲', soundtrack: '原声带曲目', trailer: '官方预告配乐',
     close: '关闭播放器', source: '在 YouTube 打开',
-    auto: '自动播放', autoLabel: '进入作品页时自动播放',
+    background: '女神之歌（器乐版）', mute: '静音背景音乐', enable: '播放背景音乐',
     pending: '官方尚未公开主题曲。',
   },
   ja: {
     heading: '作品の音楽', opening: 'オープニング曲', soundtrack: 'サウンドトラック収録曲', trailer: '公式PVの楽曲',
     close: 'プレーヤーを閉じる', source: 'YouTubeで開く',
-    auto: '自動再生', autoLabel: '作品ページで自動再生する',
+    background: '女神の唄 -Instrumental Ver.-', mute: 'BGMをミュート', enable: 'BGMを再生',
     pending: '公式の主題曲は未発表です。',
   },
   en: {
     heading: 'Game music', opening: 'Opening theme', soundtrack: 'Soundtrack track', trailer: 'Music from the official trailer',
     close: 'Close player', source: 'Open on YouTube',
-    auto: 'Autoplay', autoLabel: 'Autoplay on game pages',
+    background: 'Megami no Uta (Instrumental)', mute: 'Mute background music', enable: 'Play background music',
     pending: 'The official theme has yet to be announced.',
   },
 };
