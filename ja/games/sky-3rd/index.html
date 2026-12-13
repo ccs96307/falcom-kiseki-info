@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/games/sky-3rd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/games/sky-3rd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/games/sky-3rd/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=9d8eef4c7a8f">
+  <link rel="stylesheet" href="../../../assets/site.css?v=fec6fb7c93ec">
 </head>
 <body>
   <a class="skip" href="#main">メインコンテンツへ移動</a>
@@ -28,7 +28,8 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1">
+  <main id="main" tabindex="-1"
+    data-bgm-title="女神の唄 -Instrumental Ver.-" data-bgm-mute="BGMをミュート" data-bgm-enable="BGMを再生">
 
     <section class="game-cover game-feature liberl" aria-labelledby="game-title">
 <div class="game-feature-backdrop" aria-hidden="true"><img src="../../../assets/covers/sky-3rd.webp" width="300" height="450" alt="" decoding="async"></div>
@@ -142,15 +143,8 @@
         </section>
       </div>
     </div>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
-      <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
-    </div>
-  </footer>
-    <aside id="sound-dock" class="sound-dock" aria-label="作品の音楽" data-game-music
-      data-embed="https://www.youtube-nocookie.com/embed/nN16oxtWb1U?playsinline=1&amp;rel=0" data-track="Cry for me, cry for you" hidden>
+    <template data-game-music="sky-3rd" data-label="作品の音楽"
+      data-embed="https://www.youtube-nocookie.com/embed/nN16oxtWb1U?playsinline=1&amp;rel=0" data-track="Cry for me, cry for you">
       <div class="sound-header">
         <span class="sound-icon" aria-hidden="true">♫</span>
         <div class="sound-title">
@@ -162,11 +156,35 @@
       </div>
       <div class="sound-video" data-music-slot></div>
       <div class="sound-settings">
-        <label><input type="checkbox" data-music-auto aria-label="作品ページで自動再生する"> 自動再生</label>
         <a href="https://www.youtube.com/watch?v=nN16oxtWb1U" aria-label="YouTubeで開く">YouTube <span aria-hidden="true">↗</span></a>
       </div>
+    </template>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span><span class="mark" aria-hidden="true">✦</span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
+      <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
+    </div>
+  </footer>
+  <div class="sound-stage">
+    <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="https://www.youtube-nocookie.com/embed/6Dve35fRF6M?playsinline=1&amp;rel=0" aria-label="女神の唄 -Instrumental Ver.-" hidden>
+      <div class="sound-video" data-bgm-slot></div>
+      <div class="bgm-credit">
+        <a href="https://www.youtube.com/watch?v=6Dve35fRF6M" data-bgm-title>女神の唄 -Instrumental Ver.-</a>
+        <a href="https://www.falcom.co.jp/music-data/mu-0111-00">Falcom Sound Team jdk ↗</a>
+      </div>
     </aside>
-  <script src="../../../assets/site.js?v=b7fb397f71b3" defer></script>
-  <script src="../../../assets/game-music.js?v=b72994f007bc" defer></script>
+    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
+    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="BGMを再生" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3z"/>
+        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
+        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
+      </svg>
+    </button>
+  </div>
+  <script src="../../../assets/game-music.js?v=26045dbe6ad7" defer></script>
+  <script type="module" data-wiki-script src="../../../assets/site.js?v=93dbdc80ba41"></script>
 </body>
 </html>

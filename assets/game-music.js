@@ -1,79 +1,179 @@
-const player = document.querySelector('[data-game-music]');
-const launcher = document.querySelector('[data-music-toggle]');
-const slot = player.querySelector('[data-music-slot]');
-const close = player.querySelector('[data-music-close]');
-const auto = player.querySelector('[data-music-auto]');
-const preferenceKey = 'trails-archive:music-auto';
+{
+  const speaker = document.querySelector('[data-bgm-speaker]');
+  const bgmPanel = document.querySelector('[data-bgm-panel]');
+  const bgmSlot = bgmPanel.querySelector('[data-bgm-slot]');
+  const bgmTitle = bgmPanel.querySelector('[data-bgm-title]');
+  const gameDock = document.querySelector('[data-game-sound]');
+  const preference = 'trails-archive:bgm-muted';
+  let muted = false;
+  let homeVisited = false;
+  let needsPlay = false;
+  let gameId;
+  let bgmFrame;
+  let bgmPlayer;
+  let labels;
 
-function rememberPreference(enabled) {
-  try {
-    localStorage.setItem(preferenceKey, enabled ? '1' : '0');
-  } catch {
-    // Playback controls still work when storage is unavailable.
+  try { muted = localStorage.getItem(preference) === '1'; } catch { /* Allow controls without storage. */ }
+
+  function createFrame(url, title) {
+    const frame = document.createElement('iframe');
+    frame.title = title;
+    frame.src = url.href;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    return frame;
   }
-}
 
-function autoplayEnabled() {
-  try {
-    return localStorage.getItem(preferenceKey) !== '0';
-  } catch {
-    return true;
+  function setSpeakerLabel() {
+    const silent = muted || needsPlay;
+    speaker.toggleAttribute('data-silent', silent);
+    speaker.title = silent ? labels.bgmEnable : labels.bgmMute;
+    speaker.setAttribute('aria-label', speaker.title);
   }
-}
 
-function openPlayer() {
-  if (!player.hidden) return;
-  const url = new URL(player.dataset.embed);
-  url.searchParams.set('autoplay', '1');
-  const frame = document.createElement('iframe');
-  frame.title = player.dataset.track;
-  frame.src = url.href;
-  frame.referrerPolicy = 'strict-origin-when-cross-origin';
-  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-  frame.allowFullscreen = true;
-  player.hidden = false;
-  slot.replaceChildren(frame);
-  launcher.setAttribute('aria-expanded', 'true');
-}
+  function syncBackground(retry = false) {
+    const show = homeVisited && !muted && !gameId;
+    const wasHidden = bgmPanel.hidden;
+    if (!show) {
+      if (!wasHidden) {
+        bgmPlayer?.mute();
+        bgmPlayer?.pauseVideo();
+      }
+      bgmPanel.hidden = true;
+      return;
+    }
 
-function hidePlayer() {
-  slot.replaceChildren();
-  player.hidden = true;
-  launcher.setAttribute('aria-expanded', 'false');
-}
-
-function dismissPlayer() {
-  hidePlayer();
-  auto.checked = false;
-  rememberPreference(false);
-  launcher.focus({ preventScroll: true });
-}
-
-launcher.hidden = false;
-auto.checked = autoplayEnabled();
-if (auto.checked) openPlayer();
-
-launcher.addEventListener('click', () => {
-  if (player.hidden) {
-    openPlayer();
-    close.focus({ preventScroll: true });
-  } else {
-    dismissPlayer();
+    bgmPanel.hidden = false;
+    if (!bgmFrame) {
+      mountBackground();
+    } else if (wasHidden || retry) {
+      needsPlay = false;
+      setSpeakerLabel();
+      bgmPlayer?.unMute();
+      bgmPlayer?.playVideo();
+    }
   }
-});
-close.addEventListener('click', dismissPlayer);
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !event.defaultPrevented && !player.hidden) dismissPlayer();
-});
-auto.addEventListener('change', () => rememberPreference(auto.checked));
-window.addEventListener('pagehide', hidePlayer);
-window.addEventListener('pageshow', event => {
-  if (!event.persisted) return;
-  auto.checked = autoplayEnabled();
-  if (auto.checked) openPlayer();
-});
-window.addEventListener('storage', event => {
-  if (event.key !== preferenceKey && event.key !== null) return;
-  auto.checked = autoplayEnabled();
-  if (!auto.checked) hidePlayer();
-});
+
+  function mountBackground() {
+    const url = new URL(bgmPanel.dataset.embed);
+    url.searchParams.set('enablejsapi', '1');
+    url.searchParams.set('origin', location.origin);
+    url.searchParams.set('loop', '1');
+    url.searchParams.set('playlist', url.pathname.split('/').at(-1));
+    bgmFrame = createFrame(url, labels.bgmTitle);
+    bgmSlot.append(bgmFrame);
+
+    window.onYouTubeIframeAPIReady = () => {
+      new window.YT.Player(bgmFrame, {
+        events: {
+          onReady: ({ target }) => {
+            bgmPlayer = target;
+            if (!bgmPanel.hidden) bgmPlayer.playVideo();
+          },
+          onAutoplayBlocked: () => {
+            if (bgmPanel.hidden) return;
+            needsPlay = true;
+            setSpeakerLabel();
+          },
+          onStateChange: ({ data }) => {
+            if (bgmPanel.hidden) {
+              if (data === window.YT.PlayerState.PLAYING) {
+                bgmPlayer?.mute();
+                bgmPlayer?.pauseVideo();
+              }
+              return;
+            }
+            if (data === window.YT.PlayerState.PLAYING) {
+              needsPlay = false;
+              setSpeakerLabel();
+            }
+          },
+        },
+      });
+    };
+    const api = document.createElement('script');
+    api.src = 'https://www.youtube.com/iframe_api';
+    document.head.append(api);
+  }
+
+  function closeGamePlayer(restoreFocus = false) {
+    gameId = undefined;
+    gameDock.hidden = true;
+    gameDock.replaceChildren();
+    const launcher = document.querySelector('[data-music-toggle]');
+    launcher?.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) (launcher ?? document.querySelector('#main')).focus({ preventScroll: true });
+    syncBackground();
+  }
+
+  function openGamePlayer(template, launcher) {
+    gameId = template.dataset.gameMusic;
+    syncBackground();
+    gameDock.setAttribute('aria-label', template.dataset.label);
+    gameDock.replaceChildren(template.content.cloneNode(true));
+    const url = new URL(template.dataset.embed);
+    url.searchParams.set('autoplay', '0');
+    gameDock.querySelector('[data-music-slot]').append(createFrame(url, template.dataset.track));
+    gameDock.hidden = false;
+    launcher.setAttribute('aria-expanded', 'true');
+    gameDock.querySelector('[data-music-close]').focus({ preventScroll: true });
+  }
+
+  function onPage() {
+    labels = document.querySelector('#main').dataset;
+    homeVisited ||= document.body.classList.contains('archive-home');
+    speaker.hidden = !homeVisited;
+    bgmPanel.setAttribute('aria-label', labels.bgmTitle);
+    bgmTitle.textContent = labels.bgmTitle;
+    if (bgmFrame) bgmFrame.title = labels.bgmTitle;
+    setSpeakerLabel();
+
+    const launcher = document.querySelector('[data-music-toggle]');
+    const template = document.querySelector('[data-game-music]');
+    if (launcher) {
+      const sameTrack = template.dataset.gameMusic === gameId;
+      launcher.hidden = false;
+      launcher.setAttribute('aria-expanded', String(sameTrack));
+      if (sameTrack) {
+        const chrome = template.content;
+        gameDock.setAttribute('aria-label', template.dataset.label);
+        for (const selector of ['.sound-header', '.sound-settings', '.sound-source']) {
+          const replacement = chrome.querySelector(selector);
+          if (replacement) gameDock.querySelector(selector).replaceWith(replacement.cloneNode(true));
+        }
+        gameDock.querySelector('iframe').title = template.dataset.track;
+      }
+    }
+    syncBackground();
+  }
+
+  speaker.addEventListener('click', () => {
+    if (!muted && needsPlay && !gameId) {
+      syncBackground(true);
+      return;
+    }
+    muted = !muted;
+    needsPlay = false;
+    try { localStorage.setItem(preference, muted ? '1' : '0'); } catch { /* Keep the tab's preference. */ }
+    setSpeakerLabel();
+    if (!muted && gameId) closeGamePlayer();
+    else syncBackground();
+  });
+
+  document.addEventListener('click', event => {
+    const launcher = event.target.closest('[data-music-toggle]');
+    if (launcher) {
+      const template = document.querySelector('[data-game-music]');
+      if (gameId === template.dataset.gameMusic) closeGamePlayer(true);
+      else openGamePlayer(template, launcher);
+    } else if (event.target.closest('[data-music-close]')) {
+      closeGamePlayer(true);
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (gameId && event.key === 'Escape' && !event.defaultPrevented) closeGamePlayer(true);
+  });
+  document.addEventListener('wiki:page', onPage);
+  onPage();
+}
