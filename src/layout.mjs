@@ -107,34 +107,30 @@ export function renderLayout(locale, { route = '', title, description, content, 
     data-bgm-title="${escapeHtml(music.background)}" data-bgm-mute="${escapeHtml(music.mute)}" data-bgm-enable="${escapeHtml(music.enable)}">
 ${content}${floating}
   </main>
-  <div class="sound-stage">
-    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
-  </div>
   <footer>
     <div class="wrap footer-inner">
-      <span data-footer-credit>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
-      <div class="footer-music" data-footer-music hidden>
-        <div class="bgm-control">
-          <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="${escapeHtml(music.enable)}"
-            aria-controls="bgm-panel" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-              <path data-speaker-off d="M8 5v14l11-7z"/>
-              <path data-speaker-on d="M7 5h4v14H7zm6 0h4v14h-4z"/>
-            </svg>
-          </button>
-          <div class="bgm-credit">
-            <a href="${backgroundMusic.source}" data-bgm-title>${escapeHtml(music.background)}</a>
-            <a href="${backgroundMusic.album}">${backgroundMusic.credit} ↗</a>
-          </div>
-        </div>
-        <aside id="bgm-panel" class="sound-dock bgm-dock" data-bgm-panel data-embed="${escapeHtml(backgroundMusic.embed)}"
-          aria-label="${escapeHtml(music.background)}" hidden>
-          <div class="sound-video" data-bgm-slot></div>
-        </aside>
-      </div>
+      <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
       <a href="${repository}">GitHub</a>
     </div>
   </footer>
+  <div class="sound-stage">
+    <aside id="bgm-panel" class="sound-dock bgm-dock" data-bgm-panel data-embed="${escapeHtml(backgroundMusic.embed)}" aria-label="${escapeHtml(music.background)}" hidden>
+      <div class="sound-video" data-bgm-slot></div>
+      <div class="bgm-credit">
+        <a href="${backgroundMusic.source}" data-bgm-title>${escapeHtml(music.background)}</a>
+        <a href="${backgroundMusic.album}">${backgroundMusic.credit} ↗</a>
+      </div>
+    </aside>
+    <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
+    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="${escapeHtml(music.enable)}" aria-controls="bgm-panel" aria-expanded="false" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3z"/>
+        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
+        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
+      </svg>
+    </button>
+  </div>
   <script src="${root + musicScript}" defer></script>
   <script type="module" data-wiki-script src="${root + siteScript}"></script>
 </body>

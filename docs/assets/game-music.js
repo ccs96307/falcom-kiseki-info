@@ -1,11 +1,11 @@
 {
-  const footerMusic = document.querySelector('[data-footer-music]');
   const speaker = document.querySelector('[data-bgm-speaker]');
   const bgmPanel = document.querySelector('[data-bgm-panel]');
   const bgmSlot = bgmPanel.querySelector('[data-bgm-slot]');
-  const bgmTitle = footerMusic.querySelector('[data-bgm-title]');
+  const bgmTitle = bgmPanel.querySelector('[data-bgm-title]');
   const gameDock = document.querySelector('[data-game-sound]');
-  let muted = true;
+  const preference = 'trails-archive:bgm-muted';
+  let muted = false;
   let homeVisited = false;
   let needsPlay = false;
   let gameId;
@@ -13,14 +13,15 @@
   let bgmPlayer;
   let labels;
 
-  // The homepage embed sits below the fold. Wait until most of it is visible
-  // before starting playback automatically.
+  // Start automatically once the floating embed is visible.
   const backgroundVisibility = new IntersectionObserver(([entry]) => {
     if (entry.intersectionRatio < .51 || bgmPanel.hidden) return;
     backgroundVisibility.disconnect();
     bgmPlayer.unMute();
     bgmPlayer.playVideo();
   }, { threshold: .51 });
+
+  try { muted = localStorage.getItem(preference) === '1'; } catch { /* Allow controls without storage. */ }
 
   function createFrame(url, title) {
     const frame = document.createElement('iframe');
@@ -137,7 +138,7 @@
   function onPage() {
     labels = document.querySelector('#main').dataset;
     homeVisited ||= document.body.classList.contains('archive-home');
-    footerMusic.hidden = !homeVisited;
+    speaker.hidden = !homeVisited;
     bgmPanel.setAttribute('aria-label', labels.bgmTitle);
     bgmTitle.textContent = labels.bgmTitle;
     if (bgmFrame) bgmFrame.title = labels.bgmTitle;
@@ -167,9 +168,9 @@
     }
     muted = !muted && !gameId;
     needsPlay = false;
+    try { localStorage.setItem(preference, muted ? '1' : '0'); } catch { /* Keep the tab's preference. */ }
     if (!muted && gameId) closeGamePlayer();
     else syncBackground(!muted);
-    if (!bgmPanel.hidden) bgmPanel.scrollIntoView({ block: 'nearest' });
   });
 
   document.addEventListener('click', event => {
