@@ -1,11 +1,11 @@
 {
+  const footerMusic = document.querySelector('[data-footer-music]');
   const speaker = document.querySelector('[data-bgm-speaker]');
   const bgmPanel = document.querySelector('[data-bgm-panel]');
   const bgmSlot = bgmPanel.querySelector('[data-bgm-slot]');
-  const bgmTitle = bgmPanel.querySelector('[data-bgm-title]');
+  const bgmTitle = footerMusic.querySelector('[data-bgm-title]');
   const gameDock = document.querySelector('[data-game-sound]');
-  const preference = 'trails-archive:bgm-muted';
-  let muted = false;
+  let muted = true;
   let homeVisited = false;
   let needsPlay = false;
   let gameId;
@@ -22,8 +22,6 @@
     bgmPlayer.playVideo();
   }, { threshold: .51 });
 
-  try { muted = localStorage.getItem(preference) === '1'; } catch { /* Allow controls without storage. */ }
-
   function createFrame(url, title) {
     const frame = document.createElement('iframe');
     frame.title = title;
@@ -35,7 +33,7 @@
   }
 
   function setSpeakerLabel() {
-    const silent = muted || needsPlay;
+    const silent = muted || needsPlay || Boolean(gameId);
     speaker.toggleAttribute('data-silent', silent);
     speaker.title = silent ? labels.bgmEnable : labels.bgmMute;
     speaker.setAttribute('aria-label', speaker.title);
@@ -43,6 +41,8 @@
 
   function syncBackground(retry = false) {
     const show = homeVisited && !muted && !gameId;
+    speaker.setAttribute('aria-expanded', String(show));
+    setSpeakerLabel();
     const wasHidden = bgmPanel.hidden;
     if (!show) {
       backgroundVisibility.disconnect();
@@ -137,12 +137,10 @@
   function onPage() {
     labels = document.querySelector('#main').dataset;
     homeVisited ||= document.body.classList.contains('archive-home');
-    speaker.hidden = !homeVisited;
+    footerMusic.hidden = !homeVisited;
     bgmPanel.setAttribute('aria-label', labels.bgmTitle);
     bgmTitle.textContent = labels.bgmTitle;
     if (bgmFrame) bgmFrame.title = labels.bgmTitle;
-    setSpeakerLabel();
-
     const launcher = document.querySelector('[data-music-toggle]');
     const template = document.querySelector('[data-game-music]');
     if (launcher) {
@@ -167,12 +165,11 @@
       syncBackground(true);
       return;
     }
-    muted = !muted;
+    muted = !muted && !gameId;
     needsPlay = false;
-    try { localStorage.setItem(preference, muted ? '1' : '0'); } catch { /* Keep the tab's preference. */ }
-    setSpeakerLabel();
     if (!muted && gameId) closeGamePlayer();
     else syncBackground(!muted);
+    if (!bgmPanel.hidden) bgmPanel.scrollIntoView({ block: 'nearest' });
   });
 
   document.addEventListener('click', event => {
