@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/characters/emma-millstein/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/characters/emma-millstein/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/characters/emma-millstein/">
-  <link rel="stylesheet" href="../../assets/site.css?v=ea1fed52d2ed">
+  <link rel="stylesheet" href="../../assets/site.css?v=b6b775d3b0b5">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -135,30 +135,34 @@
     </div>
   </main>
   <div class="sound-stage">
-    <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="https://www.youtube-nocookie.com/embed/6Dve35fRF6M?playsinline=1&amp;rel=0" aria-label="女神之歌（器樂版）" hidden>
-      <div class="sound-video" data-bgm-slot></div>
-      <div class="bgm-credit">
-        <a href="https://www.youtube.com/watch?v=6Dve35fRF6M" data-bgm-title>女神之歌（器樂版）</a>
-        <a href="https://www.falcom.co.jp/music-data/mu-0111-00">Falcom Sound Team jdk ↗</a>
-      </div>
-    </aside>
     <aside id="sound-dock" class="sound-dock" data-game-sound hidden></aside>
-    <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="播放背景音樂" hidden>
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M3 9h4l5-4v14l-5-4H3z"/>
-        <path data-speaker-on d="M16 9a4 4 0 0 1 0 6m2.8-8.4a7 7 0 0 1 0 10.8"/>
-        <path data-speaker-off d="m16 10 5 5m0-5-5 5"/>
-      </svg>
-    </button>
   </div>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <span data-footer-credit><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <div class="footer-music" data-footer-music hidden>
+        <div class="bgm-control">
+          <button type="button" class="bgm-speaker" data-bgm-speaker aria-label="播放背景音樂"
+            aria-controls="bgm-panel" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path data-speaker-off d="M8 5v14l11-7z"/>
+              <path data-speaker-on d="M7 5h4v14H7zm6 0h4v14h-4z"/>
+            </svg>
+          </button>
+          <div class="bgm-credit">
+            <a href="https://www.youtube.com/watch?v=6Dve35fRF6M" data-bgm-title>女神之歌（器樂版）</a>
+            <a href="https://www.falcom.co.jp/music-data/mu-0111-00">Falcom Sound Team jdk ↗</a>
+          </div>
+        </div>
+        <aside id="bgm-panel" class="sound-dock bgm-dock" data-bgm-panel data-embed="https://www.youtube-nocookie.com/embed/6Dve35fRF6M?playsinline=1&amp;rel=0"
+          aria-label="女神之歌（器樂版）" hidden>
+          <div class="sound-video" data-bgm-slot></div>
+        </aside>
+      </div>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
-  <script src="../../assets/game-music.js?v=00787d00cb65" defer></script>
-  <script type="module" data-wiki-script src="../../assets/site.js?v=9404e2cefdca"></script>
+  <script src="../../assets/game-music.js?v=9ebfd72a548b" defer></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=45d7ec63acc9"></script>
 </body>
 </html>

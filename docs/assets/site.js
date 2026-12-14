@@ -139,7 +139,7 @@ function enhancePage(signal) {
 
 // Keep the media dock mounted while loading ordinary, shareable wiki URLs.
 const siteRoot = new URL('../', import.meta.url);
-const pageSelectors = ['.site-header', '#main', 'footer'];
+const pageSelectors = ['.site-header', '#main', '[data-footer-credit]'];
 const metadata = 'meta[name="description"], link[rel="canonical"], link[rel="alternate"]';
 const stylesheet = document.querySelector('link[rel="stylesheet"]').href;
 let pageEvents;
