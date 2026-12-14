@@ -107,12 +107,6 @@ export function renderLayout(locale, { route = '', title, description, content, 
     data-bgm-title="${escapeHtml(music.background)}" data-bgm-mute="${escapeHtml(music.mute)}" data-bgm-enable="${escapeHtml(music.enable)}">
 ${content}${floating}
   </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
-      <a href="${repository}">GitHub</a>
-    </div>
-  </footer>
   <div class="sound-stage">
     <aside class="sound-dock bgm-dock" data-bgm-panel data-embed="${escapeHtml(backgroundMusic.embed)}" aria-label="${escapeHtml(music.background)}" hidden>
       <div class="sound-video" data-bgm-slot></div>
@@ -131,6 +125,12 @@ ${content}${floating}
       </svg>
     </button>
   </div>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>${mark} ${escapeHtml(t.site)} <span class="footer-note">${escapeHtml(t.footer)}</span></span>
+      <a href="${repository}">GitHub</a>
+    </div>
+  </footer>
   <script src="${root + musicScript}" defer></script>
   <script type="module" data-wiki-script src="${root + siteScript}"></script>
 </body>

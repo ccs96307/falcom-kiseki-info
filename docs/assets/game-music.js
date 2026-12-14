@@ -13,6 +13,15 @@
   let bgmPlayer;
   let labels;
 
+  // The homepage embed sits below the fold. Wait until most of it is visible
+  // before starting playback automatically.
+  const backgroundVisibility = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < .51 || bgmPanel.hidden) return;
+    backgroundVisibility.disconnect();
+    bgmPlayer.unMute();
+    bgmPlayer.playVideo();
+  }, { threshold: .51 });
+
   try { muted = localStorage.getItem(preference) === '1'; } catch { /* Allow controls without storage. */ }
 
   function createFrame(url, title) {
@@ -36,6 +45,7 @@
     const show = homeVisited && !muted && !gameId;
     const wasHidden = bgmPanel.hidden;
     if (!show) {
+      backgroundVisibility.disconnect();
       if (!wasHidden) {
         bgmPlayer?.mute();
         bgmPlayer?.pauseVideo();
@@ -50,8 +60,11 @@
     } else if (wasHidden || retry) {
       needsPlay = false;
       setSpeakerLabel();
-      bgmPlayer?.unMute();
-      bgmPlayer?.playVideo();
+      if (bgmPlayer && retry) {
+        backgroundVisibility.disconnect();
+        bgmPlayer.unMute();
+        bgmPlayer.playVideo();
+      } else if (bgmPlayer) backgroundVisibility.observe(bgmFrame);
     }
   }
 
@@ -69,7 +82,7 @@
         events: {
           onReady: ({ target }) => {
             bgmPlayer = target;
-            if (!bgmPanel.hidden) bgmPlayer.playVideo();
+            if (!bgmPanel.hidden) backgroundVisibility.observe(bgmFrame);
           },
           onAutoplayBlocked: () => {
             if (bgmPanel.hidden) return;
@@ -85,6 +98,7 @@
               return;
             }
             if (data === window.YT.PlayerState.PLAYING) {
+              backgroundVisibility.disconnect();
               needsPlay = false;
               setSpeakerLabel();
             }
@@ -158,7 +172,7 @@
     try { localStorage.setItem(preference, muted ? '1' : '0'); } catch { /* Keep the tab's preference. */ }
     setSpeakerLabel();
     if (!muted && gameId) closeGamePlayer();
-    else syncBackground();
+    else syncBackground(!muted);
   });
 
   document.addEventListener('click', event => {
