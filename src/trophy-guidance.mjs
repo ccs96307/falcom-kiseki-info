@@ -1,5 +1,6 @@
 import { text } from './lore-sources.mjs';
 import { originalSkyDiscussions, originalSkyMethod } from './sky-original-trophies.mjs';
+import { coldSteel2TrophyMethod } from './cold-steel-2-trophy-methods.mjs';
 import { coldSteelTrophyMethod } from './cold-steel-trophy-methods.mjs';
 import { crossbellTrophyMethod } from './crossbell-trophy-methods.mjs';
 import { specificMethod } from './trophy-specific-methods.mjs';
@@ -143,7 +144,9 @@ const fcMethods = {
 export function trophyMethod(gameId, key, condition) {
   if (gameId === 'sky-fc' && fcMethods[key]) return fcMethods[key];
   const specific = originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key)
-    ?? (gameId === 'cold-steel' ? coldSteelTrophyMethod(key) : undefined) ?? specificMethod(gameId, key);
+    ?? (gameId === 'cold-steel' ? coldSteelTrophyMethod(key) : undefined)
+    ?? (gameId === 'cold-steel-2' ? coldSteel2TrophyMethod(key) : undefined)
+    ?? specificMethod(gameId, key);
   if (specific) return specific;
   const match = categoryRules.find(([pattern]) => pattern.test(`${condition} ${key}`));
   if (!match) return null;
@@ -186,6 +189,8 @@ export const trophyDiscussions = {
     ['https://note.com/vhand/n/n037066a68dd8', text('日本 Switch 玩家展示紀錄畫面，也回報第 5 章在要塞推進劇情前漏買《帝國時報》第 7 期。', '日本 Switch 玩家展示记录画面，也反馈第 5 章在要塞推进剧情前漏买《帝国时报》第 7 期。', '日本版SwitchのRECORD画面と、第5章の要塞で帝国時報7号を取り逃したプレイ記録。', 'A Japanese Switch player shows the RECORD screen and reports missing Chronicle #7 at the Chapter 5 fortress.')],
   ],
   'cold-steel-2': [
+    ['https://steamcommunity.com/app/748490/discussions/0/1743346190284555542/', text('玩家比對隱藏成就，指出終章羈絆需一個角色一個分支，以及托馬斯事件要等二周目。', '玩家比对隐藏成就，指出终章羁绊需要逐角色分支，以及托马斯事件要等二周目。', '終章の個別絆イベントと、周回で解禁されるトマスの隠し実績を照合するスレッド。', 'Players identify hidden bonding achievements and Thomas’s NG+ event.')],
+    ['https://tababanana.com/sennokiseki2trophy/', text('PS3／Vita 世代的通關紀錄，列出雙龍橋、托利斯塔街道漏箱位置，以及人物筆記和戰鬥筆記各自的終止點。', 'PS3／Vita 世代的通关记录，列出双龙桥、托利斯塔街道漏箱位置，以及人物笔记和战斗笔记各自的截止点。', 'PS3／Vita世代のプレイ記録。双龍橋・トリスタ街道の宝箱と、人物・戦闘ノートの締切を確認できる。', 'A completion report covering easy-to-miss chests at Twin Dragon Bridge and on Trista Highway, plus the different endpoints for character and combat notes.')],
     ['https://steamcommunity.com/app/748490/discussions/0/1762482479179032422/', text('玩家討論二周目與《黑色史書》交付時限。', '玩家讨论二周目和《黑色史书》交付时限。', '周回と黒の史書の引き渡し期限についてのプレイヤー議論。', 'Players discuss NG+ and the deadline for handing over the Black Records.')],
   ],
   'cold-steel-3': [

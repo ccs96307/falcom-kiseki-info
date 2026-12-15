@@ -264,29 +264,49 @@ export const chapterNotes = {
   },
   "cold-steel-2": {
     "a1-1": {
-      quest: text("回到悠米爾後查看藥草委託，繼續旅程前處理在村內的任務。", "回到悠米尔后查看药草委托，继续旅程前处理在村内的任务。", "ユミルで薬草の調達を確認し、出発前に村の依頼を済ませる。", "Check the medicinal herb request in Ymir and finish village tasks before departure."),
+      quest: text("凱爾迪克教堂接藥草主線委託，雙龍橋找商人 Alvelle 接限時求救委託。回悠米爾再做 Alf 和 Kiki 的採集隱藏委託。", "凯尔迪克教堂接药草主线委托，双龙桥找商人 Alvelle 接限时求救委托。回悠米尔再做 Alf 和 Kiki 的采集隐藏委托。", "ケルディック礼拝堂の薬草依頼、双龍橋の商人の救助依頼、帰郷後のユミルでアルフとキキの隠し依頼。", "Take Herbal Remedies at Celdic Chapel and A Cry For Help from Alvelle at Twin Dragon Bridge. Back in Ymir, do Alf and Kiki’s hidden gathering request."),
+      item: text("12 月 1 日在凱爾迪克大市向 Cornette 買《黑色史書》2（二周目）。東凱爾迪克街道 1 的農家前找 Tarim 拿《賭博師傑克 II》1。", "12 月 1 日在凯尔迪克大市找 Cornette 买《黑色史书》2（二周目）。东凯尔迪克街道 1 的农家前找 Tarim 拿《赌博师杰克 II》1。", "12月1日、周回ではケルディック大市のコルネットで黒の史書2巻。東ケルディック街道1の農家前でタリムから賭博師ジャックIIの1巻。", "On December 1, buy Black Record II from Cornette at Celdic Grand Market in NG+. Get Gambler Jack II #1 from Tarim at the farmhouse on East Celdic Highway 1."),
     },
     "a1-3": {
       goal: text("導力機車小遊戲勝利可得 2 AP。", "导力机车小游戏胜利可得 2 AP。", "バイクの対決に勝利するとAP+2。", "Winning the bike minigame grants 2 AP."),
+      quest: text("12 月 9 日先在巴利亞哈特大教堂找修女 Tatiana 接聖女像調查，再找廣場階梯下的 Eva 接尋貓。12 月 12 日回悠米爾，在酒館找 Gerald 接釣魚隱藏委託。", "12 月 9 日先在巴利亚哈特大教堂找修女 Tatiana 接圣女像调查，再找广场阶梯下的 Eva 接寻猫。12 月 12 日回悠米尔，在酒馆找 Gerald 接钓鱼隐藏委托。", "12月9日に大聖堂のシスター・タチアナの聖女像調査、広場階段下のエヴァの猫探し。12月12日はユミルの酒場でジェラルドの釣り依頼。", "On December 9, get St. Veronica’s Tears from Sister Tatiana at Bareahard Cathedral and the missing-kitten quest from Eva by the plaza stairs. On December 12, get Gerald’s hidden fishing request at the Ymir tavern."),
+      item: text("二周目完成聖女像調查並回報後，回地下水路 Abyss Drome 的位置拿《黑色史書》3。機場往三樓前先下貨艙開箱。", "二周目完成圣女像调查并汇报后，回地下水路 Abyss Drome 的位置拿《黑色史书》3。机场去三楼前先下货舱开箱。", "周回では聖女像調査を報告後、地下水路のアビスドローメ戦の場所で黒の史書3巻。空港の3階に行く前に貨物区画の宝箱も回収。", "In NG+, after reporting St. Veronica’s Tears, return to the Abyss Drome room for Black Record III. At the airport, check the cargo hold chest before going to the third floor."),
     },
     "a2-1": {
       quest: text("先清查神祕魔獸與學院生下落。每次取得新的可移動區域都重新核對招募與委託。", "先清查神秘魔兽与学院生下落。每次取得新的可移动区域都重新核对招募与委托。", "謎の魔獣と学院生の安否を確認。移動可能地が増えたら勧誘と依頼を見直す。", "Check the mysterious monster and missing students before leaving. New travel options call for a fresh recruitment and quest check."),
+      item: text("12 月 15 日幫克菈菈在古採石場取石材，二周目回首領房拾《黑色史書》1。堅達門通道盡頭找 Hoover 另拿《賭博師傑克 II》8。", "12 月 15 日帮克拉拉在古采石场取石材，二周目回首领房拾《黑色史书》1。坚达门通道尽头找 Hoover 另拿《赌博师杰克 II》8。", "12月15日、クララの石材回収後に周回なら石切り場のボス跡で黒の史書1巻。ゼンダー門のフーバーから賭博師ジャックIIの8巻。", "On December 15, help Clara at the Ancient Quarry and return to its boss room for Black Record I in NG+. Get Gambler Jack II #8 from Hoover at Zender Gate."),
     },
     "a2-2": {
       goal: text("滑雪板小遊戲碰到兩隻羊可加 2 AP；騎神測試是另一個任務。", "滑雪板小游戏碰到两只羊可加 2 AP；骑神测试是另一个任务。", "スノーボードでヒツジン二体に接触するとAP+2。騎神テストは別の依頼。", "Touch both sheep during the snowboard minigame for 2 AP. The Divine Knight test is a separate task."),
+      item: text("12 月 20 日到雙龍橋時，先掃中央區東南角的寶箱，再到司令室向 Gaul 拿海鮮沙拉食譜。", "12 月 20 日到双龙桥时，先扫中央区东南角的宝箱，再到指挥室找 Gaul 拿海鲜沙拉食谱。", "12月20日、双龍橋中央区画の南東の箱を回収し、司令室でガウルから魚介サラダのレシピ。", "On December 20 at Twin Dragon Bridge, check the southeast chest in the central area and get the Seafood Salad recipe from Gaul in the command room."),
     },
     "a2-3": {
       goal: text("怪盜提示的指定謎題一次答對得 2 AP，並取得怪盜披風。", "怪盗提示的指定谜题一次答对得 2 AP，并取得怪盗披风。", "怪盗の指定の謎を一度で解くとAP+2と怪盗のマント。", "Solve the relevant phantom thief clue on the first attempt for 2 AP and the cape."),
+      item: text("12 月 23 日做完失蹤定期飛船，二周目要立刻在盧雷機場找 Norton 拿《黑色史書》4。飛船最底層另有容易漏的寶箱。", "12 月 23 日做完失踪定期飞船，二周目要立刻在卢雷机场找 Norton 拿《黑色史书》4。飞船最底层另有容易漏的宝箱。", "12月23日、定期飛行船の依頼直後に周回ならルーレ空港のノートンから黒の史書4巻。船の最下層の宝箱も回収。", "After Gone Air on December 23, ask Norton at Roer Airport for Black Record IV in NG+. Grab the chest on the ship’s lowest level during the rescue."),
     },
     "epilogue": {
       item: text("在咖啡旅館向莎拉取《紅耀石》文庫版全套。", "在咖啡旅馆向莎拉取《红耀石》文库版全套。", "喫茶・宿泊キルシェのサラからカーネリア文庫版全巻。", "Speak to Sara at Café and Inn Kirsche for the complete paperback Carnelia set."),
-      goal: text("西方 Steam 完成目標為 39 件委託與 22 道食譜。主機版逐項核對對應清單，二周目限定書另記。", "西方 Steam 完成目标为 39 件委托与 22 道食谱。主机版逐项核对对应清单，二周目限定书另记。", "Steam英語版は依頼39件・レシピ22種。PS版の一覧と照合し、周回限定書物は別管理。", "The English Steam list calls for 39 quests and 22 recipes. Check your console set and keep NG+ books separate."),
+      goal: text("二周目 3 月 12 日傍晚向托馬斯拿解讀報告，當晚在宿舍從道具欄讀。3 月 13 日夢幻迴廊出現後上屋頂開事件，再回頭核對人物筆記與最後幾件委託。", "二周目 3 月 12 日傍晚找托马斯拿解读报告，当晚在宿舍从道具栏读。3 月 13 日梦幻回廊出现后上屋顶开事件，再核对人物笔记和最后几个委托。", "周回3月12日夕方にトマスから解読レポートを受け取り、夜に寮で使用。13日の夢幻回廊出現後に屋上イベントを回収。人物ノートと残りの依頼も確認。", "In NG+, receive the report from Thomas on March 12 and read it from inventory at the dorm that evening. Check the roof after Reverie Corridor opens on March 13, then finish character notes and remaining quests."),
     },
     "a1-2": {
       item: text("堅達門食堂可取炸馬鈴薯餅食譜與人物筆記；長老家另有熱奶茶食譜。", "坚达门食堂可取炸马铃薯饼食谱与人物笔记；长老家另有热奶茶食谱。", "ゼンダー門食堂でコロッケのレシピと人物ノート、長老宅でホットミルクティー。", "Check Zender Gate’s cafeteria for the croquette recipe and a character note, and the elder’s house for hot milk tea."),
+      quest: text("堅達門食堂商店找 Zats 等人接隱藏委託，到諾爾德高原南部最北側的戰車查護身符。12 月 8 日回悠米爾找商店 Camilla 接尋找紅豆。", "坚达门食堂商店找 Zats 等人接隐藏委托，到诺尔德高原南部最北侧的战车查护身符。12 月 8 日回悠米尔找商店 Camilla 接寻找红豆。", "ゼンダー門の売店でザッツたちの隠し依頼。高原南部の最北の戦車を調べる。12月8日はユミルのカミラから小豆の依頼。", "Take the hidden request from Zats and the other soldiers at Zender Gate. Check the northernmost tank in the South Highlands. On December 8, see Camilla in Ymir for Azuki’s Adventure."),
     },
     "side": {
-      goal: text("二周目在支線若選擇跳過探索，先確認是否仍需要這段的戰鬥或寶箱紀錄。", "二周目在支线若选择跳过探索，先确认是否仍需要这段的战斗或宝箱纪录。", "周回の外伝で探索をスキップする前に、戦闘・宝箱の回収状況を確認。", "Before skipping optional exploration on New Game Plus, check whether you still need the side story’s battles or chests."),
+      goal: text("全寶箱與本篇敵人圖鑑的核對範圍到終章。外傳下水道入口可拿《克洛斯貝爾時報》號外。日版舊版的玩家實測回報，二周目跳過外傳時會自動取得號外。", "全宝箱和本篇敌人图鉴的核对范围到终章。外传下水道入口可拿《克洛斯贝尔时报》号外。日版旧版的玩家实测反馈，二周目跳过外传时会自动取得号外。", "宝箱と本編戦闘ノートは終章まで。外伝はジオフロント入口でクロスベルタイムズ号外。日本旧版のプレイ記録では外伝スキップ時は号外を自動取得。", "The chest and base combat notebook checks end at the finale. The Crossbell Times extra is at the Geofront entrance. A Japanese original-edition player reports receiving it automatically when skipping the divertissement in NG+."),
+    },
+    "pro": {
+      item: text("11 月 29 日艾辛格特山脈第二、三區共四箱。隔天先在悠米爾買《帝國時報》1 和《賭博師傑克》1，再向鳳翼館的 Werner 拿飯糰食譜。", "11 月 29 日艾辛格特山脉第二、三区共四箱。次日先在悠米尔买《帝国时报》1 和《赌博师杰克》1，再找凤凰馆的 Werner 拿饭团食谱。", "11月29日、アイゼンガルド連峰の第2・第3区画に計4箱。30日はユミルで時報1号、賭博師ジャック1巻、ヴェルナーからおにぎりのレシピ。", "Collect four chests across Eisengard Range areas 2 and 3 on November 29. On November 30, buy Chronicle #1 and Gambler Jack #1 in Ymir and get the onigiri recipe from Werner."),
+    },
+    "inter": {
+      item: text("12 月 13 日通過旗艦通風口後，把能拿的三個寶箱開完。前進前也確認可解析兵種。", "12 月 13 日通过旗舰通风口后，把能拿的三个宝箱开完。前进前也确认可解析兵种。", "12月13日、パンタグリュエルの通風口を抜けた後の宝箱3個と、解析できる敵を回収。", "On December 13, open all three chests beyond the Pantagruel vent and scan available enemies before leaving."),
+    },
+    "a2-4": {
+      quest: text("12 月 27 日帶艾瑪去羅恩格林城，帶亞莉莎到盧雷修理店可接懷錶隱藏委託。凱爾迪克教堂的合唱任務帶艾略特，找齊瑪麗、菲歐娜與 Andre 可加 2 AP。", "12 月 27 日带艾玛去罗恩格林城，带亚莉莎到卢雷修理店可接怀表隐藏委托。凯尔迪克教堂的合唱任务带艾略特，找齐玛丽、菲欧娜和 Andre 可加 2 AP。", "12月27日はエマを入れてローエングリン城。アリサを入れてルーレの修理屋で懐中時計の隠し依頼。合唱はエリオットを入れてメアリー、フィオナ、アンドレを揃えるとAP+2。", "On December 27, bring Emma to Lohengrin Castle and Alisa to the Roer repair shop for the hidden pocket-watch quest. For Hearts in Harmony, bring Elliot and recruit Mary, Fiona and Andre for 2 bonus AP."),
+      item: text("二周目進羅恩格林城後，先在入口大廳西南角收《黑色史書》5，再打首領。大廳右側另有一個普通寶箱。", "二周目进罗恩格林城后，先在入口大厅西南角收《黑色史书》5，再打首领。大厅右侧另有一个普通宝箱。", "周回はローエングリン城の玄関南西で黒の史書5巻を先に回収。玄関の右側の通常宝箱も取る。", "In NG+, collect Black Record V in the southwest corner of Lohengrin Castle’s entrance hall before the boss. Check the ordinary chest on the right side as well."),
+    },
+    "finale": {
+      item: text("12 月 30 日向圖書館卡洛領《賭博師傑克 II》最終卷。五冊《黑色史書》在進卡雷爾離宮前交給卡雷賈斯二樓資料室的托馬斯。", "12 月 30 日找图书馆卡洛领《赌博师杰克 II》最终卷。五册《黑色史书》在进卡雷尔离宫前交给卡雷贾斯二楼资料室的托马斯。", "12月30日、司書カルロから賭博師ジャックII最終巻。黒の史書5冊はカレル離宮突入前にカレイジャス2階資料室のトマスへ。", "Get the last Gambler Jack II volume from the librarian on December 30. Deliver all five Black Records to Thomas in the Courageous 2F reference room before the villa."),
     },
   },
   "cold-steel-3": {

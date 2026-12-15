@@ -7,7 +7,7 @@ import { escapeHtml as esc } from './layout.mjs';
 import { text } from './lore-sources.mjs';
 import { trophyDiscussions, trophyGuides, trophyMethod } from './trophy-guidance.mjs';
 import { switchRewardGroups } from './switch-rewards.mjs';
-import { coldSteelSwitchScreenshot, crossbellRecordReferences, editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
+import { coldSteel2SwitchRecords, coldSteelSwitchScreenshot, crossbellRecordReferences, editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
 
 const steamLists = JSON.parse(readFileSync(new URL('./steam-achievement-lists.json', import.meta.url), 'utf8'));
 const psnLists = JSON.parse(readFileSync(new URL('./psn-trophy-lists.json', import.meta.url), 'utf8'));
@@ -27,6 +27,8 @@ const words = {
   manual: text('官方操作手冊', '官方操作手册', '公式マニュアル', 'Official manual'),
   release: text('發行資料', '发行资料', '製品情報', 'Release information'),
   coldSteelRecords: text('Switch · 日本版紀錄對照', 'Switch · 日本版记录对照', 'Switch · 日本版のレコード対照表', 'Switch · Japanese record reference'),
+  coldSteel2Records: text('Switch · 官方已確認紀錄', 'Switch · 官方已确认记录', 'Switch · 公式資料で確認できた記録', 'Switch · Records confirmed by the publisher'),
+  coldSteel2RecordSource: text('官方存檔連動資料', '官方存档联动资料', '公式セーブデータ連動情報', 'Official save-data bonuses'),
   coldSteelRecordImage: text('實機 RECORD 畫面', '实机 RECORD 画面', '実機RECORD画面', 'In-game RECORD screenshot'),
   crossbellRecords: text('Switch · NIS 英文版遊戲內紀錄對照', 'Switch · NIS 英文版游戏内记录对照', 'Switch · NIS英語版のゲーム内レコード対応表', 'Switch · NIS English in-game record reference'),
   rewards: text('遊戲內獎勵門檻', '游戏内奖励门槛', 'ゲーム内リワードの達成条件', 'In-game reward milestones'),
@@ -156,6 +158,20 @@ function renderSwitchRecordReference(gameId, locale, t, completion) {
       link('https://psray.net/trophies/2059', 'PSRay · NPWR04672_00'),
       locale === 'en' && link('https://psray.net/trophies/4157', 'PSRay · NPWR09815_00'),
     ].filter(Boolean), t.count) + '\n      ';
+  }
+  if (gameId === 'cold-steel-2') {
+    const english = locale === 'en';
+    const set = english ? 5082 : 2690;
+    const rows = psnLists[set].filter(([id]) => id === 1 || id === 2);
+    const localized = psnLocalizations[set]?.[locale] ?? {};
+    const items = rows.map(([id, , baseName, baseCondition]) => {
+      const [name, condition] = localized[id] ?? [baseName, baseCondition];
+      return renderEntry({ id: `psn-${set}-${id}`, name, condition, baseName: psnLists[2690][id][2] }, gameId, locale, t, completion);
+    });
+    return renderEdition(t.coldSteel2Records, rows, items, [
+      link(coldSteel2SwitchRecords, t.coldSteel2RecordSource),
+      link(`https://psray.net/trophies/${set}`, english ? 'PSRay · NPWR11597_00' : 'PSRay · NPWR06494_00'),
+    ], t.count) + '\n      ';
   }
   const references = crossbellRecordReferences[gameId];
   if (!references) return '';

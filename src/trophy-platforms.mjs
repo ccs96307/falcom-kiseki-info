@@ -17,6 +17,7 @@ export const crossbellRecordReferences = {
   ],
 };
 
+export const coldSteel2SwitchRecords = 'https://www.cloudedleopardent.com/game/hajimari/nspc/jp/';
 export const coldSteelSwitchScreenshot = 'https://note.com/vhand/n/n037066a68dd8';
 
 export const switchEditions = {
@@ -46,7 +47,8 @@ export const switchEditions = {
     ['Switch · Clouded Leopard Entertainment', 'https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/', null, 'coldSteelRegional'],
   ],
   'cold-steel-2': [
-    ['Switch', 'https://store-jp.nintendo.com/search/?q=%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1', null, 'regional'],
+    ['Switch · 日本', falcom + '/games-data/sen2_switch', null, 'coldSteel2Record', coldSteel2SwitchRecords],
+    ['Switch · Clouded Leopard Entertainment', 'https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/', null, 'coldSteelRegional'],
   ],
   'cold-steel-3': [['Switch', nintendo + 'the-legend-of-heroes-trails-of-cold-steel-iii-switch/']],
   'cold-steel-4': [['Switch', nintendo + 'the-legend-of-heroes-trails-of-cold-steel-iv-switch/']],
@@ -68,6 +70,18 @@ export const editionWarnings = {
       'PH3 已确认，NIS America 的初代 Switch《零》通关存档可以直接导入 Switch 2《碧》。开新游戏时选择想继承的通关档。',
       'PH3によるとNIS America版の初代Switch『零』のクリアデータをSwitch 2版『碧』へ直接引き継げる。新規開始時に対象を選ぶ。',
       'PH3 confirms that NIS America’s original Switch Trails from Zero clear data can be imported directly into Trails to Azure on Switch 2. Select the clear file when starting a new game.')],
+  ],
+  'cold-steel-2': [
+    ['https://store.playstation.com/en-us/product/UP1023-CUSA12566_00-EDSENNOKISEKI2ND', text(
+      'PS5 透過向下相容遊玩 PS4 版並使用其獎盃組。原生 PS5 版尚無已核實的發行資料。',
+      'PS5 通过向下兼容游玩 PS4 版并使用其奖杯组。原生 PS5 版暂无已核实的发行资料。',
+      'PS5ではPS4版を後方互換で起動し、PS4版のトロフィーセットを使用。PS5ネイティブ版の発売は未確認。',
+      'PS5 plays the PS4 release through backward compatibility and uses its trophy set. A native PS5 release is unverified.')],
+    ['https://www.playstation.com/ja-jp/games/legend-of-heroes-trails-of-cold-steel-ii/', text(
+      '日本 PS4《改》可與 PS3／PS Vita 版共用 PSN 獎盃。讀取 PS4《閃之軌跡 III》存檔可提前開啟最大羈絆行動點數。',
+      '日本 PS4《改》可与 PS3／PS Vita 版共用 PSN 奖杯。读取 PS4《闪之轨迹 III》存档可提前开启最大羁绊行动点数。',
+      '日本PS4版「改」はPS3／PS Vita版とトロフィーを共有。PS4版『閃の軌跡III』のセーブで絆行動ポイントMAXを先に解放できる。',
+      'Japan’s PS4 Kai release shares trophies with PS3 and Vita. A save from PS4 Cold Steel III unlocks maximum bonding points early.')],
   ],
   'cold-steel': [
     ['https://store.playstation.com/en-us/product/UP1023-CUSA12365_00-EDSENNOKISEKI1ST', text(
@@ -112,6 +126,11 @@ export const switchNotes = {
     '日本版实机 RECORD 画面可数到 51 格。下方用各语言 PSN 的对应项目供查攻略，具体名称和条件以游戏内显示为准。',
     '日本版SwitchのRECORD画面で51枠を確認。下の一覧は日本版PSNを基にした攻略用の対照表。個別の表記・条件はゲーム内で確認。',
     'A Japanese Switch RECORD screenshot shows 51 slots. The list below cross-references the Switch records with published PlayStation entries. Check individual names and requirements in the game.'),
+  coldSteel2Record: text(
+    '發行商的《創之軌跡》存檔連動資料列出「甲零級學生」與「凰翼紅蓮大綬章」。下方可查對應的 PSN 條件與解法。Switch 完整清單及逐項文字尚待實機核對。',
+    '发行商的《创之轨迹》存档联动资料列出「甲零级学生」与「凰翼红莲大绶章」。下方可查对应的 PSN 条件和解法。Switch 完整列表及逐项文字仍待实机核对。',
+    '『創の軌跡』の公式連動特典で「甲零級学生」「凰翼紅蓮大綬章」を確認。下はPSNの対応条件と攻略。Switch版の全項目・個別の表記は未確認。',
+    'The publisher’s Trails into Reverie save bonuses confirm Honor Roll and Phoenix Ascendant. See the corresponding PSN requirements and routes below. The full Switch list and individual wording still need verification.'),
   coldSteelRegional: text(
     '亞洲版支援繁體中文。遊戲內的本地化紀錄與各項條件仍待逐項核對。',
     '亚洲版支持繁体中文。游戏内的本地化记录和各项条件仍待逐项核对。',

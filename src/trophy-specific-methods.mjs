@@ -144,12 +144,6 @@ const horizonMethods = [
     'Check Connection events during free time and use gifts to build stages. Use the Grim Garten cards to catch missed events and verify every character.'),
 ];
 
-const blackRecords = row('TROPHY2_BLACKBOOK',
-  '用通關資料開二周目，依進度收齊五冊《黑色史書》。12 月 31 日在卡雷賈斯二樓交給托馬斯，在後日譚領取並閱讀解讀報告，再完成後續事件。',
-  '用通关资料开二周目，按进度收齐五册《黑色史书》。12 月 31 日在卡雷贾斯二楼交给托马斯，在后日谈领取并阅读解读报告，再完成后续事件。',
-  'クリアデータで周回を開始して「黒の史書」5冊を回収。12月31日にカレイジャス2階でトマスに渡し、後日譚で解読報告書を読んでイベントを進める。',
-  'Collect all five Black Records in NG+. On December 31, give them to Thomas on the Courageous’s second floor. In the epilogue, read the decoding report and follow the resulting encounter.');
-
 const reverieDaydream = row('TROPHY5_COMP_QUEST',
   '打迴廊的強敵取得藍色封印石，回據點解封後看完白日夢。就算主線通關，也要回迴廊補一般篇目；後日談和 DLC 的附加內容另計。',
   '打回廊的强敌获得蓝色封印石，回据点解封后看完白日梦。主线通关后也要回回廊补普通篇目；后日谈和 DLC 的附加内容另计。',
@@ -166,7 +160,6 @@ const guides = {
   'sky-fc': { sets: [3264], src: vitaSource, entries: vitaMethods },
   'sky-2nd': { sets: [41962, 42136], src: secondSource, entries: secondMethods },
   horizon: { sets: [38637], src: horizonSource, entries: horizonMethods },
-  'cold-steel-2': { sets: [], src: 'https://www.neoseeker.com/the-legend-of-heroes-trails-of-cold-steel-ii/walkthrough/Epilogue', entries: [blackRecords] },
   reverie: { sets: [], src: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3459460945', entries: [reverieDaydream] },
   'daybreak-2': { sets: [], src: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3749449911', entries: [arena] },
 };
