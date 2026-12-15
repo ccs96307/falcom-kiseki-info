@@ -42,6 +42,20 @@ export const switchEditions = {
 };
 
 export const editionWarnings = {
+  'sky-sc': [
+    ['../sky-2nd/#trophies', text(
+      'PS5、Switch 和 Switch 2 發行的是《空之軌跡 the 2nd》重製版。該版的成就和獎勵有自己的清單。',
+      'PS5、Switch 和 Switch 2 发行的是《空之轨迹 the 2nd》重制版。该版成就和奖励有自己的列表。',
+      'PS5・Switch・Switch 2向けはフルリメイク版『空の軌跡 the 2nd』。トロフィーとリワードは専用の攻略ページを参照。',
+      'PS5, Switch, and Switch 2 carry the 2nd Chapter remake. Its trophies and rewards have a separate guide.')],
+  ],
+  'sky-3rd': [
+    [falcom + '/games-data/sora3rdevo', text(
+      '原版可在 Steam 查成就，Evolution 獎盃屬 PS Vita。尚未核實 PS5、Switch 或 Switch 2 原生發行版。',
+      '原版可在 Steam 查成就，Evolution 奖杯属 PS Vita。尚未核实 PS5、Switch 或 Switch 2 原生发行版。',
+      'オリジナル版はSteam実績、EvolutionはPS Vitaトロフィー。PS5・Switch・Switch 2のネイティブ版は未確認。',
+      'The original has Steam achievements and Evolution has PS Vita trophies. A native PS5, Switch, or Switch 2 release has yet to be verified.')],
+  ],
   'sky-fc': [
     [secondProduct, text(
       '日本區《the 2nd》首發特典另附原版 FC 的 HD 重製。PS5／Switch 版的個別獎盃或遊戲內紀錄尚未核實。',

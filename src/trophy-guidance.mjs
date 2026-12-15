@@ -1,4 +1,5 @@
 import { text } from './lore-sources.mjs';
+import { originalSkyDiscussions, originalSkyMethod } from './sky-original-trophies.mjs';
 import { specificMethod } from './trophy-specific-methods.mjs';
 
 const steamGuide = id => `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
@@ -139,7 +140,7 @@ const fcMethods = {
 
 export function trophyMethod(gameId, key, condition) {
   if (gameId === 'sky-fc' && fcMethods[key]) return fcMethods[key];
-  const specific = specificMethod(gameId, key);
+  const specific = originalSkyMethod(gameId, key) ?? specificMethod(gameId, key);
   if (specific) return specific;
   const match = categoryRules.find(([pattern]) => pattern.test(`${condition} ${key}`));
   if (!match) return null;
@@ -154,9 +155,11 @@ export const trophyDiscussions = {
     [fcZhGuide, text('中文玩家整理羅倫斯、終戰限制及收集成就。可在留言區對照不同玩家的經驗。', '中文玩家整理洛伦斯、最终战限制与收集成就，可在评论区核对不同玩家的经验。', '中国語プレイヤーによるロランス戦、最終戦の制限、収集実績の攻略とコメント。', 'Chinese-language player guide and comments covering Lorence, final-battle restrictions and collections.')],
   ],
   'sky-sc': [
+    ...originalSkyDiscussions['sky-sc'],
     ['https://www.reddit.com/r/Falcom/comments/1292jg1/', text('玩家比較無雷路線和以地圖為主的全成就攻略，適合先挑需要的提示深度。', '玩家比较无剧透路线和以地图为主的全成就攻略，适合先选需要的提示深度。', 'ネタバレを避けるチャートと地図中心の全実績攻略を比較するスレッド。', 'Players compare spoiler-light and map-led routes for a full achievement run.')],
   ],
   'sky-3rd': [
+    ...originalSkyDiscussions['sky-3rd'],
     [trophyGuides['sky-3rd'], text('玩家逐章標示記憶之門與書籍，留言有讀書成就跨存檔的回報。', '玩家逐章标出记忆之门与书籍，评论中有读书成就跨存档的回报。', '章別の扉・書物一覧。コメント欄には別セーブで読書実績が進んだという報告あり。', 'Chapter-order route for doors and books, with a player report on book tracking across saves.')],
   ],
   'sky-1st': [

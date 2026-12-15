@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { completionCopy } from './completion-copy.mjs';
+import { originalSkyCondition } from './sky-original-trophies.mjs';
 import { fcCondition } from './fc-achievement-translations.mjs';
 import { completionRoutes } from './completion-routes.mjs';
 import { escapeHtml as esc } from './layout.mjs';
@@ -80,7 +81,8 @@ function renderSteam(versions, gameId, locale, t, completion) {
       link(`https://store.steampowered.com/app/${app}/`, t.release)];
     const items = base.map(([id, baseName, baseCondition]) => {
       const [name, condition] = translated[id] ?? [baseName, baseCondition];
-      const editorial = gameId === 'sky-fc' && fcCondition(id, locale);
+      const editorial = !translated[id] && (gameId === 'sky-fc'
+        ? fcCondition(id, locale) : originalSkyCondition(gameId, id, locale));
       return renderEntry({ id, name, condition: editorial || condition, baseName, baseCondition, editorial },
         gameId, locale, t, completion);
     });
