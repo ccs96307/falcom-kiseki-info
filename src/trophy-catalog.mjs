@@ -7,7 +7,7 @@ import { escapeHtml as esc } from './layout.mjs';
 import { text } from './lore-sources.mjs';
 import { trophyDiscussions, trophyGuides, trophyMethod } from './trophy-guidance.mjs';
 import { switchRewardGroups } from './switch-rewards.mjs';
-import { editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
+import { crossbellRecordReferences, editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
 
 const steamLists = JSON.parse(readFileSync(new URL('./steam-achievement-lists.json', import.meta.url), 'utf8'));
 const psnLists = JSON.parse(readFileSync(new URL('./psn-trophy-lists.json', import.meta.url), 'utf8'));
@@ -26,6 +26,7 @@ const words = {
   switchIntro: text('Nintendo 版本的成就與獎勵依各作品的遊戲內紀錄計算。', 'Nintendo 版本的成就与奖励按各作品的游戏内记录计算。', 'Nintendo版の実績・報酬は、各タイトルのゲーム内記録を参照。', 'Nintendo releases track achievements and rewards in each game.'),
   manual: text('官方操作手冊', '官方操作手册', '公式マニュアル', 'Official manual'),
   release: text('發行資料', '发行资料', '製品情報', 'Release information'),
+  crossbellRecords: text('Switch · NIS 英文版遊戲內紀錄對照', 'Switch · NIS 英文版游戏内记录对照', 'Switch · NIS英語版のゲーム内レコード対応表', 'Switch · NIS English in-game record reference'),
   rewards: text('遊戲內獎勵門檻', '游戏内奖励门槛', 'ゲーム内リワードの達成条件', 'In-game reward milestones'),
   records: text('玩家整理的紀錄', '玩家整理的记录', 'プレイヤーの記録一覧', 'Player record lists'),
   noSwitch: text('此作品目前無已核實的 Switch／Switch 2 清單。', '此作品目前无已核实的 Switch／Switch 2 列表。', '確認できたSwitch／Switch 2の一覧は未掲載。', 'A verified Switch / Switch 2 list is currently unavailable here.'),
@@ -139,6 +140,17 @@ function renderSwitchRewards(gameId, locale, t) {
   </details>`;
 }
 
+function renderCrossbellRecords(gameId, locale, t, completion) {
+  const references = crossbellRecordReferences[gameId];
+  if (!references) return '';
+  // The original game records exclude the platform-only completion achievement.
+  const rows = steamLists[gameId][1].filter(([id]) => id !== 'ALL_ACHIEVEMENTS');
+  const items = rows.map(([id, name, condition]) =>
+    renderEntry({ id, name, condition }, gameId, locale, t, completion));
+  return renderEdition(t.crossbellRecords, rows, items,
+    references.map(source => link(source, t.records)), t.count) + '\n      ';
+}
+
 function renderSwitch(gameId, locale, t) {
   const editions = switchEditions[gameId];
   return editions ? `<ul class="trophy-platform-list">${editions.map(([platform, release, manual, note, records]) => `<li>
@@ -185,7 +197,7 @@ export function renderTrophyCatalog(locale, game, records = []) {
       <h3>${esc(t.switch)}</h3>
       <p>${esc(t.switchIntro)}</p>
       ${renderSwitch(gameId, locale, t)}
-      ${renderSwitchRewards(gameId, locale, t)}
+      ${renderCrossbellRecords(gameId, locale, t, completion)}${renderSwitchRewards(gameId, locale, t)}
     </section>
     ${versions.length || discussions.length || guide ? `<section id="trophy-discussions" class="trophy-platform">
       <h3>${esc(t.discussion)}</h3>

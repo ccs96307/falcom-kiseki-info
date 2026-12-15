@@ -3,6 +3,19 @@ import { text } from './lore-sources.mjs';
 const nintendo = 'https://www.nintendo.com/us/store/products/';
 const falcom = 'https://www.falcom.co.jp';
 const secondProduct = falcom + '/sora2/product/';
+const cleCrossbell = 'https://www.cloudedleopardent.com/game/zeroao/nspc/zh/';
+const crossbellPortInterview = 'https://www.rpgsite.net/interview/19254-trails-from-zero-to-azure-durante-new-interview-2026-ph3-switch-2-ps5-pro-steam-machine-controller-console-ports-nis-america';
+
+export const crossbellRecordReferences = {
+  zero: [
+    'https://kiseki.fandom.com/wiki/List_of_achievements_(Zero)',
+    'https://gamefaqs.gamespot.com/pc/712681-the-legend-of-heroes-trails-from-zero/faqs/78210/records-and-ng',
+  ],
+  azure: [
+    'https://kiseki.fandom.com/wiki/List_of_achievements_(Azure)',
+    'https://www.neoseeker.com/legend-of-heroes-trails-to-azure/Trophy/Achievement_Guide',
+  ],
+};
 
 export const switchEditions = {
   'sky-fc': [
@@ -15,12 +28,16 @@ export const switchEditions = {
     ['Switch / Switch 2', nintendo + 'trails-in-the-sky-2nd-chapter-switch/', falcom + '/manual/sora2/page/04/01.html', 'reward', 'https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c#every-reward-objective'],
   ],
   zero: [
-    ['Switch', nintendo + 'the-legend-of-heroes-trails-from-zero-switch/', null, 'crossbellRecord', 'https://noisypixel.net/the-legend-of-heroes-trails-from-zero-100-guide/'],
-    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-from-zero-switch-2/', null, 'crossbellRecordPort'],
+    ['Switch · NIS America', nintendo + 'the-legend-of-heroes-trails-from-zero-switch/', null, 'crossbellRecord', 'https://noisypixel.net/the-legend-of-heroes-trails-from-zero-100-guide/'],
+    ['Switch · 日本一ソフトウェア', 'https://store-jp.nintendo.com/item/software/D70010000055517', null, 'crossbellRegional'],
+    ['Switch · Clouded Leopard Entertainment', cleCrossbell, null, 'crossbellRegional'],
+    ['Switch 2 · NIS America', nintendo + 'the-legend-of-heroes-trails-from-zero-switch-2/', null, 'crossbellRecordPort'],
   ],
   azure: [
-    ['Switch', nintendo + 'the-legend-of-heroes-trails-to-azure-switch/', null, 'crossbellRecord', 'https://www.neoseeker.com/legend-of-heroes-trails-to-azure/Trophy/Achievement_Guide'],
-    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-to-azure-switch-2/', null, 'crossbellRecordPort'],
+    ['Switch · NIS America', nintendo + 'the-legend-of-heroes-trails-to-azure-switch/', null, 'crossbellRecord', 'https://www.neoseeker.com/legend-of-heroes-trails-to-azure/Trophy/Achievement_Guide'],
+    ['Switch · 日本一ソフトウェア', 'https://store-jp.nintendo.com/item/software/D70010000062924', null, 'crossbellRegional'],
+    ['Switch · Clouded Leopard Entertainment', cleCrossbell, null, 'crossbellRegional'],
+    ['Switch 2 · NIS America', nintendo + 'the-legend-of-heroes-trails-to-azure-switch-2/', null, 'crossbellRecordPort'],
   ],
   'cold-steel': [
     ['Switch', 'https://store-jp.nintendo.com/search/?q=%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1', null, 'regional'],
@@ -42,6 +59,13 @@ export const switchEditions = {
 };
 
 export const editionWarnings = {
+  azure: [
+    [crossbellPortInterview, text(
+      'PH3 已確認，NIS America 的初代 Switch《零》通關存檔可直接匯入 Switch 2《碧》。開新遊戲時挑選要繼承的通關檔。',
+      'PH3 已确认，NIS America 的初代 Switch《零》通关存档可以直接导入 Switch 2《碧》。开新游戏时选择想继承的通关档。',
+      'PH3によるとNIS America版の初代Switch『零』のクリアデータをSwitch 2版『碧』へ直接引き継げる。新規開始時に対象を選ぶ。',
+      'PH3 confirms that NIS America’s original Switch Trails from Zero clear data can be imported directly into Trails to Azure on Switch 2. Select the clear file when starting a new game.')],
+  ],
   'sky-sc': [
     ['../sky-2nd/#trophies', text(
       'PS5、Switch 和 Switch 2 發行的是《空之軌跡 the 2nd》重製版。該版的成就和獎勵有自己的清單。',
@@ -83,6 +107,11 @@ export const switchNotes = {
     '在游戏内菜单打开 System → Record 查进度。附玩家整理的条件参考，个别项目以所玩版本显示为准。',
     'ゲーム内のSystem→Recordで進捗を確認。プレイヤーによる条件一覧は、手元の版の表示と照合する際の参考。',
     'Track progress under System → Record. Use the linked player checklist as a reference for the conditions shown in your edition.'),
+  crossbellRegional: text(
+    '此區域版的紀錄名稱以遊戲選單為準。英文版對照表可查流程，個別門檻仍以此版本顯示為準。',
+    '此地区版的记录名称以游戏菜单为准。英文版对照表可查流程，个别门槛仍以此版本显示为准。',
+    '各地域版でゲーム内メニューの表記を確認。英語版の対応表は手順の参考にし、各条件は遊んでいる版に従う。',
+    'Use the local in-game menu for this regional release. The English reference is useful for routing; individual thresholds should be checked in your edition.'),
   crossbellRecordPort: text(
     '2026 年 NIS America 原生 Switch 2 移植。遊戲內清單仍待逐項核對。',
     '2026 年 NIS America 原生 Switch 2 移植。游戏内列表仍待逐项核对。',

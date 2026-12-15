@@ -170,9 +170,12 @@ export const trophyDiscussions = {
     ['https://steamcommunity.com/app/4225980/discussions/0/565920396927479514/', text('玩家比對第 8 章寶箱進度、終章食譜、賭博師傑克和塞姆利亞石的漏收風險。', '玩家核对第 8 章宝箱进度、终章食谱、赌博师杰克与塞姆利亚石的漏收风险。', '第8章の宝箱数、終章のレシピ、賭博師ジャックとゼムリアストーンの取り逃しを照合するスレッド。', 'Players compare chest progress by Chapter 8, finale recipes, Gambler Jack, and missable Zemurian Ore.')],
   ],
   zero: [
+    ['https://steamcommunity.com/app/1668510/discussions/0/5595184948715481350/', text('玩家比較太陽堡壘與古戰場的 ×3.00 戰術倍率路線，並說明反覆打斷詠唱的做法。', '玩家比较太阳堡垒与古战场的 ×3.00 战术倍率路线，并说明反复打断咏唱的做法。', '太陽の砦と古戦場で戦術ボーナス×3.00を狙う手順や、駆動解除の重ね方を話すスレッド。', 'Players compare Sun Fort and Ancient Battlefield routes to ×3.00 and explain how to stack casting interrupts.')],
+    ['https://steamcommunity.com/app/1668510/discussions/0/603038271247893881/', text('玩家回報 Steam 已解鎖而遊戲內紀錄仍有缺項，也討論解鎖後先另存再讀舊檔。', '玩家反馈 Steam 已解锁而游戏内记录仍有缺项，也讨论解锁后先另存再读旧档。', 'Steam解除済みでもゲーム内記録に欠けが残ったという報告と、解除直後の別枠セーブに関する議論。', 'A player reports a mismatch between Steam and in-game records. Replies discuss saving in a separate slot after unlocking.')],
     ['https://steamcommunity.com/app/1668510/discussions/0/3809534228665352393/', text('玩家比較《零》《碧》在二周目的寶箱與敵人解析差異，並分享 40 級通關的補救。', '玩家比较《零》《碧》在二周目的宝箱与敌人解析差异，并分享 40 级通关的补救。', '『零』『碧』の周回宝箱・解析の違いとLv.40クリアの対策を話すスレッド。', 'Players compare NG+ chests and enemy scans in both games, and discuss the level-40 clear.')],
   ],
   azure: [
+    ['https://steamcommunity.com/app/1668520/discussions/0/4039227870120160011/', text('玩家討論如何查看好感度、同一周目把多名角色的好感加滿，以及用分支存檔解鎖不同的終章羈絆事件。', '玩家讨论如何查看好感度、同一周目将多名角色的好感加满，以及用分支存档解锁不同的终章羁绊事件。', '絆の確認方法、同じ周回で複数人の絆を上げる方法、終章イベントを分岐セーブで回収する手順を話すスレッド。', 'Players discuss checking affinity, maxing multiple characters in one run, and using branch saves for final bond scenes.')],
     ['https://steamcommunity.com/sharedfiles/filedetails/?id=2947798649', text('玩家維護的收集表涵蓋 Pom 對手、寶箱和二周目，留言可查漏補缺。', '玩家维护的收集表涵盖 Pom 对手、宝箱和二周目，评论可查漏补缺。', 'ポムっと！対戦相手、宝箱、周回を収録したプレイヤーのチェック表。', 'A player-maintained checklist for Pom opponents, chests, and NG+ with a comments section for corrections.')],
   ],
   'cold-steel-2': [
