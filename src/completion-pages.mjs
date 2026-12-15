@@ -4,6 +4,7 @@ import { completionRoutes } from './completion-routes.mjs';
 import { consoleTrophies } from './console-trophies.mjs';
 import { escapeHtml as esc, renderLayout } from './layout.mjs';
 import { storyTrophies, versionNotes } from './completion-versions.mjs';
+import { renderTrophyCatalog, trophyCatalogTitle } from './trophy-catalog.mjs';
 
 const categories = ['quest', 'item', 'goal'];
 
@@ -14,41 +15,10 @@ function heading(t, tokens) {
   }).join(' · ');
 }
 
-function renderTrophies(t, locale, records, source) {
-  const languages = new Intl.DisplayNames(locale, { type: 'language', languageDisplay: 'standard' });
-  const regions = new Intl.DisplayNames(locale, { type: 'region' });
-  const rows = records?.map(({ id, psn, platform, language, region, tiers }) => {
-    const [p, g, s, b] = tiers;
-    const types = t.tiers.replace('{p}', p).replace('{g}', g).replace('{s}', s).replace('{b}', b);
-    return `
-      <tr>
-        <th scope="row">${esc(platform)}</th>
-        <td><code>${esc(psn)}</code></td>
-        <td>${esc(languages.of(language))}${region ? ` · ${esc(regions.of(region === 'AS' ? '142' : region))}` : ''}</td>
-        <td><strong>${esc(t.count.replace('{n}', String(p + g + s + b)))}</strong><small>${esc(types)}</small></td>
-        <td><a href="https://psray.net/trophies/${id}" aria-label="${esc(t.list + ' · ' + psn)}">PSRay ↗</a></td>
-      </tr>`;
-  }).join('');
-  return `
-    <section class="panel completion-trophies" id="trophies" aria-labelledby="trophy-title">
-      <h2 id="trophy-title">${esc(t.trophy)}</h2>${rows ? `
-      <p>${esc(t.trophyIntro)}</p>
-      <div class="edition-table" tabindex="0" role="region" aria-labelledby="trophy-title">
-        <table>
-          <thead><tr>${['platform', 'psn', 'language', 'counts', 'list'].map(key => `<th scope="col">${esc(t[key])}</th>`).join('')}</tr></thead>
-          <tbody>${rows}</tbody>
-        </table>
-      </div>
-      <p class="wiki-note">${esc(t.switch)}</p>` : `
-      <p>${esc(t.pending)}</p>
-      <a href="${esc(source)}">${esc(t.primary)} ↗</a>`}
-    </section>`;
-}
-
 function renderChapterFields(t, locale, notes, trophy, id, records) {
   const [source, ...tiers] = trophy ?? [];
   const rank = ['bronze', 'silver', 'gold'].find((_, i) => tiers[i]?.split(' ').includes(id));
-  const entry = rank && records.find(record => record.id === source);
+  const entry = rank && records?.find(record => record.id === source);
   return categories.map(kind => {
     const note = notes?.[kind]?.[locale];
     const milestone = kind === 'goal' && entry;
@@ -78,7 +48,7 @@ export function renderCompletionPage(locale, game) {
   const guideLinks = [
     ['../', t.guideIndex],
     [`../../games/${game.id}/`, t.overview],
-    ['#trophies', t.trophy],
+    ['#trophies', trophyCatalogTitle(locale)],
     ...(chapters.length ? [['#chapters', t.contents]] : []),
   ];
   const chapterLinks = chapters.map(([id, tokens]) => `<a href="#${id}">${esc(heading(t, tokens))}</a>`).join('');
@@ -87,12 +57,12 @@ export function renderCompletionPage(locale, game) {
       <div class="wrap">
         <p class="breadcrumbs"><a href="../">${esc(t.guideIndex)}</a></p>
         <h1>${esc(title)}</h1>
-        <p>${esc(t.title)}</p>
+        <p>${esc(trophyCatalogTitle(locale))} · ${esc(t.contents)}</p>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="${esc(t.title)}">${guideLinks.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('')}</nav>
-${renderTrophies(t, locale, records, game.source)}
+${renderTrophyCatalog(locale, game, records)}
       <section class="completion-chapters" id="chapters">
         <h2>${esc(t.contents)}</h2>${guide ? `
         <p><strong>${esc(t.titles)}</strong> · ${esc(guide.edition[locale])}</p>${guide.sources?.length ? references(guide.sources, t) : ''}
@@ -111,5 +81,5 @@ ${renderTrophies(t, locale, records, game.source)}
         </div>` : ''}
       </section>
     </div>`;
-  return renderLayout(locale, { route, title: `${title} · ${t.title}`, description: t.intro, content });
+  return renderLayout(locale, { route, title: `${title} · ${t.title}`, description: t.intro, content, script: 'trophies.js' });
 }

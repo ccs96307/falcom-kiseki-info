@@ -17,7 +17,7 @@ function versionedAsset(name) {
 const stylesheet = versionedAsset('site.css');
 const siteScript = versionedAsset('site.js');
 const musicScript = versionedAsset('game-music.js');
-const enhancers = Object.fromEntries(['games.js', 'lore.js', 'portraits.js']
+const enhancers = Object.fromEntries(['games.js', 'lore.js', 'portraits.js', 'trophies.js']
   .map(name => [name, versionedAsset(name)]));
 export const languages = Object.keys(locales);
 

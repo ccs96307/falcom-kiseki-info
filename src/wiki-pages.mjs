@@ -1,4 +1,5 @@
 import { completionCopy } from './completion-copy.mjs';
+import { trophyCatalogTitle } from './trophy-catalog.mjs';
 import { characters } from './characters.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { gameGroups, games } from './games.mjs';
@@ -97,6 +98,7 @@ export function renderGameWiki(locale, game) {
         <div id="achievements" class="wiki-achievements">
           <h3>${esc(steam ? t.steam.replace('{count}', String(steam.count)) : t.achievements)}</h3>${steam ? `
           <p>${esc(steam.goals[locale])}</p>
+          <p><a class="completion-entry" href="${completionLink}#trophies">${esc(trophyCatalogTitle(locale))} ↗</a></p>
           <p class="wiki-note">${esc(t.steamNotice)}</p>
           <ul class="wiki-links">
             <li><a href="${esc(links.achievements)}">${esc(t.achievementList)} ↗</a></li>${cle ? `
@@ -120,15 +122,13 @@ export function renderWikiIndex(locale, mode) {
       <section id="${arc}" class="wiki-index-group ${arc}">
         <h2>${esc(captions.groups[i])}</h2>
         <ul>${games.filter(game => game.arc === arc).map(game => {
-          const steam = steamAchievements[game.id];
           const article = wikiArticles[game.id];
           const route = `../games/${game.id}/`;
           return `
           <li>
             <h3><a href="${route}#${isStory ? 'story' : 'guide'}">${esc(game.title[locale])}</a></h3>
             <p>${esc(isStory ? article.story[0][locale] : article.guide?.[0][locale] ?? t.pending)}</p>${isStory ? '' : `
-            <a class="wiki-index-meta" href="${route}#achievements">${esc(steam
-              ? t.steam.replace('{count}', String(steam.count)) : t.achievements)}</a>
+            <a class="wiki-index-meta" href="${game.id}/#trophies">${esc(trophyCatalogTitle(locale))}</a>
             <a class="wiki-index-meta" href="${game.id}/">${esc(completion.title)} ↗</a>`}
           </li>`;
         }).join('')}
