@@ -1343,3 +1343,76 @@ body::after {
 }
 .news-entry time { display: block; margin-bottom: .45rem; color: var(--muted); font-size: .86rem; font-variant-numeric: tabular-nums; }
 .news-entry > p { max-width: 70ch; }
+
+.trophy-catalog h3 { margin: 0 0 .35rem; }
+.trophy-catalog .wiki-toc { margin-block: .75rem; }
+.trophy-platform { padding-block: 1rem; border-top: 1px solid var(--line); }
+.trophy-platform > p { color: var(--muted); margin: .25rem 0 .65rem; }
+.trophy-edition {
+  margin: .45rem 0;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--bg);
+}
+.trophy-edition summary {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  padding: .6rem .8rem;
+  cursor: pointer;
+}
+.trophy-edition summary::before { content: '▸'; color: var(--gold); }
+.trophy-edition[open] summary::before { content: '▾'; }
+.trophy-edition summary strong { overflow-wrap: anywhere; }
+.trophy-edition summary span { margin-inline-start: auto; flex: none; color: var(--muted); font-size: .85em; }
+.trophy-edition summary:hover { background: var(--surface); }
+.trophy-edition-source { color: var(--muted); font-size: .85em; overflow-wrap: anywhere; }
+.trophy-edition > .trophy-edition-source { margin: 0; padding: 0 .8rem .5rem; }
+.trophy-list, .trophy-platform-list, .trophy-discussions { margin: 0; padding: 0; list-style: none; }
+.trophy-entry, .trophy-platform-list > li {
+  border-top: 1px solid var(--line);
+  padding: .7rem .8rem;
+}
+.trophy-entry h4 { margin: 0 0 .35rem; font: 700 1rem/1.35 system-ui, sans-serif; }
+.trophy-entry dl { display: grid; gap: .45rem; margin: 0; }
+.trophy-entry dl > div { display: grid; grid-template-columns: minmax(7.5rem, 14%) minmax(0, 1fr); gap: .4rem; }
+.trophy-entry dt { color: var(--muted); font-size: .85em; }
+.trophy-entry dd { margin: 0; overflow-wrap: anywhere; }
+.trophy-entry dd a { font-size: .85em; }
+.trophy-rank, .trophy-entry dt small {
+  display: inline-block;
+  font-size: .75rem;
+  color: var(--muted);
+}
+.trophy-rank { margin-inline-start: .35rem; border: 1px solid var(--line); border-radius: .3rem; padding: .05rem .35rem; }
+.trophy-rank.gold { color: #f0ca76; }
+.trophy-rank.platinum { color: #c6d9ff; }
+.trophy-rank.bronze { color: #edb3a0; }
+.trophy-platform-list > li > p { margin: .2rem 0; }
+.trophy-warnings { border-inline-start: 2px solid var(--gold); margin: 0 0 1rem; padding: .55rem .85rem; list-style: none; }
+.trophy-discussions { display: grid; gap: .38rem; }
+@media (max-width: 620px) {
+  .trophy-entry dl > div { grid-template-columns: minmax(0, 1fr); gap: .12rem; }
+}
+.trophy-search { display: grid; gap: .25rem; max-width: 30rem; margin: 0 0 1rem; }
+.trophy-search[hidden], .trophy-edition[hidden], .trophy-entry[hidden] { display: none; }
+.trophy-search label { color: var(--muted); font-size: .88em; }
+.trophy-search input {
+  min-width: 0;
+  padding: .6rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+.trophy-search [role="status"]:empty { display: none; }
+.trophy-original-title { color: var(--muted); font-size: .77rem; font-weight: 500; }
+.trophy-reward-group { padding: .65rem .8rem; border-top: 1px solid var(--line); }
+.trophy-reward-group h4 { margin: 0 0 .3rem; }
+.trophy-reward-group dl { display: grid; gap: .35rem; margin: 0; }
+.trophy-reward-group dl > div { display: grid; grid-template-columns: minmax(10rem, 32%) minmax(0, 1fr); gap: .4rem; }
+.trophy-reward-group dd { margin: 0; color: var(--muted); }
+@media (max-width: 620px) {
+  .trophy-reward-group dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
