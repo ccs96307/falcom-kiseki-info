@@ -16,6 +16,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -25,6 +27,9 @@ jobs:
           persist-credentials: false
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: .
       - uses: actions/deploy-pages@v5
         id: deployment
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
