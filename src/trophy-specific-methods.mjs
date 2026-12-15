@@ -144,12 +144,6 @@ const horizonMethods = [
     'Check Connection events during free time and use gifts to build stages. Use the Grim Garten cards to catch missed events and verify every character.'),
 ];
 
-const steelMedal = row('STROPHY_DECORATION',
-  '第 5 章起找馬卡洛夫、瑪麗與貝翠絲領獎章，分別核對 100 筆敵人、過半人物筆記及超過 40 件委託。終章向范戴克校長領最後一枚。',
-  '第 5 章起找马卡洛夫、玛丽和贝翠丝领奖章，分别核对 100 笔敌人、过半人物笔记与超过 40 件委托。终章向范戴克校长领最后一枚。',
-  '第5章以降、マカロフ・メアリー・ベアトリクスから勲章を受け取る。敵100種、人物ノート半数、依頼40件超を確認し、終章でヴァンダイクに話す。',
-  'From Chapter 5, speak to Makarov, Mary and Beatrix after recording 100 enemy types, at least half the character notes and over 40 quests. Take the medals to Vandyck in the finale.');
-
 const blackRecords = row('TROPHY2_BLACKBOOK',
   '用通關資料開二周目，依進度收齊五冊《黑色史書》。12 月 31 日在卡雷賈斯二樓交給托馬斯，在後日譚領取並閱讀解讀報告，再完成後續事件。',
   '用通关资料开二周目，按进度收齐五册《黑色史书》。12 月 31 日在卡雷贾斯二楼交给托马斯，在后日谈领取并阅读解读报告，再完成后续事件。',
@@ -172,7 +166,6 @@ const guides = {
   'sky-fc': { sets: [3264], src: vitaSource, entries: vitaMethods },
   'sky-2nd': { sets: [41962, 42136], src: secondSource, entries: secondMethods },
   horizon: { sets: [38637], src: horizonSource, entries: horizonMethods },
-  'cold-steel': { sets: [], src: 'https://steamcommunity.com/sharedfiles/filedetails/?id=2257832132', entries: [steelMedal] },
   'cold-steel-2': { sets: [], src: 'https://www.neoseeker.com/the-legend-of-heroes-trails-of-cold-steel-ii/walkthrough/Epilogue', entries: [blackRecords] },
   reverie: { sets: [], src: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3459460945', entries: [reverieDaydream] },
   'daybreak-2': { sets: [], src: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3749449911', entries: [arena] },

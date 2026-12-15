@@ -17,6 +17,8 @@ export const crossbellRecordReferences = {
   ],
 };
 
+export const coldSteelSwitchScreenshot = 'https://note.com/vhand/n/n037066a68dd8';
+
 export const switchEditions = {
   'sky-fc': [
     ['Switch / Switch 2', secondProduct, null, 'fcBonus'],
@@ -40,7 +42,8 @@ export const switchEditions = {
     ['Switch 2 · NIS America', nintendo + 'the-legend-of-heroes-trails-to-azure-switch-2/', null, 'crossbellRecordPort'],
   ],
   'cold-steel': [
-    ['Switch', 'https://store-jp.nintendo.com/search/?q=%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1', null, 'regional'],
+    ['Switch · 日本', falcom + '/games-data/sen1_switch', null, 'coldSteelRecord', coldSteelSwitchScreenshot],
+    ['Switch · Clouded Leopard Entertainment', 'https://www.cloudedleopardent.com/game/sen1sen2/nspc/zh/', null, 'coldSteelRegional'],
   ],
   'cold-steel-2': [
     ['Switch', 'https://store-jp.nintendo.com/search/?q=%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1', null, 'regional'],
@@ -65,6 +68,13 @@ export const editionWarnings = {
       'PH3 已确认，NIS America 的初代 Switch《零》通关存档可以直接导入 Switch 2《碧》。开新游戏时选择想继承的通关档。',
       'PH3によるとNIS America版の初代Switch『零』のクリアデータをSwitch 2版『碧』へ直接引き継げる。新規開始時に対象を選ぶ。',
       'PH3 confirms that NIS America’s original Switch Trails from Zero clear data can be imported directly into Trails to Azure on Switch 2. Select the clear file when starting a new game.')],
+  ],
+  'cold-steel': [
+    ['https://store.playstation.com/en-us/product/UP1023-CUSA12365_00-EDSENNOKISEKI1ST', text(
+      'PS5 可透過向下相容遊玩 PS4 版，使用同一套 PS4 獎盃。原生 PS5 版尚無已核實的發行資料。',
+      'PS5 可通过向下兼容游玩 PS4 版，使用同一套 PS4 奖杯。原生 PS5 版暂无已核实的发行资料。',
+      'PS5ではPS4版を後方互換で遊べる。トロフィーはPS4版のセットを参照。PS5ネイティブ版の発売は未確認。',
+      'PS5 runs the PS4 release through backwards compatibility and uses its trophy set. A native PS5 release is unverified.')],
   ],
   'sky-sc': [
     ['../sky-2nd/#trophies', text(
@@ -97,6 +107,17 @@ export const editionWarnings = {
 };
 
 export const switchNotes = {
+  coldSteelRecord: text(
+    '日本版實機 RECORD 畫面可數到 51 格。下方用各語言 PSN 的對應項目供查攻略，個別名稱和條件以遊戲內顯示為準。',
+    '日本版实机 RECORD 画面可数到 51 格。下方用各语言 PSN 的对应项目供查攻略，具体名称和条件以游戏内显示为准。',
+    '日本版SwitchのRECORD画面で51枠を確認。下の一覧は日本版PSNを基にした攻略用の対照表。個別の表記・条件はゲーム内で確認。',
+    'A Japanese Switch RECORD screenshot shows 51 slots. The list below cross-references the Switch records with published PlayStation entries. Check individual names and requirements in the game.'),
+  coldSteelRegional: text(
+    '亞洲版支援繁體中文。遊戲內的本地化紀錄與各項條件仍待逐項核對。',
+    '亚洲版支持繁体中文。游戏内的本地化记录和各项条件仍待逐项核对。',
+    'アジア版は繁体字中国語に対応。ゲーム内レコードの各条件と現地表記は確認中。',
+    'The Asian release supports Traditional Chinese. Its individual in-game requirements and local record names are still being checked.'),
+
   reward: text(
     '從主選單進入 REWARD 查看各項進度及領取獎勵。遊戲內挑戰有自己的門檻。',
     '从主菜单进入 REWARD 查看各项进度和领取奖励。游戏内挑战有自己的门槛。',

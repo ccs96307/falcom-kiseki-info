@@ -7,7 +7,7 @@ import { escapeHtml as esc } from './layout.mjs';
 import { text } from './lore-sources.mjs';
 import { trophyDiscussions, trophyGuides, trophyMethod } from './trophy-guidance.mjs';
 import { switchRewardGroups } from './switch-rewards.mjs';
-import { crossbellRecordReferences, editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
+import { coldSteelSwitchScreenshot, crossbellRecordReferences, editionWarnings, switchEditions, switchNotes } from './trophy-platforms.mjs';
 
 const steamLists = JSON.parse(readFileSync(new URL('./steam-achievement-lists.json', import.meta.url), 'utf8'));
 const psnLists = JSON.parse(readFileSync(new URL('./psn-trophy-lists.json', import.meta.url), 'utf8'));
@@ -26,6 +26,8 @@ const words = {
   switchIntro: text('Nintendo 版本的成就與獎勵依各作品的遊戲內紀錄計算。', 'Nintendo 版本的成就与奖励按各作品的游戏内记录计算。', 'Nintendo版の実績・報酬は、各タイトルのゲーム内記録を参照。', 'Nintendo releases track achievements and rewards in each game.'),
   manual: text('官方操作手冊', '官方操作手册', '公式マニュアル', 'Official manual'),
   release: text('發行資料', '发行资料', '製品情報', 'Release information'),
+  coldSteelRecords: text('Switch · 日本版紀錄對照', 'Switch · 日本版记录对照', 'Switch · 日本版のレコード対照表', 'Switch · Japanese record reference'),
+  coldSteelRecordImage: text('實機 RECORD 畫面', '实机 RECORD 画面', '実機RECORD画面', 'In-game RECORD screenshot'),
   crossbellRecords: text('Switch · NIS 英文版遊戲內紀錄對照', 'Switch · NIS 英文版游戏内记录对照', 'Switch · NIS英語版のゲーム内レコード対応表', 'Switch · NIS English in-game record reference'),
   rewards: text('遊戲內獎勵門檻', '游戏内奖励门槛', 'ゲーム内リワードの達成条件', 'In-game reward milestones'),
   records: text('玩家整理的紀錄', '玩家整理的记录', 'プレイヤーの記録一覧', 'Player record lists'),
@@ -140,7 +142,21 @@ function renderSwitchRewards(gameId, locale, t) {
   </details>`;
 }
 
-function renderCrossbellRecords(gameId, locale, t, completion) {
+function renderSwitchRecordReference(gameId, locale, t, completion) {
+  if (gameId === 'cold-steel') {
+    const rows = psnLists[2059];
+    const reference = locale === 'en' ? psnLists[4157] : rows;
+    const localized = psnLocalizations[2059]?.[locale] ?? {};
+    const items = reference.map(([id, , baseName, baseCondition]) => {
+      const [name, condition] = localized[id] ?? [baseName, baseCondition];
+      return renderEntry({ id: `psn-2059-${id}`, name, condition, baseName: rows[id][2] }, gameId, locale, t, completion);
+    });
+    return renderEdition(t.coldSteelRecords, rows, items, [
+      link(coldSteelSwitchScreenshot, t.coldSteelRecordImage),
+      link('https://psray.net/trophies/2059', 'PSRay · NPWR04672_00'),
+      locale === 'en' && link('https://psray.net/trophies/4157', 'PSRay · NPWR09815_00'),
+    ].filter(Boolean), t.count) + '\n      ';
+  }
   const references = crossbellRecordReferences[gameId];
   if (!references) return '';
   // The original game records exclude the platform-only completion achievement.
@@ -197,7 +213,7 @@ export function renderTrophyCatalog(locale, game, records = []) {
       <h3>${esc(t.switch)}</h3>
       <p>${esc(t.switchIntro)}</p>
       ${renderSwitch(gameId, locale, t)}
-      ${renderCrossbellRecords(gameId, locale, t, completion)}${renderSwitchRewards(gameId, locale, t)}
+      ${renderSwitchRecordReference(gameId, locale, t, completion)}${renderSwitchRewards(gameId, locale, t)}
     </section>
     ${versions.length || discussions.length || guide ? `<section id="trophy-discussions" class="trophy-platform">
       <h3>${esc(t.discussion)}</h3>

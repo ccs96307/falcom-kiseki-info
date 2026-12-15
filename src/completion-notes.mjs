@@ -227,31 +227,35 @@ export const chapterNotes = {
   },
   "cold-steel": {
     "pro": {
-      item: text("初次進舊校舍時先記下可開的寶箱，再按地圖清理走過的岔路。", "初次进旧校舍时先记下可开的宝箱，再按地图清理走过的岔路。", "旧校舎を初めて探索した際に宝箱と分岐を記録。", "Log chests and branches on the first trip through the old schoolhouse."),
+      item: text("3 月 31 日的舊校舍地下三區有 2、1、2 箱。首領 Iglute Garmr 的兩個形態各解析一次。", "3 月 31 日的旧校舍地下三区有 2、1、2 箱。首领 Iglute Garmr 的两个形态各解析一次。", "3月31日の旧校舎地下は各区画2・1・2個の宝箱。イグルートガルムは2形態とも解析。", "On March 31 the old schoolhouse underground has 2, 1 and 2 chests across its three areas. Scan both forms of Iglute Garmr."),
     },
     "ch1": {
-      quest: text("首輪在托利斯塔確認課外委託，實習到凱爾迪克後另查市集委託。", "首轮在托利斯塔确认课外委托，实习到凯尔迪克后另查市集委托。", "トリスタの課外依頼と、ケルディック実習先の依頼を分けて確認。", "Track campus jobs in Trista separately from the Celdic field-study requests."),
       item: text("書店拿《紅月的羅賽》1；大市東側找女僕拿 2；西凱爾迪克街道 2 的農家拿 3。", "书店拿《红月的罗赛》1；大市东侧找女仆拿 2；西凯尔迪克街道 2 的农家拿 3。", "書房でロゼ1、大市東のメイドから2、西ケルディック街道2の農家で3巻。", "Get Red Moon Rose 1 at the bookshop, 2 from the maid east of the market, and 3 at the West Celdic Highway 2 farmhouse."),
       goal: text("課堂回答諾德高原、實習回答領邦軍，各有 1 AP。", "课堂回答诺德高原、实习回答领邦军，各有 1 AP。", "授業でノルド高原、実習で領邦軍を選ぶと各AP+1。", "Choose Nord Highlands in class and Provincial Army on the field study for 1 AP each."),
+      quest: text("4 月 18 日傍晚到喫茶・住宿《櫻桃》接調味料委託。4 月 24 日傍晚在凱爾迪克大市接商人體驗。", "4 月 18 日傍晚去咖啡旅店 Kirsche 接调味料委托。4 月 24 日傍晚到凯尔迪克大市接商人体验。", "4月18日夕方に喫茶・宿泊《キルシェ》の調味料依頼。4月24日夕方にケルディックの大市で商人体験。", "On April 18 in the evening, pick up Story of Seasoning at Kirsche’s Cafe. On April 24 in the evening, take A Day as a Merchant at Celdic Market."),
     },
     "ch2": {
-      quest: text("舊校舍第二層和實習的奧洛克斯峽谷通緝是不同委託，按地區報告。", "旧校舍第二层和实习的奥洛克斯峡谷通缉是不同委托，按地区报告。", "旧校舎地下2とオーロックス峡谷道の手配依頼を別々に処理。", "Treat old schoolhouse level 2 and the Aurochs Canyon bounty as separate requests."),
       item: text("奧洛克斯堡壘休息區找胡咪拿《紅月的羅賽》4。", "奥洛克斯堡垒休息区找胡咪拿《红月的罗赛》4。", "オーロックス砦の休憩所でフーミィからロゼ4巻。", "Talk to the girl in the Aurochs Fort lounge for Red Moon Rose 4."),
       goal: text("課堂題選導力通訊，現地調查選手提束口袋，各加 1 AP。", "课堂题选导力通信，现地调查选手提束口袋，各加 1 AP。", "授業の導力通信、現地で巾着バッグを選ぶと各AP+1。", "Orbal communications in class and the drawstring bag during the investigation each add 1 AP."),
+      quest: text("5 月 23 日傍晚查美術室的玫瑰委託，5 月 30 日到奧洛克斯堡壘找安敦接失蹤旅人委託。舊校舍第二層與奧洛克斯峽谷通緝要分別回報。", "5 月 23 日傍晚查美术室的玫瑰委托，5 月 30 日到奥洛克斯堡垒找安敦接失踪旅人委托。旧校舍第二层和奥洛克斯峡谷通缉要分别汇报。", "5月23日夕方に美術室のバラの依頼、5月30日にオーロックス砦でアントンの隠し依頼。旧校舎第2層と峡谷道の手配は別々に報告。", "Check the art room for A Rose by Any Other Name on May 23 in the evening. On May 30, see Anton at Aurochs Fort for The Lost Traveler. Report the schoolhouse and canyon assignments separately."),
     },
     "ch3": {
       quest: text("留意導力機車測試與舊校舍第三層。期中考前按時段確認複習事件。", "留意导力机车测试与旧校舍第三层。期中考前按时段确认复习事件。", "導力バイクと旧校舎地下3を済ませ、中間試験前の勉強イベントを確認。", "Complete the orbal bike and old schoolhouse tasks and check study events before midterms."),
       goal: text("調查時回答約凌晨三點及使用的砲擊武器可加 AP；下午的實戰訓練另有 2 AP。", "调查时回答约凌晨三点及使用的砲击武器可加 AP；下午的实战训练另有 2 AP。", "調査は午前3時頃と砲撃の兵器。午後の実戦テストは別枠でAP+2。", "Use the 3 AM and shelling weapon answers. The afternoon combat exercise separately offers 2 AP."),
+      item: text("在監視塔找 Manning 拿《紅月的羅賽》6，6 月 28 日在堅達門前找 Hoover 拿第 7 冊。古採石場西南出口另有兩箱。", "在监视塔找 Manning 拿《红月的罗赛》6，6 月 28 日在坚达门前找 Hoover 拿第 7 册。古采石场西南出口另有两箱。", "監視塔のマニングからロゼ6巻、6月28日にゼンダー門前のフーバーから7巻。石切り場は南西出口にも宝箱2個。", "Get Rose 6 from Manning at the watchtower and Rose 7 from Hoover at Zender Gate on June 28. The quarry’s southwest exit leads to two more chests."),
     },
     "ch4": {
       quest: text("夏至祭階段先做取材與手作帽失物，並記錄游泳訓練供下一章觸發用。", "夏至祭阶段先做取材与手作帽失物，并记录游泳训练供下一章触发用。", "夏至祭の取材と帽子を処理し、翌章につながる水練も済ませる。", "Handle the festival reporting and lost hat, and complete the swimming practice to enable its follow-up."),
+      item: text("帝都實習先在瑪特公園找 Robert 拿《紅月的羅賽》8，再找樂手推劇情。7 月 26 日在德萊凱爾斯廣場可向 Tim 拿第 9 冊。", "帝都实习先在玛特公园找 Robert 拿《红月的罗赛》8，再找乐手推进剧情。7 月 26 日在德莱凯尔斯广场可找 Tim 拿第 9 册。", "帝都実習ではマーテル公園のロベルトからロゼ8巻をもらってから演奏者へ。7月26日はドライケルス広場のティムから9巻。", "In Mater Park, get Rose 8 from Robert before talking to the musicians. On July 26, get Rose 9 from Tim in Dreichels Plaza."),
     },
     "ch5": {
       quest: text("導力機車追加功能後，與上一章的游泳訓練一起核對莎拉的聯絡事件。", "导力机车追加功能后，与上一章的游泳训练一起核对莎拉的联系事件。", "バイク機能拡張の後、前章の水練を済ませた状態でサラの連絡を確認。", "After upgrading the bike, check Sara’s follow-up if the prior swimming quest was completed."),
       goal: text("課堂題「鐵騎隊」加 1 AP。", "课堂题「铁骑队」加 1 AP。", "授業の鉄騎隊でAP+1。", "The Iron Cavalry answer in class adds 1 AP."),
+      item: text("8 月 30 日在加雷利亞要塞參觀時，到勞拉與菲旁的櫃台買《帝國時報》第 7 期。8 月 31 日從南側兵舍西房桌上拿料理食譜。", "8 月 30 日参观加雷利亚要塞时，在劳拉和菲旁边的柜台买《帝国时报》第 7 期。8 月 31 日从南侧兵舍西房桌上拿料理食谱。", "8月30日、ガレリア要塞のラウラとフィーの横の売店で帝国時報7号。31日は南側兵舎の西の部屋で軍式ハヤシライスのレシピ。", "During the August 30 fortress tour, buy Chronicle 7 at the counter by Laura and Fie. On August 31, read the recipe on the table in the west room of the southern barracks."),
     },
     "ch6": {
       quest: text("稀有金屬要在工業城的實習段解決。給 NPC 料理的回復量影響個人請託的 AP。", "稀有金属要在工业城的实习段解决。给 NPC 料理的回复量影响个人请托的 AP。", "希少金属を実習中に処理。個人的な依頼のAPは渡す料理の回復量で変わる。", "Handle the rare-metal mission during field study. The healing value of the dish you hand over affects the request’s AP."),
+      item: text("9 月 25 日傍晚在盧雷手扶梯下方找 Oulu 拿《紅月的羅賽》12，同時在電梯對面找 Locomo 接捉迷藏。下一日到技術學院櫃台找 Fraga 拿第 13 冊。", "9 月 25 日傍晚在卢雷自动扶梯下方找 Oulu 拿《红月的罗赛》12，同时在电梯对面找 Locomo 接捉迷藏。次日到技术学院柜台找 Fraga 拿第 13 册。", "9月25日夕方、ルーレのエスカレーター下でオウルからロゼ12巻、昇降機の向かいでかくれんぼの依頼。翌日は技術大学の受付で13巻。", "On the evening of September 25 in Roer, see Oulu below the escalators for Rose 12 and Locomo across from it for hide-and-seek. The next day, see Fraga at the institute reception for Rose 13."),
     },
     "finale": {
       item: text("學院祭第一天，本校舍二樓南側休息區找管家拿第 14 卷。", "学院祭第一天，本校舍二楼南侧休息区找管家拿第 14 卷。", "学院祭初日、本校舎2階南の休憩所でセレスタンから14巻。", "On the first festival day, find the butler in the south lounge upstairs for volume 14."),

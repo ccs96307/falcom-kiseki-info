@@ -1,5 +1,6 @@
 import { text } from './lore-sources.mjs';
 import { originalSkyDiscussions, originalSkyMethod } from './sky-original-trophies.mjs';
+import { coldSteelTrophyMethod } from './cold-steel-trophy-methods.mjs';
 import { crossbellTrophyMethod } from './crossbell-trophy-methods.mjs';
 import { specificMethod } from './trophy-specific-methods.mjs';
 
@@ -141,7 +142,8 @@ const fcMethods = {
 
 export function trophyMethod(gameId, key, condition) {
   if (gameId === 'sky-fc' && fcMethods[key]) return fcMethods[key];
-  const specific = originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key) ?? specificMethod(gameId, key);
+  const specific = originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key)
+    ?? (gameId === 'cold-steel' ? coldSteelTrophyMethod(key) : undefined) ?? specificMethod(gameId, key);
   if (specific) return specific;
   const match = categoryRules.find(([pattern]) => pattern.test(`${condition} ${key}`));
   if (!match) return null;
@@ -177,6 +179,11 @@ export const trophyDiscussions = {
   azure: [
     ['https://steamcommunity.com/app/1668520/discussions/0/4039227870120160011/', text('玩家討論如何查看好感度、同一周目把多名角色的好感加滿，以及用分支存檔解鎖不同的終章羈絆事件。', '玩家讨论如何查看好感度、同一周目将多名角色的好感加满，以及用分支存档解锁不同的终章羁绊事件。', '絆の確認方法、同じ周回で複数人の絆を上げる方法、終章イベントを分岐セーブで回収する手順を話すスレッド。', 'Players discuss checking affinity, maxing multiple characters in one run, and using branch saves for final bond scenes.')],
     ['https://steamcommunity.com/sharedfiles/filedetails/?id=2947798649', text('玩家維護的收集表涵蓋 Pom 對手、寶箱和二周目，留言可查漏補缺。', '玩家维护的收集表涵盖 Pom 对手、宝箱和二周目，评论可查漏补缺。', 'ポムっと！対戦相手、宝箱、周回を収録したプレイヤーのチェック表。', 'A player-maintained checklist for Pom opponents, chests, and NG+ with a comments section for corrections.')],
+  ],
+  'cold-steel': [
+    ['https://steamcommunity.com/app/538680/discussions/0/3836549485420874866/', text('玩家討論第 3 章實技測驗失分後，如何用甲零級的 10 AP 容錯繼續追全收集。', '玩家讨论第 3 章实技测验失分后，如何利用甲零级的 10 AP 容错继续全收集。', '第3章の実技試験でAPを落とした後、甲零級までの10APの余裕をどう使うかの議論。', 'Players discuss the 10 AP margin for A0 after dropping points in the Chapter 3 practical exam.')],
+    [trophyGuides['cold-steel'], text('玩家逐章攻略及留言補充，包含要塞食譜、帝都地下通道寶箱數與容易漏掉的人物筆記。', '玩家逐章攻略及评论补充，包括要塞食谱、帝都地下通道宝箱数与容易漏掉的人物笔记。', '章別攻略とコメント欄の補足。要塞のレシピ、帝都地下通路の宝箱数、人物ノートの取り逃しを扱う。', 'A chapter walkthrough with player comments on the fortress recipe, capital waterway chest counts and missable character notes.')],
+    ['https://note.com/vhand/n/n037066a68dd8', text('日本 Switch 玩家展示紀錄畫面，也回報第 5 章在要塞推進劇情前漏買《帝國時報》第 7 期。', '日本 Switch 玩家展示记录画面，也反馈第 5 章在要塞推进剧情前漏买《帝国时报》第 7 期。', '日本版SwitchのRECORD画面と、第5章の要塞で帝国時報7号を取り逃したプレイ記録。', 'A Japanese Switch player shows the RECORD screen and reports missing Chronicle #7 at the Chapter 5 fortress.')],
   ],
   'cold-steel-2': [
     ['https://steamcommunity.com/app/748490/discussions/0/1762482479179032422/', text('玩家討論二周目與《黑色史書》交付時限。', '玩家讨论二周目和《黑色史书》交付时限。', '周回と黒の史書の引き渡し期限についてのプレイヤー議論。', 'Players discuss NG+ and the deadline for handing over the Black Records.')],
