@@ -1,5 +1,6 @@
 import { text } from './lore-sources.mjs';
 import { originalSkyDiscussions, originalSkyMethod } from './sky-original-trophies.mjs';
+import { crossbellTrophyMethod } from './crossbell-trophy-methods.mjs';
 import { specificMethod } from './trophy-specific-methods.mjs';
 
 const steamGuide = id => `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
@@ -140,7 +141,7 @@ const fcMethods = {
 
 export function trophyMethod(gameId, key, condition) {
   if (gameId === 'sky-fc' && fcMethods[key]) return fcMethods[key];
-  const specific = originalSkyMethod(gameId, key) ?? specificMethod(gameId, key);
+  const specific = originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key) ?? specificMethod(gameId, key);
   if (specific) return specific;
   const match = categoryRules.find(([pattern]) => pattern.test(`${condition} ${key}`));
   if (!match) return null;
@@ -167,6 +168,12 @@ export const trophyDiscussions = {
   ],
   'sky-2nd': [
     ['https://steamcommunity.com/app/4225980/discussions/0/565920396927479514/', text('玩家比對第 8 章寶箱進度、終章食譜、賭博師傑克和塞姆利亞石的漏收風險。', '玩家核对第 8 章宝箱进度、终章食谱、赌博师杰克与塞姆利亚石的漏收风险。', '第8章の宝箱数、終章のレシピ、賭博師ジャックとゼムリアストーンの取り逃しを照合するスレッド。', 'Players compare chest progress by Chapter 8, finale recipes, Gambler Jack, and missable Zemurian Ore.')],
+  ],
+  zero: [
+    ['https://steamcommunity.com/app/1668510/discussions/0/3809534228665352393/', text('玩家比較《零》《碧》在二周目的寶箱與敵人解析差異，並分享 40 級通關的補救。', '玩家比较《零》《碧》在二周目的宝箱与敌人解析差异，并分享 40 级通关的补救。', '『零』『碧』の周回宝箱・解析の違いとLv.40クリアの対策を話すスレッド。', 'Players compare NG+ chests and enemy scans in both games, and discuss the level-40 clear.')],
+  ],
+  azure: [
+    ['https://steamcommunity.com/sharedfiles/filedetails/?id=2947798649', text('玩家維護的收集表涵蓋 Pom 對手、寶箱和二周目，留言可查漏補缺。', '玩家维护的收集表涵盖 Pom 对手、宝箱和二周目，评论可查漏补缺。', 'ポムっと！対戦相手、宝箱、周回を収録したプレイヤーのチェック表。', 'A player-maintained checklist for Pom opponents, chests, and NG+ with a comments section for corrections.')],
   ],
   'cold-steel-2': [
     ['https://steamcommunity.com/app/748490/discussions/0/1762482479179032422/', text('玩家討論二周目與《黑色史書》交付時限。', '玩家讨论二周目和《黑色史书》交付时限。', '周回と黒の史書の引き渡し期限についてのプレイヤー議論。', 'Players discuss NG+ and the deadline for handing over the Black Records.')],

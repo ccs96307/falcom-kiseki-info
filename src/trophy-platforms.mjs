@@ -15,12 +15,12 @@ export const switchEditions = {
     ['Switch / Switch 2', nintendo + 'trails-in-the-sky-2nd-chapter-switch/', falcom + '/manual/sora2/page/04/01.html', 'reward', 'https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c#every-reward-objective'],
   ],
   zero: [
-    ['Switch', nintendo + 'the-legend-of-heroes-trails-from-zero-switch/', null, 'records'],
-    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-from-zero-switch-2/', null, 'records'],
+    ['Switch', nintendo + 'the-legend-of-heroes-trails-from-zero-switch/', null, 'crossbellRecord', 'https://noisypixel.net/the-legend-of-heroes-trails-from-zero-100-guide/'],
+    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-from-zero-switch-2/', null, 'crossbellRecordPort'],
   ],
   azure: [
-    ['Switch', nintendo + 'the-legend-of-heroes-trails-to-azure-switch/', null, 'records'],
-    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-to-azure-switch-2/', null, 'records'],
+    ['Switch', nintendo + 'the-legend-of-heroes-trails-to-azure-switch/', null, 'crossbellRecord', 'https://www.neoseeker.com/legend-of-heroes-trails-to-azure/Trophy/Achievement_Guide'],
+    ['Switch 2', nintendo + 'the-legend-of-heroes-trails-to-azure-switch-2/', null, 'crossbellRecordPort'],
   ],
   'cold-steel': [
     ['Switch', 'https://store-jp.nintendo.com/search/?q=%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1', null, 'regional'],
@@ -78,11 +78,16 @@ export const switchNotes = {
     '从主菜单进入 REWARD 查看各项进度和领取奖励。游戏内挑战有自己的门槛。',
     'メインメニューのREWARDで進捗を確認し、達成報酬を受け取る。ゲーム内目標には独自の条件がある。',
     'Open REWARD from the main menu to track objectives and claim rewards. In-game objectives have their own thresholds.'),
-  records: text(
-    '依遊戲內的紀錄頁追蹤進度。各版本的紀錄與門檻對照仍待核實。',
-    '按游戏内的记录页追踪进度。各版本的记录与门槛对照仍待核实。',
-    '進捗はゲーム内の実績で確認。各版の詳細条件の照合は確認中。',
-    'Use the in-game records to track progress. Edition-by-edition record and threshold matching is still pending.'),
+  crossbellRecord: text(
+    '在遊戲內選單打開 System → Record 查進度。附玩家整理的條件參考，個別項目以你玩的版本顯示為準。',
+    '在游戏内菜单打开 System → Record 查进度。附玩家整理的条件参考，个别项目以所玩版本显示为准。',
+    'ゲーム内のSystem→Recordで進捗を確認。プレイヤーによる条件一覧は、手元の版の表示と照合する際の参考。',
+    'Track progress under System → Record. Use the linked player checklist as a reference for the conditions shown in your edition.'),
+  crossbellRecordPort: text(
+    '2026 年 NIS America 原生 Switch 2 移植。遊戲內清單仍待逐項核對。',
+    '2026 年 NIS America 原生 Switch 2 移植。游戏内列表仍待逐项核对。',
+    '2026年のNIS AmericaによるSwitch 2ネイティブ移植。ゲーム内の各項目は確認中。',
+    'NIS America’s native 2026 Switch 2 port. Individual in-game records are still pending verification.'),
   achievements: text(
     '從主選單開啟 ACHIEVEMENT，查看條件及領取已達成的獎勵。請以該主機版的遊戲內清單為準。',
     '从主菜单打开 ACHIEVEMENT，查看条件及领取已达成的奖励。请以该主机版的游戏内列表为准。',
