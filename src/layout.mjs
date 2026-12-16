@@ -15,6 +15,7 @@ function versionedAsset(name) {
   return `assets/${name}?v=${version}`;
 }
 const stylesheet = versionedAsset('site.css');
+const newsStylesheet = versionedAsset('news.css');
 const siteScript = versionedAsset('site.js');
 const musicScript = versionedAsset('game-music.js');
 const enhancers = Object.fromEntries(['games.js', 'lore.js', 'portraits.js', 'trophies.js']
@@ -91,7 +92,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
   <link rel="canonical" href="${escapeHtml(pageUrl(locale, route))}">
   ${alternateLinks}
-  <link rel="stylesheet" href="${root + stylesheet}">
+  <link rel="stylesheet" href="${root + stylesheet}">${route.startsWith('news/') ? `\n  <link rel="stylesheet" href="${root + newsStylesheet}">` : ''}
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>

@@ -1,4 +1,4 @@
-import { escapeHtml as esc, renderLayout } from './layout.mjs';
+import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
 import { locales } from './locales.mjs';
 import { news } from './news.mjs';
 
@@ -9,9 +9,24 @@ const pageCopy = {
   en: ['Announcements, events, and merchandise releases from across the Trails series.', 'View original source', 'All news', 'Read article', 'Sources'],
 };
 
+const imageSourceLabel = { 'zh-Hant': '圖片來源', 'zh-Hans': '图片来源', ja: '画像出典', en: 'Image source' };
+
+function renderNewsImage(locale, image, articleSource, root, thumbnailLink, lead = false) {
+  const src = `${root}assets/news/${esc(image.file)}.webp`;
+  const useThumbnail = thumbnailLink && image.thumbnail;
+  const imageSrc = useThumbnail ? `${root}assets/news/${esc(image.file)}-thumb.webp` : src;
+  const [width, height] = useThumbnail ? image.thumbnail : [image.width, image.height];
+  const caption = esc(image.caption[locale]);
+  return `<figure class="news-image${thumbnailLink ? ' news-thumbnail' : lead ? ' news-article-lead' : ''}">
+          <a href="${thumbnailLink ?? src}"><img src="${imageSrc}" width="${width}" height="${height}" alt="${caption}"${lead ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></a>
+          <figcaption>${thumbnailLink ? '' : `${caption} · `}${imageSourceLabel[locale]} <a href="${esc(image.source ?? articleSource)}">${esc(image.credit ?? 'Nihon Falcom')} ↗</a></figcaption>
+        </figure>`;
+}
+
 export function renderNews(locale) {
   const [description, , , readLabel] = pageCopy[locale];
   const title = locales[locale].newsHeading;
+  const root = pageRoot(locale, 'news/');
   const content = `
     <section class="catalog-intro">
       <div class="wrap">
@@ -20,22 +35,27 @@ export function renderNews(locale) {
       </div>
     </section>
     <div class="wrap news-archive">
-      ${news.map(({ id, date, copy }) => {
+      ${news.map(({ id, date, source, copy, images = [] }) => {
         const [headline, summary] = copy[locale];
-        return `<article class="panel news-entry" id="${esc(id)}">
+        return `<article class="panel news-entry${images.length ? ' news-entry-with-image' : ''}" id="${esc(id)}">
+        ${images.length ? renderNewsImage(locale, images[0], source, root, esc(id) + '/') : ''}
+        <div class="news-entry-copy">
         <time datetime="${esc(date)}">${esc(date)}</time>
         <h2><a href="${esc(id)}/">${esc(headline)}</a></h2>
         <p>${esc(summary)}</p>
         <a href="${esc(id)}/">${esc(readLabel)} <span aria-hidden="true">→</span></a>
+        </div>
       </article>`;
       }).join('\n      ')}
     </div>`;
   return renderLayout(locale, { route: 'news/', title, description, content });
 }
 
-export function renderNewsArticle(locale, { id, date, source, copy, sections, references = [] }) {
+export function renderNewsArticle(locale, { id, date, source, copy, sections, references = [], images = [] }) {
   const [, sourceLabel, allNews, , sourcesHeading] = pageCopy[locale];
   const [title, description] = copy[locale];
+  const route = `news/${id}/`;
+  const root = pageRoot(locale, route);
   const content = `
     <article aria-labelledby="news-title">
       <header class="catalog-intro">
@@ -47,6 +67,9 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
         </div>
       </header>
       <div class="wrap news-archive">
+        ${images.length ? `<div class="news-image-gallery">
+          ${images.map((image, index) => renderNewsImage(locale, image, source, root, undefined, index === 0)).join('\n          ')}
+        </div>` : ''}
         ${(sections?.[locale] ?? []).map(([heading, paragraph, items]) => `<section class="panel wiki-article">
           <h2>${esc(heading)}</h2>
           ${paragraph ? `<p>${esc(paragraph)}</p>` : ''}
@@ -61,7 +84,7 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
         </section>
       </div>
     </article>`;
-  return renderLayout(locale, { route: `news/${id}/`, title, description, content });
+  return renderLayout(locale, { route, title, description, content });
 }
 
 export function renderNewsPreview(locale) {

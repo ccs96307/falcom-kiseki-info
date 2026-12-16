@@ -7,6 +7,20 @@ export const news = [
     id: 'sky-2nd-kujibikido-2026',
     date: '2026-12-15',
     source: 'https://www.falcom.co.jp/archives/249663',
+    images: [
+      { file: 'sky-lottery', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized("《空之軌跡 the 2nd》線上抽獎主視覺", "《空之轨迹 the 2nd》线上抽奖主视觉", "『空の軌跡 the 2nd』オンラインくじのメインビジュアル", "Trails in the Sky 2nd Chapter lottery campaign art"),
+      },
+      { file: 'sky-lottery-prizes', width: 1200, height: 960,
+        caption: localized("杯碟組、桌墊、杯墊、擦拭布與徽章的獎品一覽", "杯碟套装、桌垫、杯垫、擦拭布与徽章的奖品一览", "カップ＆ソーサー、マット、コースター、クロス、缶バッジの賞品一覧", "Prize lineup with cup and saucer sets, mats, coasters, cloths and badges"),
+      },
+      { file: 'sky-lottery-ten-draw', width: 500, height: 500,
+        caption: localized("十連套組贈送的角色相片", "十连套装赠送的角色照片", "10連セット特典のキャラクターブロマイド", "Character prints included with ten-draw bundles"),
+      },
+      { file: 'sky-lottery-twenty-draw', width: 500, height: 500,
+        caption: localized("二十連套組贈送的《白面》鹽罐", "二十连套装赠送的《白面》盐瓶", "20連セット特典の《白面》印の食塩ボトル", "White-Faced salt bottle included with twenty-draw bundles"),
+      },
+    ],
     references: [
       ['https://kujibikido.com/lp/sora2nd/', localized('主辦方活動與抽選規則', '主办方活动与抽选规则', 'くじ引き堂の販売・特典詳細', 'Organizer’s event and prize rules')],
     ],
@@ -43,6 +57,11 @@ export const news = [
     id: 'epic-holiday-sale-2026',
     date: '2026-12-11',
     source: 'https://www.falcom.co.jp/archives/252077',
+    images: [
+      { file: 'epic-holiday', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized("Falcom 公布的 Epic Games Store 年末特賣主視覺", "Falcom 公布的 Epic Games Store 年末特卖主视觉", "ファルコムのEpic Games Storeホリデーセール告知画像", "Falcom’s Epic Games Store holiday sale banner"),
+      },
+    ],
     sections: localized(
       [
         ['活動期間與平台', '活動自 2026 年 12 月 11 日起在 Epic Games Store 舉行。Falcom 列出的四款 PC 遊戲由 NIS America 發行。截止時間為 2027 年 1 月 8 日 00:00（台北時間）。'],
@@ -72,6 +91,11 @@ export const news = [
     id: 'cold-steel-4-aurora-stands',
     date: '2026-12-11',
     source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora1',
+    images: [
+      { file: 'aurora-stands', width: 750, height: 750, thumbnail: [360, 360],
+        caption: localized("《閃之軌跡 IV》「VII 班、反攻」第一彈極光壓克力立牌", "《闪之轨迹 IV》“VII 班、反攻”第一弹极光亚克力立牌", "『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第1弾", "First wave of Cold Steel IV Class VII counterattack acrylic stands"),
+      },
+    ],
     references: [
       ['https://iorinpa.thebase.in/categories/6807148', localized('io・Ring 商品系列', 'io・Ring 商品系列', 'ｉｏ・Ｒｉｎｇの商品一覧', 'io・Ring product range')],
     ],
@@ -92,6 +116,14 @@ export const news = [
     id: 'horizon-45th-lottery-bonus',
     date: '2026-12-10',
     source: 'https://dengekionline.com/article/202612/96713',
+    images: [
+      { file: 'anniversary-keychains', width: 500, height: 500, thumbnail: [360, 360], credit: 'KADOKAWA / くじ引き堂', source: 'https://kujibikido.com/lp/falcom_45th/',
+        caption: localized("第三波十連抽贈品，包括《界之軌跡》作品標誌鑰匙圈", "第三波十连抽赠品，包括《界之轨迹》作品标志钥匙扣", "10連セット第3弾の作品ロゴアクリルキーホルダー", "Third-wave logo keychains including Trails beyond the Horizon"),
+      },
+      { file: 'anniversary-plate', width: 500, height: 500, credit: 'KADOKAWA / くじ引き堂', source: 'https://kujibikido.com/lp/falcom_45th/',
+        caption: localized("二十連抽贈品的《界之軌跡》角色壓克力板", "二十连抽赠品的《界之轨迹》角色亚克力板", "20連セット特典の『界の軌跡』アクリルプレート", "Trails beyond the Horizon acrylic plate for twenty-draw bundles"),
+      },
+    ],
     references: [
       ['https://kujibikido.com/lp/falcom_45th/', localized('45 週年抽獎活動規則', '45 周年抽奖活动规则', '45周年記念くじの販売・特典詳細', '45th anniversary lottery rules')],
     ],
@@ -124,6 +156,11 @@ export const news = [
     id: 'falcom-new-year-illustration-exhibition-2027',
     date: '2026-12-10',
     source: 'https://www.falcom.co.jp/archives/248122',
+    images: [
+      { file: 'illustration-exhibition', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized("2027 年 Falcom 新春插畫展海報", "2027 年 Falcom 新春插画展海报", "Falcomイラスト展2027 新春の告知ポスター", "Falcom New Year 2027 illustration exhibition poster"),
+      },
+    ],
     references: [
       ['https://pikatto.shop-pro.jp/?mode=f13&tid=21', localized('PikattoAnime 活動與入場資訊', 'PikattoAnime 活动与入场信息', 'PikattoAnimeのイベント・入場案内', 'PikattoAnime event and admission details')],
     ],
@@ -156,6 +193,11 @@ export const news = [
     id: 'sky-2nd-power-bank',
     date: '2026-12-08',
     source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sora2nd_3in1battery',
+    images: [
+      { file: 'sky-power-banks', width: 750, height: 750, thumbnail: [360, 360],
+        caption: localized("《空之軌跡 the 2nd》兩款三合一行動電源", "《空之轨迹 the 2nd》两款三合一移动电源", "『空の軌跡 the 2nd』3in1モバイルバッテリー2種", "Two Trails in the Sky 2nd Chapter 3-in-1 power banks"),
+      },
+    ],
     references: [
       ['https://iorinpa.thebase.in/categories/7718220', localized('io・Ring《空之軌跡 the 2nd》商品', 'io・Ring《空之轨迹 the 2nd》商品', 'ｉｏ・Ｒｉｎｇの『空の軌跡 the 2nd』商品', 'io・Ring’s Trails in the Sky 2nd Chapter range')],
     ],
@@ -176,6 +218,17 @@ export const news = [
     id: 'sky-2nd-guidebook',
     date: '2026-11-26',
     source: 'https://www.falcom.co.jp/archives/245314',
+    images: [
+      { file: 'sky-guidebook', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized("《空之軌跡 the 2nd》官方攻略本宣傳圖", "《空之轨迹 the 2nd》官方攻略本宣传图", "『空の軌跡 the 2nd』公式攻略本の告知画像", "Official Trails in the Sky 2nd Chapter guidebook announcement"),
+      },
+      { file: 'sky-guidebook-cover', width: 750, height: 750,
+        caption: localized("官方攻略本封面", "官方攻略本封面", "公式攻略本の表紙", "Official guidebook cover"),
+      },
+      { file: 'sky-guidebook-outfit', width: 1040, height: 1040,
+        caption: localized("紙本攻略附贈的艾絲蒂爾服裝", "纸本攻略附赠的艾丝蒂尔服装", "紙版攻略本の特典エステル衣装", "Estelle’s outfit included with the print guidebook"),
+      },
+    ],
     sections: localized(
       [
         ['攻略內容', '流程圖一路涵蓋至結局，並標示委託、書籍、釣魚等收集項目。另有原野與迷宮的全區域地圖、遊戲系統解說、道具等資料，以及新久保大介繪製的四格漫畫。'],
@@ -205,6 +258,11 @@ export const news = [
     id: 'horizon-finale-fiscal-plan',
     date: '2026-11-11',
     source: 'https://www.falcom.co.jp/page/wp-content/uploads/2026/11/setumei2609.pdf#page=21',
+    images: [
+      { file: 'horizon-fiscal-slide', width: 1440, height: 1080, thumbnail: [360, 270],
+        caption: localized("Falcom 財報第 21 頁列出《界之軌跡》完結篇為 2027 年 9 月期預定作品", "Falcom 财报第 21 页列出《界之轨迹》完结篇为 2027 年 9 月期预定作品", "決算補足資料21ページの2027年9月期予定タイトル『界の軌跡（完結編）』", "Falcom investor presentation page 21 listing the Horizon finale for fiscal 2027"),
+      },
+    ],
     sections: localized(
       [
         ['財報如何列出續作', 'Falcom 於 2026 年 11 月 11 日公布的決算補充資料，第 17 頁說明預計在截至 2027 年 9 月的財年推出《界之軌跡》續作，第 21 頁列出《英雄傳說 界の軌跡（完結編）》。'],
@@ -234,6 +292,17 @@ export const news = [
     id: 'sky-2nd-soundtrack-date',
     date: '2026-10-30',
     source: 'https://www.falcom.co.jp/archives/248212',
+    images: [
+      { file: 'sky-soundtrack', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized("《空之軌跡 the 2nd》原聲帶發售宣傳圖", "《空之轨迹 the 2nd》原声带发售宣传图", "『空の軌跡 the 2nd』サウンドトラック発売告知画像", "Trails in the Sky 2nd Chapter soundtrack announcement"),
+      },
+      { file: 'sky-soundtrack-cover', width: 750, height: 750,
+        caption: localized("《空之軌跡 the 2nd》原聲帶封面", "《空之轨迹 the 2nd》原声带封面", "『空の軌跡 the 2nd』サウンドトラックのジャケット", "Trails in the Sky 2nd Chapter soundtrack cover"),
+      },
+      { file: 'sky-soundtrack-first-press', width: 750, height: 750,
+        caption: localized("首批 CD 的特製外盒", "首批 CD 的特别外盒", "CD初回生産分の特別パッケージ", "Special first-press CD packaging"),
+      },
+    ],
     references: [
       ['https://falcom.shop/products/detail/813', localized('Falcom 商店與完整曲目', 'Falcom 商店与完整曲目', 'Falcom公式通販と収録曲', 'Falcom Shop and full track list')],
     ],
