@@ -4,6 +4,17 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'sky-2nd-kujibikido-2026',
+    date: '2026-12-15',
+    source: 'https://www.falcom.co.jp/archives/249663',
+    copy: localized(
+      ['《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣', 'Falcom 公布 KADOKAWA 線上抽獎，獎品包括玲與艾絲蒂爾主題的杯碟組、桌墊和壓克力杯墊。日本場次從 12 月 22 日 16:00 至 2027 年 1 月 21 日 15:59（台北時間）。'],
+      ['《空之轨迹 the 2nd》线上抽奖将于 12 月 22 日开卖', 'Falcom 公布 KADOKAWA 线上抽奖，奖品包括玲与艾丝蒂尔主题的杯碟套装、桌垫和亚克力杯垫。日本场次从 12 月 22 日 16:00 至 2027 年 1 月 21 日 15:59（UTC+8）。'],
+      ['『空の軌跡 the 2nd』オンラインくじが12月22日から販売', 'KADOKAWAのオンラインくじに、レンとエステルをイメージしたカップ＆ソーサー、デスクマット、アクリルコースターなどが登場。日本では12月22日17:00から2027年1月21日16:59まで販売予定。'],
+      ['Trails in the Sky 2nd Chapter online lottery starts December 22', 'KADOKAWA’s prize lineup includes Renne and Estelle cup-and-saucer sets, desk mats, and acrylic coasters. The Japanese sales window runs from December 22 at 17:00 through January 21, 2027 at 16:59 JST.'],
+    ),
+  },
+  {
     id: 'epic-holiday-sale-2026',
     date: '2026-12-11',
     source: 'https://www.falcom.co.jp/archives/252077',
@@ -34,6 +45,17 @@ export const news = [
       ['《界之轨迹》加入 Falcom 45 周年抽奖赠品', '第三波十连抽赠品开放。符合资格的十连套组随机附一款作品标志亚克力钥匙扣，款式包括《界之轨迹－告别塞姆利亚－》。活动截至 12 月 17 日 15:59（UTC+8）。'],
       ['ファルコム45周年記念くじの第3弾特典に『界の軌跡』', '対象の10連セットに、作品ロゴ入りアクリルキーホルダーがランダムで1点付属。第3弾には『英雄伝説 界の軌跡 -Farewell, O Zemuria-』が含まれ、12月17日16:59（日本時間）まで。'],
       ['Trails beyond the Horizon joins Falcom’s 45th anniversary lottery bonuses', 'Eligible ten-draw bundles come with one randomly selected series-logo acrylic keychain. The third wave includes Trails beyond the Horizon and runs through December 17 at 16:59 JST.'],
+    ),
+  },
+  {
+    id: 'falcom-new-year-illustration-exhibition-2027',
+    date: '2026-12-10',
+    source: 'https://www.falcom.co.jp/archives/248122',
+    copy: localized(
+      ['Falcom 新春插畫展將於 2027 年 1 月 24 日在秋葉原舉行', 'PikattoAnime 將在東京秋葉原 Grade Park 八樓舉辦一日免費展覽，並安排周邊販售。當地時間 10:00 隨機發放入場整理券，13:00 開場。'],
+      ['Falcom 新春插画展将于 2027 年 1 月 24 日在秋叶原举行', 'PikattoAnime 将在东京秋叶原 Grade Park 八楼举办为期一天的免费展览，并安排周边销售。当地时间 10:00 随机发放入场整理券，13:00 开场。'],
+      ['「Falcomイラスト展2027 新春」が1月24日に秋葉原で開催', 'PikattoAnimeがグレイドパーク秋葉原8階で1日限りの無料展示とグッズ販売を実施。入場整理券は10:00からランダムに配布し、13:00に開場予定。'],
+      ['Falcom’s New Year illustration exhibition heads to Akihabara on January 24, 2027', 'PikattoAnime will hold a free one-day exhibition and merchandise sale on the eighth floor of Grade Park Akihabara. Numbered entry tickets will be handed out at random from 10:00, with doors opening at 13:00 local time.'],
     ),
   },
   {
