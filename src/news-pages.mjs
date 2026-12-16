@@ -67,21 +67,23 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
         </div>
       </header>
       <div class="wrap news-archive">
+        <div class="panel news-article-body">
         ${images.length ? `<div class="news-image-gallery">
           ${images.map((image, index) => renderNewsImage(locale, image, source, root, undefined, index === 0)).join('\n          ')}
         </div>` : ''}
-        ${(sections?.[locale] ?? []).map(([heading, paragraph, items]) => `<section class="panel wiki-article">
+        ${(sections?.[locale] ?? []).map(([heading, paragraph, items]) => `<section class="wiki-article">
           <h2>${esc(heading)}</h2>
           ${paragraph ? `<p>${esc(paragraph)}</p>` : ''}
           ${items?.length ? `<ul class="wiki-checklist">${items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>` : ''}
         </section>`).join('\n        ')}
-        <section class="panel">
+        <section>
           <h2>${esc(sourcesHeading)}</h2>
           <ul class="wiki-links">
             ${[[source, sourceLabel], ...references.map(([url, labels]) => [url, labels[locale]])].map(([url, label]) =>
               `<li><a href="${esc(url)}">${esc(label)} <span aria-hidden="true">↗</span></a></li>`).join('')}
           </ul>
         </section>
+        </div>
       </div>
     </article>`;
   return renderLayout(locale, { route, title, description, content });
