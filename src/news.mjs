@@ -7,6 +7,31 @@ export const news = [
     id: 'sky-2nd-kujibikido-2026',
     date: '2026-12-15',
     source: 'https://www.falcom.co.jp/archives/249663',
+    references: [
+      ['https://kujibikido.com/lp/sora2nd/', localized('主辦方活動與抽選規則', '主办方活动与抽选规则', 'くじ引き堂の販売・特典詳細', 'Organizer’s event and prize rules')],
+    ],
+    sections: localized(
+      [
+        ['販售與出貨', '日本場次每抽含稅 770 日圓，預計於 2027 年 3 月上旬至 4 月上旬寄出。海外販售資訊請查主辦方連結中的各地店家。'],
+        ['獎品一覽', '', ['S 賞：玲與艾絲蒂爾主題杯碟組，共 2 款。', 'A 賞：桌墊，可選 4 款。', 'B 賞：壓克力杯墊，可選 20 款。', 'C 賞：眼鏡角色主題擦拭布，共 10 款。', 'D 賞：方形徽章，可選 20 款。']],
+        ['套組贈品', '十連套組隨機贈一張燙印標誌角色相片，共 20 款，依購買日期分三批。二十連套組附《白面》標誌鹽罐。', ['第一波：12 月 22 日 16:00 至 12 月 31 日 15:59，6 款。', '第二波：12 月 31 日 16:00 至 1 月 12 日 15:59，7 款。', '第三波：1 月 12 日 16:00 至 1 月 21 日 15:59，7 款。以上為台北時間。']],
+      ],
+      [
+        ['销售与发货', '日本场次每抽含税 770 日元，预计 2027 年 3 月上旬至 4 月上旬发货。海外销售信息见主办方链接列出的各地店铺。'],
+        ['奖品一览', '', ['S 奖：玲与艾丝蒂尔主题杯碟套装，共 2 款。', 'A 奖：桌垫，可选 4 款。', 'B 奖：亚克力杯垫，可选 20 款。', 'C 奖：眼镜角色主题擦拭布，共 10 款。', 'D 奖：方形徽章，可选 20 款。']],
+        ['套装赠品', '十连套装随机赠一张烫印标志角色照片，共 20 款，按购买日期分三批。二十连套装附《白面》标志盐瓶。', ['第一波：12 月 22 日 16:00 至 12 月 31 日 15:59，6 款。', '第二波：12 月 31 日 16:00 至 1 月 12 日 15:59，7 款。', '第三波：1 月 12 日 16:00 至 1 月 21 日 15:59，7 款。以上为 UTC+8。']],
+      ],
+      [
+        ['販売と発送', '日本向けは1回770円（税込）。発送目安は2027年3月上旬から4月上旬。海外販売は主催者が案内する各地域の店舗で確認できる。'],
+        ['賞品ラインアップ', '', ['S賞はレンとエステルのカップ＆ソーサー2種。', 'A賞は4種から選べるデスクマット。', 'B賞は20種から選べるアクリルコースター。', 'C賞は眼鏡キャラクターを描いたクロス10種。', 'D賞は20種から選べる角形缶バッジ。']],
+        ['セット購入特典', '10連セットには購入時期ごとのロゴ箔押しブロマイドがランダムで1枚付く。20連セットの特典は《白面》マークの食塩ボトル。', ['第1弾は12月22日17:00から12月31日16:59までの6種。', '第2弾は12月31日17:00から1月12日16:59までの7種。', '第3弾は1月12日17:00から1月21日16:59までの7種。時刻は日本時間。']],
+      ],
+      [
+        ['Price and shipping', 'The Japanese lottery costs ¥770 per draw including tax. Dispatch is expected between early March and early April 2027. The organizer lists regional storefronts for overseas sales.'],
+        ['Prize lineup', '', ['S prize: two character-themed cup and saucer designs featuring Renne and Estelle.', 'A prize: a choice of four desk mats.', 'B prize: a choice of 20 acrylic coasters.', 'C prize: ten glasses-cleaning cloth designs.', 'D prize: a choice of 20 square badges.']],
+        ['Bundle bonuses', 'A ten-draw bundle includes one randomly selected foil-logo character print from the current wave. A twenty-draw bundle includes a salt bottle with the White-Faced emblem.', ['Wave 1: December 22 at 17:00 to December 31 at 16:59, six designs.', 'Wave 2: December 31 at 17:00 to January 12 at 16:59, seven designs.', 'Wave 3: January 12 at 17:00 to January 21 at 16:59, seven designs. All times are JST.']],
+      ],
+    ),
     copy: localized(
       ['《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣', 'Falcom 公布 KADOKAWA 線上抽獎，獎品包括玲與艾絲蒂爾主題的杯碟組、桌墊和壓克力杯墊。日本場次從 12 月 22 日 16:00 至 2027 年 1 月 21 日 15:59（台北時間）。'],
       ['《空之轨迹 the 2nd》线上抽奖将于 12 月 22 日开卖', 'Falcom 公布 KADOKAWA 线上抽奖，奖品包括玲与艾丝蒂尔主题的杯碟套装、桌垫和亚克力杯垫。日本场次从 12 月 22 日 16:00 至 2027 年 1 月 21 日 15:59（UTC+8）。'],
@@ -18,6 +43,24 @@ export const news = [
     id: 'epic-holiday-sale-2026',
     date: '2026-12-11',
     source: 'https://www.falcom.co.jp/archives/252077',
+    sections: localized(
+      [
+        ['活動期間與平台', '活動自 2026 年 12 月 11 日起在 Epic Games Store 舉行。Falcom 列出的四款 PC 遊戲由 NIS America 發行。截止時間為 2027 年 1 月 8 日 00:00（台北時間）。'],
+        ['公告折扣', '', ['《界之軌跡－告別塞姆利亞－》75 折。', '《黎之軌跡》6 折。', '《閃之軌跡 IV》4 折。', '《那由多之軌跡》5 折。']],
+      ],
+      [
+        ['活动时间与平台', '活动自 2026 年 12 月 11 日起在 Epic Games Store 举行。Falcom 列出的四款 PC 游戏由 NIS America 发行。截止时间为 2027 年 1 月 8 日 00:00（UTC+8）。'],
+        ['公告折扣', '', ['《界之轨迹－告别塞姆利亚－》降价 25%。', '《黎之轨迹》降价 40%。', '《闪之轨迹 IV》降价 60%。', '《那由多之轨迹》降价 50%。']],
+      ],
+      [
+        ['開催期間とストア', '2026年12月11日からEpic Games Storeで開催。ファルコムが挙げた対象はNIS America発売のPC用4作品。終了は2027年1月8日午前1時（日本時間）。'],
+        ['対象タイトル', '', ['『界の軌跡 -Farewell, O Zemuria-』25％引き。', '『黎の軌跡』40％引き。', '『閃の軌跡IV』60％引き。', '『那由多の軌跡』50％引き。']],
+      ],
+      [
+        ['Dates and storefront', 'The promotion began on December 11, 2026 on the Epic Games Store. Falcom’s list covers four PC releases published by NIS America. It ends on January 8, 2027 at 01:00 JST.'],
+        ['Discounts in Falcom’s announcement', '', ['Trails beyond the Horizon: 25% off.', 'Trails through Daybreak: 40% off.', 'Trails of Cold Steel IV: 60% off.', 'The Legend of Nayuta: Boundless Trails: 50% off.']],
+      ],
+    ),
     copy: localized(
       ['《界之軌跡》等四作參加 Epic 年末特賣', 'Falcom 公告，已發售的《界之軌跡》降價 25%、《黎之軌跡》40%、《閃之軌跡 IV》60%、《那由多之軌跡》50%。特賣至 2027 年 1 月 8 日 00:00（台北時間）。'],
       ['《界之轨迹》等四作参加 Epic 年末特卖', 'Falcom 公告，已发售的《界之轨迹》降价 25%、《黎之轨迹》40%、《闪之轨迹 IV》60%、《那由多之轨迹》50%。特卖截至 2027 年 1 月 8 日 00:00（UTC+8）。'],
@@ -29,6 +72,15 @@ export const news = [
     id: 'cold-steel-4-aurora-stands',
     date: '2026-12-11',
     source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora1',
+    references: [
+      ['https://iorinpa.thebase.in/categories/6807148', localized('io・Ring 商品系列', 'io・Ring 商品系列', 'ｉｏ・Ｒｉｎｇの商品一覧', 'io・Ring product range')],
+    ],
+    sections: localized(
+      [['設計與展示效果', '第一彈以《閃之軌跡 IV》的「VII 班、反攻」演出插畫為主題。極光效果會隨光線強弱及觀看角度改變色澤。'], ['發行資訊', '', ['日本發售日為 2026 年 12 月 11 日。', '發行商為 io・Ring，商品由日本 Falcom 授權。各角色款式請見商品頁。']]],
+      [['设计与展示效果', '第一弹以《闪之轨迹 IV》的“VII 班、反攻”演出插画为主题。极光效果会随光线强弱及观看角度改变颜色。'], ['发行信息', '', ['日本发售日期为 2026 年 12 月 11 日。', '发行商为 io・Ring，商品由日本 Falcom 授权。各角色款式见商品页。']]],
+      [['イラストと仕上げ', '第1弾は『閃の軌跡IV』の「Ⅶ組、反攻」カットインが題材。光の強さや見る方向によってオーロラ加工の色が変わる。'], ['発売情報', '', ['日本での発売日は2026年12月11日。', '発売元はｉｏ・Ｒｉｎｇ。日本ファルコムのライセンス商品で、各デザインは商品一覧で確認できる。']]],
+      [['Artwork and finish', 'The first wave uses Class VII counterattack cut-ins from Trails of Cold Steel IV. The iridescent finish changes color with the intensity and angle of the light.'], ['Release details', '', ['Released in Japan on December 11, 2026.', 'Published by io・Ring under license from Nihon Falcom. See the product range for individual designs.']]],
+    ),
     copy: localized(
       ['《閃之軌跡 IV》第一彈極光壓克力立牌發售', 'io・Ring 推出「VII 班、反攻」系列立牌，採用遊戲的演出插畫，色澤隨光線和角度變化。'],
       ['《闪之轨迹 IV》第一弹极光亚克力立牌发售', 'io・Ring 推出「VII 班、反攻」系列立牌，采用游戏的演出插画，色泽随光线和角度变化。'],
@@ -40,6 +92,27 @@ export const news = [
     id: 'horizon-45th-lottery-bonus',
     date: '2026-12-10',
     source: 'https://dengekionline.com/article/202612/96713',
+    references: [
+      ['https://kujibikido.com/lp/falcom_45th/', localized('45 週年抽獎活動規則', '45 周年抽奖活动规则', '45周年記念くじの販売・特典詳細', '45th anniversary lottery rules')],
+    ],
+    sections: localized(
+      [
+        ['第三波十連贈品', '本波自 12 月 10 日 16:00 至 12 月 17 日 15:59（台北時間）。指定十連套組附一款隨機作品標誌壓克力鑰匙圈。除《界之軌跡》外，還有卡卡布三部曲及《Popful Mail》。'],
+        ['二十連套組', '二十連套組另有可選系列的角色壓克力板。購買兩組十連套組無法兌換二十連贈品，二十連套組也不附十連贈品。'],
+      ],
+      [
+        ['第三波十连赠品', '本波自 12 月 10 日 16:00 至 12 月 17 日 15:59（UTC+8）。指定十连套装附一款随机作品标志亚克力钥匙扣。除《界之轨迹》外，还有卡卡布三部曲及《Popful Mail》。'],
+        ['二十连套装', '二十连套装另有可选系列的角色亚克力板。购买两套十连无法兑换二十连赠品，二十连套装也不附十连赠品。'],
+      ],
+      [
+        ['10連セット特典の第3弾', '対象期間は12月10日17:00から12月17日16:59まで（日本時間）。対象の10連セットには、『界の軌跡』、ガガーブ3部作、『ぽっぷるメイル』から作品ロゴのアクリルキーホルダーがランダムで1点付く。'],
+        ['20連セット特典', '20連セットではシリーズを選べるキャラクターのアクリルプレートが付く。10連セットを2回購入しても20連特典は付かず、20連セットに10連特典は付かない。'],
+      ],
+      [
+        ['Third wave of ten-draw bonuses', 'This wave runs from December 10 at 17:00 through December 17 at 16:59 JST. The random logo keychain pool covers Trails beyond the Horizon, the three Gagharv games, and Popful Mail.'],
+        ['Twenty-draw bonus', 'A twenty-draw bundle comes with an acrylic character plate from a series of your choice. Two ten-draw bundles do not qualify for that plate, and a twenty-draw bundle does not include the ten-draw keychain.'],
+      ],
+    ),
     copy: localized(
       ['《界之軌跡》加入 Falcom 45 週年抽獎贈品', '第三波十連抽贈品開放。符合資格的十連套組隨機附一款作品標誌壓克力鑰匙圈，款式包括《界之軌跡－告別塞姆利亞－》。活動至 12 月 17 日 15:59（台北時間）。'],
       ['《界之轨迹》加入 Falcom 45 周年抽奖赠品', '第三波十连抽赠品开放。符合资格的十连套组随机附一款作品标志亚克力钥匙扣，款式包括《界之轨迹－告别塞姆利亚－》。活动截至 12 月 17 日 15:59（UTC+8）。'],
@@ -51,6 +124,27 @@ export const news = [
     id: 'falcom-new-year-illustration-exhibition-2027',
     date: '2026-12-10',
     source: 'https://www.falcom.co.jp/archives/248122',
+    references: [
+      ['https://pikatto.shop-pro.jp/?mode=f13&tid=21', localized('PikattoAnime 活動與入場資訊', 'PikattoAnime 活动与入场信息', 'PikattoAnimeのイベント・入場案内', 'PikattoAnime event and admission details')],
+    ],
+    sections: localized(
+      [
+        ['票券與入場', '入場免費。活動當天 10:00 起在八樓隨機發放整理券，13:00 按工作人員指示依序進場。重新入場須再領整理券，自由入場的切換時間由主辦方公告。'],
+        ['展出與現場活動', '現場將展示插畫燈板和壓克力立牌等商品樣品，同時開放活動商品預訂及現貨販售。', ['16:30 預定舉辦少量及稀有商品的購買資格猜拳。', '17:00 預定舉辦免費參加的贈品猜拳。以上為日本時間。']],
+      ],
+      [
+        ['票券与入场', '入场免费。活动当天 10:00 起在八楼随机发放整理券，13:00 按工作人员指示依序入场。再次入场须重新领券，改为自由入场的时间由主办方公告。'],
+        ['展出与现场活动', '现场将展示插画灯板和亚克力立牌等商品样品，同时提供活动商品预订和现货销售。', ['16:30 预计举行少量及稀有商品的购买资格猜拳。', '17:00 预计举行免费参与的赠品猜拳。以上为日本时间。']],
+      ],
+      [
+        ['整理券と入場', '入場無料。10時から8階で整理券を配り、13時からスタッフの案内で順次入場する。再入場時は整理券を取り直し、フリー入場への切り替えは主催者が告知する。'],
+        ['展示と当日の企画', 'イラストを照らすパネルやアクリルスタンドなどの見本を展示し、イベント商品の受注・現品販売も実施予定。', ['16:30から希少品などの購入権をかけたじゃんけん企画。', '17:00から無料で参加できるプレゼント企画。時刻は日本時間。']],
+      ],
+      [
+        ['Tickets and admission', 'Entry is free. The organizer will hand out numbered tickets on the eighth floor from 10:00 and admit visitors in order from 13:00. Re-entry requires a new ticket. The organizer will announce when walk-ins open.'],
+        ['Exhibits and activities', 'The venue will display illuminated illustrations and merchandise samples such as acrylic stands. Event goods will be available to order or purchase on site.', ['16:30: Rock-paper-scissors for the chance to purchase scarce items.', '17:00: Free rock-paper-scissors giveaway. Times are local and subject to change.']],
+      ],
+    ),
     copy: localized(
       ['Falcom 新春插畫展將於 2027 年 1 月 24 日在秋葉原舉行', 'PikattoAnime 將在東京秋葉原 Grade Park 八樓舉辦一日免費展覽，並安排周邊販售。當地時間 10:00 隨機發放入場整理券，13:00 開場。'],
       ['Falcom 新春插画展将于 2027 年 1 月 24 日在秋叶原举行', 'PikattoAnime 将在东京秋叶原 Grade Park 八楼举办为期一天的免费展览，并安排周边销售。当地时间 10:00 随机发放入场整理券，13:00 开场。'],
@@ -62,6 +156,15 @@ export const news = [
     id: 'sky-2nd-power-bank',
     date: '2026-12-08',
     source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sora2nd_3in1battery',
+    references: [
+      ['https://iorinpa.thebase.in/categories/7718220', localized('io・Ring《空之軌跡 the 2nd》商品', 'io・Ring《空之轨迹 the 2nd》商品', 'ｉｏ・Ｒｉｎｇの『空の軌跡 the 2nd』商品', 'io・Ring’s Trails in the Sky 2nd Chapter range')],
+    ],
+    sections: localized(
+      [['充電與顯示', '附線有 USB Type-C、microUSB 及 iPhone 用接頭。電量以數字顯示，機身有兩個 USB 埠，可同時為兩台裝置充電。'], ['商品資訊', '日本 Falcom 將兩種款式列為授權商品，由 io・Ring 於 2026 年 12 月 8 日發行。']],
+      [['充电与显示', '配线带有 USB Type-C、microUSB 和 iPhone 用接头。电量以数字显示，机身有两个 USB 端口，可同时给两台设备充电。'], ['商品信息', '日本 Falcom 将两款列为授权商品，由 io・Ring 于 2026 年 12 月 8 日发行。']],
+      [['充電端子と残量表示', '付属ケーブルの先端はUSB Type-C、microUSB、iPhone用の3種類。本体は残量を数字で表示し、USBポート2つで同時に2台を充電できる。'], ['商品情報', '日本ファルコムのライセンス商品。ｉｏ・Ｒｉｎｇが2026年12月8日に2つのデザインを発売した。']],
+      [['Charging and display', 'The cable has USB Type-C, microUSB, and an iPhone connector. A digital readout shows remaining charge, and the two USB ports can charge two devices at the same time.'], ['Product details', 'Nihon Falcom licensed the two designs, which io・Ring released in Japan on December 8, 2026.']],
+    ),
     copy: localized(
       ['《空之軌跡 the 2nd》三合一行動電源發售', 'io・Ring 推出兩款授權行動電源，附三合一充電線與數位電量顯示，可同時充兩台裝置。'],
       ['《空之轨迹 the 2nd》三合一移动电源发售', 'io・Ring 推出两款授权移动电源，配备三合一充电线与数字电量显示，可同时给两台设备充电。'],
@@ -73,6 +176,24 @@ export const news = [
     id: 'sky-2nd-guidebook',
     date: '2026-11-26',
     source: 'https://www.falcom.co.jp/archives/245314',
+    sections: localized(
+      [
+        ['攻略內容', '流程圖一路涵蓋至結局，並標示委託、書籍、釣魚等收集項目。另有原野與迷宮的全區域地圖、遊戲系統解說、道具等資料，以及新久保大介繪製的四格漫畫。'],
+        ['紙本與服裝序號', '紙本附艾絲蒂爾「Clear Blue Sky」服裝下載序號，支援 Switch 2、Switch 與 PS5。Steam 與電子書版沒有此序號。', ['A5、368 頁。日本定價 3,300 日圓（未稅）。', 'ISBN 978-4-04-090049-0。發行為 KADOKAWA Game Linkage。']],
+      ],
+      [
+        ['攻略内容', '流程图覆盖至结局，并标出委托、书籍、钓鱼等收集项目。另有原野与迷宫全区域地图、游戏系统说明、道具等资料及新久保大介绘制的四格漫画。'],
+        ['纸本与服装下载码', '纸本附艾丝蒂尔“Clear Blue Sky”服装下载码，支持 Switch 2、Switch 和 PS5。Steam 与电子书版没有此下载码。', ['A5、368 页。日本定价 3,300 日元（未税）。', 'ISBN 978-4-04-090049-0。发行方为 KADOKAWA Game Linkage。']],
+      ],
+      [
+        ['掲載内容', 'エンディングまでの進行を図解し、依頼、書物、釣りの回収箇所を案内。フィールドとダンジョンのマップやシステム・データ解説、新久保だいすけの描き下ろし4コマも掲載する。'],
+        ['紙版特典と書誌', '紙版にはエステル衣装「クリアブルースカイ」のSwitch 2・Switch・PS5向けコードが付く。Steam向けコードと電子版のコードは付属しない。', ['A5判、368ページ、税別3,300円。', 'ISBN 978-4-04-090049-0。発行はKADOKAWA Game Linkage。']],
+      ],
+      [
+        ['Guide contents', 'The walkthrough charts progress through the ending and tracks quests, books, and fishing. It also covers field and dungeon maps, game systems, and item data, with a new four-panel comic by Daisuke Shinkubo.'],
+        ['Print bonus and book details', 'Print copies include an Estelle Clear Blue Sky outfit code for Switch 2, Switch, and PS5. The digital book and Steam release do not have a code.', ['A5 format, 368 pages, ¥3,300 before tax.', 'ISBN 978-4-04-090049-0. Issued by KADOKAWA Game Linkage.']],
+      ],
+    ),
     copy: localized(
       ['《空之軌跡 the 2nd》官方攻略本發售', '攻略本收錄流程圖、地圖，以及委託、書籍與釣魚等收集資訊。'],
       ['《空之轨迹 the 2nd》官方攻略本发售', '攻略本收录流程图、地图，以及委托、书籍与钓鱼等收集信息。'],
@@ -84,6 +205,24 @@ export const news = [
     id: 'horizon-finale-fiscal-plan',
     date: '2026-11-11',
     source: 'https://www.falcom.co.jp/page/wp-content/uploads/2026/11/setumei2609.pdf#page=21',
+    sections: localized(
+      [
+        ['財報如何列出續作', 'Falcom 於 2026 年 11 月 11 日公布的決算補充資料，第 17 頁說明預計在截至 2027 年 9 月的財年推出《界之軌跡》續作，第 21 頁列出《英雄傳說 界の軌跡（完結編）》。'],
+        ['目前已公布的範圍', '目前所知的時間是財年窗口。資料未列具體發售月份或日期、對應平台、在地化語言及海外時程。同財年另有《空之軌跡 the 2nd》原聲帶和數款移植計畫。'],
+      ],
+      [
+        ['财报如何列出续作', 'Falcom 于 2026 年 11 月 11 日公布的财报补充材料，第 17 页写明计划在截至 2027 年 9 月的财年推出《界之轨迹》续作，第 21 页列出《英雄传说 界の軌跡（完結編）》。'],
+        ['目前已公布的范围', '目前公布的时间是财年窗口。资料未列具体发售月份或日期、对应平台、本地化语言及海外时间表。同一财年另有《空之轨迹 the 2nd》原声带和数款移植计划。'],
+      ],
+      [
+        ['決算資料での扱い', '2026年11月11日公開の決算補足資料17ページで『界の軌跡』の続編を2027年9月期に発売する方針を明記。21ページで『英雄伝説 界の軌跡（完結編）』を予定タイトルとして掲載した。'],
+        ['発表済みの範囲', '現時点で示された時期は会計年度。発売月・発売日、機種、対応言語、海外日程の記載はない。同年度には『空の軌跡 the 2nd』のサウンドトラックや移植作品も予定されている。'],
+      ],
+      [
+        ['Where the sequel appears in the report', 'Page 17 of Falcom’s November 11, 2026 investor presentation says the company plans a Trails beyond the Horizon sequel for the fiscal year ending September 2027. Page 21 lists the Japanese title shown on this page.'],
+        ['What has been announced', 'The report gives a fiscal-year window. It leaves the specific release month and date, platforms, localization languages, and overseas timing open. It also lists the 2nd Chapter soundtrack and several ports in its wider plans for that fiscal year.'],
+      ],
+    ),
     copy: localized(
       ['Falcom 將《界之軌跡》完結篇列入 2027 年 9 月財年計畫', '決算補充資料暫列《英雄傳說 界の軌跡（完結編）》為截至 2027 年 9 月的財年預定作品。確切發售日、平台與海外發行資訊仍待公布。'],
       ['Falcom 将《界之轨迹》完结篇列入 2027 年 9 月财年计划', '财报补充材料暂列《英雄传说 界の軌跡（完結編）》为截至 2027 年 9 月的财年计划作品。确切发售日、平台与海外发行信息仍待公布。'],
@@ -95,6 +234,27 @@ export const news = [
     id: 'sky-2nd-soundtrack-date',
     date: '2026-10-30',
     source: 'https://www.falcom.co.jp/archives/248212',
+    references: [
+      ['https://falcom.shop/products/detail/813', localized('Falcom 商店與完整曲目', 'Falcom 商店与完整曲目', 'Falcom公式通販と収録曲', 'Falcom Shop and full track list')],
+    ],
+    sections: localized(
+      [
+        ['收錄內容', '雙 CD 收錄 46 首為重製版重新編曲的音樂，包括原野曲〈仰望天空〉、戰鬥曲〈Fateful confrontation〉，及作為加收曲目的完整版片頭曲〈銀之意志 金之翼〉。'],
+        ['販售與收聽方式', '1 月 17 日在東京大塚的 Falcom jdk BAND 演出會場先行販售。1 月 27 日正式發行，預定同步推出一般及高解析下載版，並上架 Spotify 和 YouTube Music 等串流服務。', ['CD 定價 3,080 日圓（含稅），首批附特製外盒。', '一般與高解析數位專輯各 2,750 日圓，單曲各 154 日圓（含稅）。']],
+      ],
+      [
+        ['收录内容', '双 CD 收录 46 首为重制版重新编曲的音乐，包括原野曲《仰望天空》、战斗曲《Fateful confrontation》，以及追加收录的完整版片头曲《银之意志 金之翼》。'],
+        ['销售与收听方式', '1 月 17 日在东京大塚的 Falcom jdk BAND 演出现场先行销售。1 月 27 日正式发行，计划同时提供普通和高解析下载，并上线 Spotify、YouTube Music 等流媒体服务。', ['CD 定价 3,080 日元（含税），首批附特别外盒。', '普通与高解析数字专辑各 2,750 日元，单曲各 154 日元（含税）。']],
+      ],
+      [
+        ['収録曲', 'リメイク向けに編曲した全46曲をCD2枚に収録。「空を見上げて」や「Fateful confrontation」に加え、主題歌「銀の意志 金の翼」のフル版もボーナスとして聴ける。'],
+        ['販売と配信', '1月17日に東京・大塚のFalcom jdk BAND公演で先行販売。一般発売日の1月27日には通常・ハイレゾのダウンロードと、SpotifyやYouTube Musicなどでの配信を予定。', ['CDは税込3,080円で、初回生産分には特別仕様の外装が付く。', '通常・ハイレゾともアルバム2,750円、1曲154円（税込）。']],
+      ],
+      [
+        ['What is on the album', 'The two CDs contain 46 tracks arranged for the remake. The set includes field and battle music such as Fateful confrontation, plus the full version of the opening theme Silver Will, Golden Wings.'],
+        ['Release formats and prices', 'Advance sales are planned for the January 17 Falcom jdk BAND concert in Ōtsuka, Tokyo. The January 27 release will also be available as standard and high-resolution downloads, with streaming planned on Spotify and YouTube Music.', ['The first-press CD set costs ¥3,080 including tax and comes in special packaging.', 'Either download edition is ¥2,750 for the album or ¥154 per track, including tax.']],
+      ],
+    ),
     copy: localized(
       ['《空之軌跡 the 2nd》原聲帶發售日公布', 'Falcom 公布原聲帶預定於 2027 年 1 月 27 日正式發行，1 月 17 日於東京的 Falcom jdk BAND 演出會場先行販售。'],
       ['《空之轨迹 the 2nd》原声带发售日公布', 'Falcom 公布原声带预定于 2027 年 1 月 27 日正式发行，1 月 17 日在东京的 Falcom jdk BAND 演出现场先行发售。'],

@@ -8,7 +8,8 @@ import { loreCopy } from './lore-copy.mjs';
 import { renderCharacter, renderCharacterIndex, renderTimeline } from './lore-pages.mjs';
 import { renderCatalog, renderGame } from './game-pages.mjs';
 import { alternatePageUrls, escapeHtml as esc, languages, pagePath, pageRoot, pageUrl, renderLayout } from './layout.mjs';
-import { renderNews, renderNewsPreview } from './news-pages.mjs';
+import { news } from './news.mjs';
+import { renderNews, renderNewsArticle, renderNewsPreview } from './news-pages.mjs';
 import { wikiCopy } from './wiki-copy.mjs';
 import { renderWikiIndex, renderWikiSearch } from './wiki-pages.mjs';
 
@@ -114,6 +115,9 @@ async function writePage(locale, route, html) {
 for (const locale of languages) {
   await writePage(locale, '', renderHome(locale));
   await writePage(locale, 'news/', renderNews(locale));
+  for (const entry of news) {
+    await writePage(locale, `news/${entry.id}/`, renderNewsArticle(locale, entry));
+  }
   await writePage(locale, 'games/', renderCatalog(locale));
   await writePage(locale, 'story/', renderWikiIndex(locale, 'story'));
   await writePage(locale, 'guides/', renderWikiIndex(locale, 'guides'));
