@@ -35,8 +35,9 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1"
+  <main id="main" tabindex="-1" data-enhancer="./assets/news-wall.js?v=9c3b2c4464f0"
     data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
+    <link rel="stylesheet" href="./assets/news-wall.css?v=b3d5094bd26d">
 
     <section class="wiki-masthead">
       <div class="wrap">
@@ -53,6 +54,114 @@
           </section>
         <nav class="wiki-directory" aria-label="頁面目錄"><a id="games" href="games/">系列作品總覽 <span aria-hidden="true">↗</span></a><a id="story" href="story/">劇情索引 <span aria-hidden="true">↗</span></a><a id="guides" href="guides/">攻略與成就 <span aria-hidden="true">↗</span></a><a id="chronology" href="timeline/">塞姆利亞大陸年譜 <span aria-hidden="true">↗</span></a><a id="characters" href="characters/">角色索引 <span aria-hidden="true">↗</span></a><a id="map-link" href="#zemuria-map">塞姆利亞大陸地圖 <span aria-hidden="true">↗</span></a></nav>
       </div>
+    </section>
+
+    <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
+      <div class="news-wall-heading">
+        <h2 id="home-news-title">軌跡系列新聞</h2>
+        <a href="news/">查看所有新聞 ↗</a>
+      </div>
+      <div class="news-wall-frame">
+        <ol class="news-wall-slides" id="home-news-stories">
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/falcom-shareholders-meeting-2026/">
+              <div class="news-wall-art">
+                <img src="./assets/news/horizon-2-reveal-thumb.webp"
+                  srcset="./assets/news/horizon-2-reveal-thumb.webp 360w, ./assets/news/horizon-2-reveal.webp 1200w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="《界之軌跡 II》首發主視覺，標示 2027 年與三個平台" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-17">2026-12-17</time>
+                <h3>Falcom 股東大會：《界之軌跡 II》2027 年推出，《空之軌跡 the 3rd》與《零之軌跡》確定重製</h3>
+                <p>卡爾瓦德篇完結作預定登上 PS5、Switch 2 和 Steam。Falcom 同日確認將以全 3D 重製《空之軌跡 the 3rd》與《零之軌跡》。</p>
+                <span class="news-wall-read" aria-hidden="true">閱讀全文 ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/sky-2nd-kujibikido-2026/">
+              <div class="news-wall-art">
+                <img src="./assets/news/sky-lottery-thumb.webp"
+                  srcset="./assets/news/sky-lottery-thumb.webp 360w, ./assets/news/sky-lottery.webp 960w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="203"
+                  alt="《空之軌跡 the 2nd》線上抽獎主視覺" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-15">2026-12-15</time>
+                <h3>《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣</h3>
+                <p>Falcom 公布 KADOKAWA 線上抽獎，獎品包括玲與艾絲蒂爾主題的杯碟組、桌墊和壓克力杯墊。日本場次從 12 月 22 日 16:00 至 2027 年 1 月 21 日 15:59（台北時間）。</p>
+                <span class="news-wall-read" aria-hidden="true">閱讀全文 ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/epic-holiday-sale-2026/">
+              <div class="news-wall-art">
+                <img src="./assets/news/epic-holiday-thumb.webp"
+                  srcset="./assets/news/epic-holiday-thumb.webp 360w, ./assets/news/epic-holiday.webp 960w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="203"
+                  alt="Falcom 公布的 Epic Games Store 年末特賣主視覺" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-11">2026-12-11</time>
+                <h3>《界之軌跡》等四作參加 Epic 年末特賣</h3>
+                <p>Falcom 公告，已發售的《界之軌跡》降價 25%、《黎之軌跡》40%、《閃之軌跡 IV》60%、《那由多之軌跡》50%。特賣至 2027 年 1 月 8 日 00:00（台北時間）。</p>
+                <span class="news-wall-read" aria-hidden="true">閱讀全文 ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/cold-steel-4-aurora-stands/">
+              <div class="news-wall-art">
+                <img src="./assets/news/aurora-stands-thumb.webp"
+                  srcset="./assets/news/aurora-stands-thumb.webp 360w, ./assets/news/aurora-stands.webp 750w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="《閃之軌跡 IV》「VII 班、反攻」第一彈極光壓克力立牌" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-11">2026-12-11</time>
+                <h3>《閃之軌跡 IV》第一彈極光壓克力立牌發售</h3>
+                <p>io・Ring 推出「VII 班、反攻」系列立牌，採用遊戲的演出插畫，色澤隨光線和角度變化。</p>
+                <span class="news-wall-read" aria-hidden="true">閱讀全文 ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/horizon-45th-lottery-bonus/">
+              <div class="news-wall-art">
+                <img src="./assets/news/anniversary-keychains-thumb.webp"
+                  srcset="./assets/news/anniversary-keychains-thumb.webp 360w, ./assets/news/anniversary-keychains.webp 500w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="第三波十連抽贈品，包括《界之軌跡》作品標誌鑰匙圈" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-10">2026-12-10</time>
+                <h3>《界之軌跡》加入 Falcom 45 週年抽獎贈品</h3>
+                <p>第三波十連抽贈品開放。符合資格的十連套組隨機附一款作品標誌壓克力鑰匙圈，款式包括《界之軌跡－告別塞姆利亞－》。活動至 12 月 17 日 15:59（台北時間）。</p>
+                <span class="news-wall-read" aria-hidden="true">閱讀全文 ↗</span>
+              </div>
+            </a>
+          </li>
+        </ol>
+        <div class="news-wall-controls" data-news-controls hidden>
+          <div class="news-wall-dots" role="group" aria-label="切換新聞"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="Falcom 股東大會：《界之軌跡 II》2027 年推出，《空之軌跡 the 3rd》與《零之軌跡》確定重製" title="Falcom 股東大會：《界之軌跡 II》2027 年推出，《空之軌跡 the 3rd》與《零之軌跡》確定重製"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣" title="《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="《界之軌跡》等四作參加 Epic 年末特賣" title="《界之軌跡》等四作參加 Epic 年末特賣"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="《閃之軌跡 IV》第一彈極光壓克力立牌發售" title="《閃之軌跡 IV》第一彈極光壓克力立牌發售"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="《界之軌跡》加入 Falcom 45 週年抽獎贈品" title="《界之軌跡》加入 Falcom 45 週年抽獎贈品"></button></div>
+          <div class="news-wall-actions">
+            <button type="button" data-news-previous aria-label="上一則新聞" title="上一則新聞" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button type="button" data-news-toggle data-pause-label="暫停新聞輪播" data-play-label="播放新聞輪播" aria-controls="home-news-stories">
+              <span data-news-pause><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></span>
+              <span data-news-play hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></span>
+            </button>
+            <button type="button" data-news-next aria-label="下一則新聞" title="下一則新聞" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <span class="visually-hidden" role="status" data-news-status></span>
     </section>
     <div class="wrap wiki-home">
       <section class="wiki-main" aria-labelledby="games-title">
@@ -122,16 +231,6 @@
             <a href="story/#calvard">黎／界之軌跡 ↗</a><p>跟隨地下萬事屋，探索共和國與大陸的新篇章。</p>
           </div>
           <span class="visually-hidden" role="status" data-atlas-status></span>
-        </section>
-
-        <section id="news" class="panel">
-          <h2>軌跡系列新聞</h2>
-          <ul class="headlines">
-            <li><time datetime="2026-12-17">2026-12-17</time><a href="news/falcom-shareholders-meeting-2026/">Falcom 股東大會：《界之軌跡 II》2027 年推出，《空之軌跡 the 3rd》與《零之軌跡》確定重製</a></li>
-            <li><time datetime="2026-12-15">2026-12-15</time><a href="news/sky-2nd-kujibikido-2026/">《空之軌跡 the 2nd》線上抽獎將於 12 月 22 日開賣</a></li>
-            <li><time datetime="2026-12-11">2026-12-11</time><a href="news/epic-holiday-sale-2026/">《界之軌跡》等四作參加 Epic 年末特賣</a></li>
-            <li><time datetime="2026-12-11">2026-12-11</time><a href="news/cold-steel-4-aurora-stands/">《閃之軌跡 IV》第一彈極光壓克力立牌發售</a></li></ul>
-          <a href="news/">查看所有新聞 ↗</a>
         </section>
         <section id="merch" class="panel">
           <h2>收藏與周邊</h2>

@@ -35,8 +35,9 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1"
+  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=9c3b2c4464f0"
     data-bgm-title="Megami no Uta (Instrumental)" data-bgm-mute="Mute background music" data-bgm-enable="Play background music">
+    <link rel="stylesheet" href="../assets/news-wall.css?v=b3d5094bd26d">
 
     <section class="wiki-masthead">
       <div class="wrap">
@@ -53,6 +54,114 @@
           </section>
         <nav class="wiki-directory" aria-label="Contents"><a id="games" href="games/">Game catalog <span aria-hidden="true">↗</span></a><a id="story" href="story/">Story index <span aria-hidden="true">↗</span></a><a id="guides" href="guides/">Guides and achievements <span aria-hidden="true">↗</span></a><a id="chronology" href="timeline/">Zemuria chronology <span aria-hidden="true">↗</span></a><a id="characters" href="characters/">Character index <span aria-hidden="true">↗</span></a><a id="map-link" href="#zemuria-map">Map of Zemuria <span aria-hidden="true">↗</span></a></nav>
       </div>
+    </section>
+
+    <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
+      <div class="news-wall-heading">
+        <h2 id="home-news-title">Trails series news</h2>
+        <a href="news/">All news ↗</a>
+      </div>
+      <div class="news-wall-frame">
+        <ol class="news-wall-slides" id="home-news-stories">
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/falcom-shareholders-meeting-2026/">
+              <div class="news-wall-art">
+                <img src="../assets/news/horizon-2-reveal-thumb.webp"
+                  srcset="../assets/news/horizon-2-reveal-thumb.webp 360w, ../assets/news/horizon-2-reveal.webp 1200w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="Horizon II announcement artwork showing 2027 and the three platforms" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-17">2026-12-17</time>
+                <h3>Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced</h3>
+                <p>The Calvard finale is coming to PS5, Switch 2, and Steam. Falcom also announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero.</p>
+                <span class="news-wall-read" aria-hidden="true">Read article ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/sky-2nd-kujibikido-2026/">
+              <div class="news-wall-art">
+                <img src="../assets/news/sky-lottery-thumb.webp"
+                  srcset="../assets/news/sky-lottery-thumb.webp 360w, ../assets/news/sky-lottery.webp 960w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="203"
+                  alt="Trails in the Sky 2nd Chapter lottery campaign art" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-15">2026-12-15</time>
+                <h3>Trails in the Sky 2nd Chapter online lottery starts December 22</h3>
+                <p>KADOKAWA’s prize lineup includes Renne and Estelle cup-and-saucer sets, desk mats, and acrylic coasters. The Japanese sales window runs from December 22 at 17:00 through January 21, 2027 at 16:59 JST.</p>
+                <span class="news-wall-read" aria-hidden="true">Read article ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/epic-holiday-sale-2026/">
+              <div class="news-wall-art">
+                <img src="../assets/news/epic-holiday-thumb.webp"
+                  srcset="../assets/news/epic-holiday-thumb.webp 360w, ../assets/news/epic-holiday.webp 960w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="203"
+                  alt="Falcom’s Epic Games Store holiday sale banner" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-11">2026-12-11</time>
+                <h3>Four Trails games join the Epic holiday sale</h3>
+                <p>Falcom lists 25% off Trails beyond the Horizon, 40% off Trails through Daybreak, 60% off Trails of Cold Steel IV, and 50% off The Legend of Nayuta: Boundless Trails. The sale ends January 8, 2027 at 01:00 JST.</p>
+                <span class="news-wall-read" aria-hidden="true">Read article ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/cold-steel-4-aurora-stands/">
+              <div class="news-wall-art">
+                <img src="../assets/news/aurora-stands-thumb.webp"
+                  srcset="../assets/news/aurora-stands-thumb.webp 360w, ../assets/news/aurora-stands.webp 750w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="First wave of Cold Steel IV Class VII counterattack acrylic stands" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-11">2026-12-11</time>
+                <h3>First Trails of Cold Steel IV aurora acrylic stands released</h3>
+                <p>io・Ring released stands featuring Class VII counterattack cut-in illustrations. The finish shifts color with the light and viewing angle.</p>
+                <span class="news-wall-read" aria-hidden="true">Read article ↗</span>
+              </div>
+            </a>
+          </li>
+          <li data-news-slide>
+            <a class="news-wall-story" href="news/horizon-45th-lottery-bonus/">
+              <div class="news-wall-art">
+                <img src="../assets/news/anniversary-keychains-thumb.webp"
+                  srcset="../assets/news/anniversary-keychains-thumb.webp 360w, ../assets/news/anniversary-keychains.webp 500w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"
+                  width="360" height="360"
+                  alt="Third-wave logo keychains including Trails beyond the Horizon" loading="lazy" decoding="async">
+              </div>
+              <div class="news-wall-copy">
+                <time datetime="2026-12-10">2026-12-10</time>
+                <h3>Trails beyond the Horizon joins Falcom’s 45th anniversary lottery bonuses</h3>
+                <p>Eligible ten-draw bundles come with one randomly selected series-logo acrylic keychain. The third wave includes Trails beyond the Horizon and runs through December 17 at 16:59 JST.</p>
+                <span class="news-wall-read" aria-hidden="true">Read article ↗</span>
+              </div>
+            </a>
+          </li>
+        </ol>
+        <div class="news-wall-controls" data-news-controls hidden>
+          <div class="news-wall-dots" role="group" aria-label="Choose a story"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced" title="Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="Trails in the Sky 2nd Chapter online lottery starts December 22" title="Trails in the Sky 2nd Chapter online lottery starts December 22"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="Four Trails games join the Epic holiday sale" title="Four Trails games join the Epic holiday sale"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="First Trails of Cold Steel IV aurora acrylic stands released" title="First Trails of Cold Steel IV aurora acrylic stands released"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="Trails beyond the Horizon joins Falcom’s 45th anniversary lottery bonuses" title="Trails beyond the Horizon joins Falcom’s 45th anniversary lottery bonuses"></button></div>
+          <div class="news-wall-actions">
+            <button type="button" data-news-previous aria-label="Previous story" title="Previous story" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button type="button" data-news-toggle data-pause-label="Pause news rotation" data-play-label="Start news rotation" aria-controls="home-news-stories">
+              <span data-news-pause><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></span>
+              <span data-news-play hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></span>
+            </button>
+            <button type="button" data-news-next aria-label="Next story" title="Next story" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <span class="visually-hidden" role="status" data-news-status></span>
     </section>
     <div class="wrap wiki-home">
       <section class="wiki-main" aria-labelledby="games-title">
@@ -122,16 +231,6 @@
             <a href="story/#calvard">Daybreak &amp; Horizon ↗</a><p>Follow a spriggan into a new chapter for Calvard and Zemuria.</p>
           </div>
           <span class="visually-hidden" role="status" data-atlas-status></span>
-        </section>
-
-        <section id="news" class="panel">
-          <h2>Trails series news</h2>
-          <ul class="headlines">
-            <li><time datetime="2026-12-17">2026-12-17</time><a href="news/falcom-shareholders-meeting-2026/">Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced</a></li>
-            <li><time datetime="2026-12-15">2026-12-15</time><a href="news/sky-2nd-kujibikido-2026/">Trails in the Sky 2nd Chapter online lottery starts December 22</a></li>
-            <li><time datetime="2026-12-11">2026-12-11</time><a href="news/epic-holiday-sale-2026/">Four Trails games join the Epic holiday sale</a></li>
-            <li><time datetime="2026-12-11">2026-12-11</time><a href="news/cold-steel-4-aurora-stands/">First Trails of Cold Steel IV aurora acrylic stands released</a></li></ul>
-          <a href="news/">All news ↗</a>
         </section>
         <section id="merch" class="panel">
           <h2>Collectibles and merchandise</h2>
