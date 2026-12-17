@@ -72,9 +72,9 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
           ${images.map((image, index) => renderNewsImage(locale, image, source, root, undefined, index === 0)).join('\n          ')}
         </div>` : ''}
         ${(sections?.[locale] ?? []).map(([heading, paragraph, items]) => `<section class="wiki-article">
-          <h2>${esc(heading)}</h2>
-          ${paragraph ? `<p>${esc(paragraph)}</p>` : ''}
-          ${items?.length ? `<ul class="wiki-checklist">${items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>` : ''}
+          <h2>${esc(heading)}</h2>${paragraph ? `
+          <p>${esc(paragraph)}</p>` : ''}${items?.length ? `
+          <ul class="wiki-checklist">${items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>` : ''}
         </section>`).join('\n        ')}
         <section>
           <h2>${esc(sourcesHeading)}</h2>

@@ -4,6 +4,59 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'falcom-shareholders-meeting-2026',
+    date: '2026-12-17',
+    source: 'https://www.falcom.co.jp/kai2/',
+    images: [
+      { file: 'horizon-2-reveal', width: 1200, height: 1200, thumbnail: [360, 360],
+        source: 'https://bsky.app/profile/falcom.co.jp/post/3n4tpaum7zc2k',
+        caption: localized('《界之軌跡 II》首發主視覺，標示 2027 年與三個平台', '《界之轨迹 II》首次公布的主视觉，标注 2027 年及三个平台', '『界の軌跡Ⅱ』発表ビジュアル。2027年と対応3機種を記載', 'Horizon II announcement artwork showing 2027 and the three platforms'),
+      },
+      { file: 'sky-third-zero-remakes', width: 1200, height: 1200,
+        source: 'https://bsky.app/profile/falcom.co.jp/post/3n4tp7w7i3k2k',
+        caption: localized('《空之軌跡 the 3rd》與《零之軌跡》完全重製的官方公告圖', '《空之轨迹 the 3rd》与《零之轨迹》完全重制的官方公告图', '『空の軌跡 the 3rd』『零の軌跡』フルリメイクの公式発表画像', 'Falcom’s announcement artwork for the Sky the 3rd and Trails from Zero remakes'),
+      },
+    ],
+    references: [
+      ['https://store.steampowered.com/app/5705640/', localized('Falcom 的 Steam 商店頁與語言表', 'Falcom 的 Steam 商店页及语言表', 'ファルコムのSteamストアページ・対応言語', 'Falcom’s Steam listing and language table')],
+      ['https://www.falcom.co.jp/page/wp-content/uploads/2026/12/261217_IR_Traisl_FRP_ANC_JP.pdf', localized('Falcom 完全重製新聞稿', 'Falcom 完全重制新闻稿', 'フルリメイクの公式プレスリリース', 'Falcom’s remake press release')],
+      ['https://www.falcom.co.jp/ir-data/20261125', localized('第 25 期股東大會召集通知', '第 25 期股东大会召集通知', '第25期定時株主総会招集通知', 'Notice of the 25th Annual General Meeting')],
+      ['https://automaton-china.com/all/article/news/20261217-33875-falcom-gong-bu-xin-zuo-jie-zhi-gui-ji-2-yi-ji-liang-kuan-chong-zhi/', localized('AUTOMATON 股東大會報導', 'AUTOMATON 股东大会报道', 'AUTOMATON中国語版の株主総会報道', 'AUTOMATON coverage of the shareholders’ meeting')],
+    ],
+    sections: localized(
+      [
+        ['《界之軌跡 II》為卡爾瓦德篇收尾', '《英雄傳說 界之軌跡 II -Welcome to NO WORLD-》接續前作，為《黎之軌跡》開啟的卡爾瓦德共和國篇畫下句點。官方公開的序章提到，塞姆利亞的時空在「X Day」崩潰後，范恩・亞克萊德決定踏上最後一趟旅程。Steam 頁也介紹了即時原野戰鬥與指令回合制的切換，以及覺醒和雙重魔法。'],
+        ['預定平台與語言', '預定 2027 年推出，平台為 PlayStation 5、Nintendo Switch 2 和 PC（Steam）。Falcom 的 Steam 頁已開放加入願望清單，目前只列日文介面、語音及字幕。確切日期、亞洲中文版及其他海外發行時程仍待官方公布。'],
+        ['下一批完全重製', 'Falcom 確認兩款作品都將以全 3D 完全重製，是繼《空之軌跡 the 1st》與《the 2nd》之後的第三、第四個重製企劃。兩款的發售時間、平台與支援語言皆待公布。', ['《空之軌跡 the 3rd》延續利貝爾篇，揭開星杯騎士凱文・格拉漢的過去，並收錄銜接《零之軌跡》的支線故事。', '《零之軌跡》把舞台帶到克洛斯貝爾自治州，主角群為當地警察的特務支援課。']],
+        ['股東大會議案', '第 25 期定時股東大會的召集通知列出兩項議案，包括選任四名董事，以及每股 60 日圓的期末配息。提案中的配息由 30 日圓普通股息與 30 日圓紀念股息組成，後者紀念《空之軌跡 the 2nd》與系列累計銷量突破 1,000 萬套。'],
+      ],
+      [
+        ['《界之轨迹 II》为卡尔瓦德篇收尾', '《英雄传说 界之轨迹 II -Welcome to NO WORLD-》承接前作，为《黎之轨迹》开启的卡尔瓦德共和国篇画上句号。官方公布的序章提到，塞姆利亚的时空在“X Day”崩溃后，范恩・亚克莱德决定踏上最后一段旅程。Steam 页面也介绍了即时原野战斗与指令回合制的切换，以及觉醒和双重魔法。'],
+        ['计划登陆平台及语言', '预计 2027 年推出，登陆 PlayStation 5、Nintendo Switch 2 和 PC（Steam）。Falcom 的 Steam 页面已开放添加愿望单，目前仅列出日语界面、配音及字幕。具体日期、亚洲中文版及其他海外发行时间仍待官方公布。'],
+        ['下一批完全重制', 'Falcom 确认两款游戏均将以全 3D 完全重制，是继《空之轨迹 the 1st》和《the 2nd》之后的第三、第四个重制项目。两款游戏的发售时间、平台及支持语言均待公布。', ['《空之轨迹 the 3rd》延续利贝尔篇，揭开星杯骑士凯文・格拉汉的过去，并收录衔接《零之轨迹》的支线故事。', '《零之轨迹》将舞台转到克洛斯贝尔自治州，主角群来自当地警察的特别任务支援科。']],
+        ['股东大会议案', '第 25 期定期股东大会的召开通知列出两项议案，包括选任四名董事及每股 60 日元的期末股息。提议的股息包括 30 日元普通股息和 30 日元纪念股息，后者纪念《空之轨迹 the 2nd》及系列累计销量突破 1,000 万套。'],
+      ],
+      [
+        ['『界の軌跡Ⅱ』でカルバード共和国編が完結', '『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』は前作の続編で、『黎の軌跡』から始まったカルバード共和国編の最終作。公開された序章では、Xデイに時空が崩壊した世界でヴァン・アークライドが最後の旅に出る。Steamでは、フィールドアクションとコマンドバトルの切り替え、覚醒やデュアルアーツも紹介されている。'],
+        ['対応機種と言語', '2027年にPlayStation 5、Nintendo Switch 2、PC（Steam）で発売予定。ファルコムのSteamページではウィッシュリスト登録が可能で、対応言語は現時点でインターフェース、音声、字幕ともに日本語のみ。具体的な発売日や各地域向けの展開は今後の発表を待ちたい。'],
+        ['次のフルリメイク2作品', '『空の軌跡 the 1st』『空の軌跡 the 2nd』に続く第3弾・第4弾として、2作品をフル3Dで再構築する。発売時期、対応機種、言語は未発表。', ['『空の軌跡 the 3rd』はリベール王国編の後日談で、星杯騎士ケビン・グラハムの過去や『零の軌跡』につながる物語を描く。', '『零の軌跡』はクロスベル自治州を舞台に、警察の特務支援課に所属する若者たちを描く。']],
+        ['株主総会の議案', '第25期定時株主総会の招集通知には、取締役4名の選任と、1株当たり60円の期末配当が議案として記載された。配当案の内訳は普通配当30円と、『空の軌跡 the 2nd』およびシリーズ累計販売1,000万本突破を記念した30円。'],
+      ],
+      [
+        ['Horizon II concludes the Calvard arc', 'The Legend of Heroes: Trails beyond the Horizon II -Welcome to NO WORLD- follows Horizon and closes the Calvard Republic arc that began in Trails through Daybreak. In the official prologue, Van Arkride sets out on his final journey after space-time collapses on X-Day. Falcom’s Steam listing describes switching between real-time field combat and turn-based battles, along with Awakening and Dual Arts.'],
+        ['Platforms and language support', 'Falcom plans a 2027 release on PlayStation 5, Nintendo Switch 2, and PC via Steam. The Steam page is open for wishlisting and currently lists Japanese only for the interface, audio, and subtitles. An exact date and localized release plans are still pending.'],
+        ['Two more full remakes', 'Both games will be rebuilt in full 3D. They are the third and fourth remake projects after Trails in the Sky 1st Chapter and 2nd Chapter. Falcom has yet to announce release windows, platforms, or supported languages for either one.', ['Trails in the Sky the 3rd follows the Liberl arc, explores the past of Gralsritter knight Kevin Graham, and includes stories that lead into Trails from Zero.', 'Trails from Zero moves to the Crossbell State and follows the police department’s Special Support Section.']],
+        ['Shareholder meeting agenda', 'The notice for Falcom’s 25th Annual General Meeting lists two proposals: electing four directors and paying a ¥60 year-end dividend per share. The proposal combines a ¥30 ordinary dividend and a ¥30 payout commemorating Trails in the Sky 2nd Chapter and the series passing 10 million units sold.'],
+      ],
+    ),
+    copy: localized(
+      ['Falcom 股東大會：《界之軌跡 II》2027 年推出，《空之軌跡 the 3rd》與《零之軌跡》確定重製', '卡爾瓦德篇完結作預定登上 PS5、Switch 2 和 Steam。Falcom 同日確認將以全 3D 重製《空之軌跡 the 3rd》與《零之軌跡》。'],
+      ['Falcom 股东大会：《界之轨迹 II》2027 年推出，《空之轨迹 the 3rd》与《零之轨迹》确认重制', '卡尔瓦德篇完结作计划登陆 PS5、Switch 2 及 Steam。Falcom 同日确认将以全 3D 重制《空之轨迹 the 3rd》和《零之轨迹》。'],
+      ['ファルコム株主総会：『界の軌跡Ⅱ』が2027年発売、『空の軌跡 the 3rd』『零の軌跡』はフルリメイクへ', 'カルバード共和国編の完結作はPS5、Switch 2、Steam向けに発売予定。同日、『空の軌跡 the 3rd』と『零の軌跡』のフル3Dリメイクも発表された。'],
+      ['Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced', 'The Calvard finale is coming to PS5, Switch 2, and Steam. Falcom also announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero.'],
+    ),
+  },
+  {
     id: 'sky-2nd-kujibikido-2026',
     date: '2026-12-15',
     source: 'https://www.falcom.co.jp/archives/249663',
