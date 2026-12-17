@@ -16,9 +16,10 @@ function versionedAsset(name) {
 }
 const stylesheet = versionedAsset('site.css');
 const newsStylesheet = versionedAsset('news.css');
+const newsWallStylesheet = versionedAsset('news-wall.css');
 const siteScript = versionedAsset('site.js');
 const musicScript = versionedAsset('game-music.js');
-const enhancers = Object.fromEntries(['games.js', 'lore.js', 'portraits.js', 'trophies.js']
+const enhancers = Object.fromEntries(['games.js', 'lore.js', 'news-wall.js', 'portraits.js', 'trophies.js']
   .map(name => [name, versionedAsset(name)]));
 export const languages = Object.keys(locales);
 
@@ -106,7 +107,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   </header>
   <main id="main" tabindex="-1"${script ? ` data-enhancer="${root + enhancers[script]}"` : ''}
     data-bgm-title="${escapeHtml(music.background)}" data-bgm-mute="${escapeHtml(music.mute)}" data-bgm-enable="${escapeHtml(music.enable)}">
-${content}${floating}
+${script === 'news-wall.js' ? `    <link rel="stylesheet" href="${root + newsWallStylesheet}">\n` : ''}${content}${floating}
   </main>
   <footer>
     <div class="wrap footer-inner">

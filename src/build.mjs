@@ -61,6 +61,7 @@ function renderHome(locale) {
           `<a id="${id}" href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a>`).join('')}</nav>
       </div>
     </section>
+${renderNewsPreview(locale)}
     <div class="wrap wiki-home">
       <section class="wiki-main" aria-labelledby="games-title">
         <div class="section-heading">
@@ -82,7 +83,6 @@ function renderHome(locale) {
           <nav class="atlas-regions" aria-label="${esc(t.atlasLabel)}">${regionLinks}</nav>${mapReadouts}
           <span class="visually-hidden" role="status" data-atlas-status></span>
         </section>
-${renderNewsPreview(locale)}
         <section id="merch" class="panel">
           <h2>${merchTitle}</h2>
           <p>${merchText}</p>
@@ -93,7 +93,7 @@ ${renderNewsPreview(locale)}
         </section>
       </aside>
     </div>`;
-  return renderLayout(locale, { title: t.series, description: t.intro, content });
+  return renderLayout(locale, { title: t.series, description: t.intro, content, script: 'news-wall.js' });
 }
 
 const sitemapEntries = [];

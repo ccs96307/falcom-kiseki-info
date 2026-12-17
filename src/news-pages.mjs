@@ -10,6 +10,12 @@ const pageCopy = {
 };
 
 const imageSourceLabel = { 'zh-Hant': '圖片來源', 'zh-Hans': '图片来源', ja: '画像出典', en: 'Image source' };
+const wallCopy = {
+  'zh-Hant': ['上一則新聞', '下一則新聞', '暫停新聞輪播', '播放新聞輪播', '切換新聞'],
+  'zh-Hans': ['上一条新闻', '下一条新闻', '暂停新闻轮播', '播放新闻轮播', '切换新闻'],
+  ja: ['前のニュース', '次のニュース', 'ニュースの自動再生を停止', 'ニュースの自動再生を開始', 'ニュースを切り替える'],
+  en: ['Previous story', 'Next story', 'Pause news rotation', 'Start news rotation', 'Choose a story'],
+};
 
 function renderNewsImage(locale, image, articleSource, root, thumbnailLink, lead = false) {
   const src = `${root}assets/news/${esc(image.file)}.webp`;
@@ -90,12 +96,58 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
 }
 
 export function renderNewsPreview(locale) {
-  const headlines = news.slice(0, 4).map(({ id, date, copy }) => `
-            <li><time datetime="${esc(date)}">${esc(date)}</time><a href="news/${esc(id)}/">${esc(copy[locale][0])}</a></li>`).join('');
+  const [, , allNews, read] = pageCopy[locale];
+  const [previous, next, pause, play, choose] = wallCopy[locale].map(esc);
+  const latest = news.toSorted((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+  const root = pageRoot(locale, '');
+  const slides = latest.map(({ id, date, copy, images = [] }, index) => {
+    const [headline, summary] = copy[locale];
+    const image = images[0];
+    const src = image && `${root}assets/news/${esc(image.file)}`;
+    const art = image ? `<div class="news-wall-art">
+                <img src="${src}${image.thumbnail ? '-thumb' : ''}.webp"${image.thumbnail ? `
+                  srcset="${src}-thumb.webp ${image.thumbnail[0]}w, ${src}.webp ${image.width}w"
+                  sizes="(max-width: 40rem) 92vw, (max-width: 79rem) 30vw, 23rem"` : ''}
+                  width="${image.thumbnail?.[0] ?? image.width}" height="${image.thumbnail?.[1] ?? image.height}"
+                  alt="${esc(image.caption[locale])}"${index ? ' loading="lazy"' : ''} decoding="async">
+              </div>` : '';
+    return `<li data-news-slide>
+            <a class="news-wall-story" href="news/${esc(id)}/">
+              ${art}
+              <div class="news-wall-copy">
+                <time datetime="${esc(date)}">${esc(date)}</time>
+                <h3>${esc(headline)}</h3>
+                <p>${esc(summary)}</p>
+                <span class="news-wall-read" aria-hidden="true">${esc(read)} ↗</span>
+              </div>
+            </a>
+          </li>`;
+  }).join('\n          ');
+  const dots = latest.map(({ copy }, index) =>
+    `<button type="button" class="news-wall-dot" data-news-index="${index}" aria-label="${esc(copy[locale][0])}" title="${esc(copy[locale][0])}"></button>`).join('');
+  const icon = path => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
   return `
-        <section id="news" class="panel">
-          <h2>${esc(locales[locale].newsHeading)}</h2>
-          <ul class="headlines">${headlines}</ul>
-          <a href="news/">${esc(pageCopy[locale][2])} ↗</a>
-        </section>`;
+    <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
+      <div class="news-wall-heading">
+        <h2 id="home-news-title">${esc(locales[locale].newsHeading)}</h2>
+        <a href="news/">${esc(allNews)} ↗</a>
+      </div>
+      <div class="news-wall-frame">
+        <ol class="news-wall-slides" id="home-news-stories">
+          ${slides}
+        </ol>
+        <div class="news-wall-controls" data-news-controls hidden>
+          <div class="news-wall-dots" role="group" aria-label="${choose}">${dots}</div>
+          <div class="news-wall-actions">
+            <button type="button" data-news-previous aria-label="${previous}" title="${previous}" aria-controls="home-news-stories">${icon('m14 6-6 6 6 6')}</button>
+            <button type="button" data-news-toggle data-pause-label="${pause}" data-play-label="${play}" aria-controls="home-news-stories">
+              <span data-news-pause>${icon('M9 5v14m6-14v14')}</span>
+              <span data-news-play hidden>${icon('m8 5 11 7-11 7z')}</span>
+            </button>
+            <button type="button" data-news-next aria-label="${next}" title="${next}" aria-controls="home-news-stories">${icon('m10 6 6 6-6 6')}</button>
+          </div>
+        </div>
+      </div>
+      <span class="visually-hidden" role="status" data-news-status></span>
+    </section>`;
 }
