@@ -4,6 +4,46 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'steam-holiday-sale-2026',
+    date: '2026-12-18',
+    source: 'https://www.falcom.co.jp/archives/251609',
+    images: [
+      { file: 'steam-holiday-sale-2026', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized('Falcom 的 Steam 年末特賣主視覺', 'Falcom 的 Steam 年末特卖主视觉', 'ファルコムのSteamホリデーセール告知画像', 'Falcom’s Steam holiday sale artwork'),
+      },
+    ],
+    references: [
+      ['https://store.steampowered.com/app/4225980/', localized('《空之軌跡 the 2nd》Steam 商店', '《空之轨迹 the 2nd》Steam 商店', '『空の軌跡 the 2nd』Steamストア', 'Trails in the Sky 2nd Chapter on Steam')],
+      ['https://store.steampowered.com/app/3375780/', localized('《空之軌跡 the 1st》GungHo 版', '《空之轨迹 the 1st》GungHo 版', '『空の軌跡 the 1st』GungHo版', 'Trails in the Sky 1st Chapter, GungHo edition')],
+      ['https://store.steampowered.com/app/3447040/', localized('《空之軌跡 the 1st》雲豹中文版／韓文版', '《空之轨迹 the 1st》云豹中文版／韩文版', '『空の軌跡 the 1st』クラウディッドレパード中国語・韓国語版', 'Sky 1st Chapter, Clouded Leopard Chinese/Korean edition')],
+      ['https://store.steampowered.com/app/1562940/', localized('《創之軌跡》雲豹版', '《创之轨迹》云豹版', '『創の軌跡』クラウディッドレパード版', 'Trails into Reverie, Clouded Leopard edition')],
+    ],
+    sections: localized(
+      [
+        ['活動期間', 'Falcom 的 Steam 公告適用於 PC 版，自 2026 年 12 月 18 日起，至 2027 年 1 月 5 日 02:00（台北時間）截止。售價請以 Steam 帳號所在地區顯示為準。'],
+        ['折扣與適用版本', '', ['《空之軌跡 the 2nd》首次參加特賣，標準版與數位豪華版都降價 20%。豪華版含本篇與季票。', 'GungHo 發行的《空之軌跡 the 1st》標準版與數位豪華版均降價 50%。雲豹另行發行的中文／韓文版同為 50% 折扣。', '雲豹發行的《創之軌跡》降價 60%。']],
+      ],
+      [
+        ['活动时间', 'Falcom 的 Steam 公告适用于 PC 版，自 2026 年 12 月 18 日起，截至 2027 年 1 月 5 日 02:00（UTC+8）。售价以 Steam 账户所在地区显示为准。'],
+        ['折扣与适用版本', '', ['《空之轨迹 the 2nd》首次参与促销，标准版和数字豪华版均降价 20%。豪华版包含本篇及季票。', 'GungHo 发行的《空之轨迹 the 1st》标准版和数字豪华版均降价 50%。云豹另行发行的中文／韩文版同为 50% 折扣。', '云豹发行的《创之轨迹》降价 60%。']],
+      ],
+      [
+        ['開催期間', '対象はPC用Steam版。日本時間2026年12月18日から2027年1月5日午前3時まで。販売価格はSteamで利用地域の表示を確認できる。'],
+        ['割引対象', '', ['セール初登場の『空の軌跡 the 2nd』は通常版・デジタルデラックス版ともに20％引き。デラックス版はゲーム本編とシーズンパスを収録。', 'GungHo発売の『空の軌跡 the 1st』は通常版・デジタルデラックス版が50％引き。クラウディッドレパード発売の中国語・韓国語版も50％引き。', 'クラウディッドレパード発売の『創の軌跡』は60％引き。']],
+      ],
+      [
+        ['Sale period', 'Falcom lists December 18, 2026 through January 5, 2027 at 03:00 JST for the PC sale on Steam. The store displays prices for the account’s region.'],
+        ['Discounts by edition', '', ['Trails in the Sky 2nd Chapter is discounted for the first time. The standard and digital deluxe editions are both 20% off. The deluxe edition includes the game and season pass.', 'GungHo’s Trails in the Sky 1st Chapter is 50% off in its standard and digital deluxe editions. Clouded Leopard’s separate Chinese/Korean release is also 50% off.', 'Clouded Leopard’s edition of Trails into Reverie is 60% off.']],
+      ],
+    ),
+    copy: localized(
+      ['《空之軌跡 the 2nd》首次參加 Steam 特賣，兩版本降價 20%', '年末特賣同步涵蓋《空之軌跡 the 1st》和雲豹版《創之軌跡》，截至 2027 年 1 月 5 日 02:00（台北時間）。'],
+      ['《空之轨迹 the 2nd》首次参加 Steam 特卖，两版本降价 20%', '年末促销同时涵盖《空之轨迹 the 1st》和云豹版《创之轨迹》，截至 2027 年 1 月 5 日 02:00（UTC+8）。'],
+      ['『空の軌跡 the 2nd』がSteam初セール、通常版・デラックス版が20％引き', '『空の軌跡 the 1st』とクラウディッドレパード版『創の軌跡』も対象。日本時間2027年1月5日午前3時まで。'],
+      ['Trails in the Sky 2nd Chapter gets its first Steam discount', 'Both editions are 20% off. Sky 1st Chapter and Clouded Leopard’s Trails into Reverie are also included through January 5, 2027 at 03:00 JST.'],
+    ),
+  },
+  {
     id: 'falcom-shareholders-meeting-2026',
     date: '2026-12-17',
     source: 'https://www.falcom.co.jp/kai2/',
@@ -54,6 +94,99 @@ export const news = [
       ['Falcom 股东大会：《界之轨迹 II》2027 年推出，《空之轨迹 the 3rd》与《零之轨迹》确认重制', '卡尔瓦德篇完结作计划登陆 PS5、Switch 2 及 Steam。Falcom 同日确认将以全 3D 重制《空之轨迹 the 3rd》和《零之轨迹》。'],
       ['ファルコム株主総会：『界の軌跡Ⅱ』が2027年発売、『空の軌跡 the 3rd』『零の軌跡』はフルリメイクへ', 'カルバード共和国編の完結作はPS5、Switch 2、Steam向けに発売予定。同日、『空の軌跡 the 3rd』と『零の軌跡』のフル3Dリメイクも発表された。'],
       ['Falcom shareholders’ meeting: Horizon II set for 2027, Sky the 3rd and Zero remakes announced', 'The Calvard finale is coming to PS5, Switch 2, and Steam. Falcom also announced full 3D remakes of Trails in the Sky the 3rd and Trails from Zero.'],
+    ),
+  },
+  {
+    id: 'jdk-live-tokyo-2027-merch',
+    date: '2026-12-17',
+    source: 'https://www.falcom.co.jp/archives/248218',
+    images: [
+      { file: 'jdk-live-tokyo-2027', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized('Falcom jdk BAND 東京演唱會與第二波物販公告圖', 'Falcom jdk BAND 东京演唱会与第二批周边公告图', '東京公演と物販第2弾の公式告知画像', 'Official Tokyo concert and second merchandise announcement artwork'),
+      },
+      { file: 'sky-soundtrack-cover', width: 750, height: 750,
+        source: 'https://www.falcom.co.jp/jdk/2027/',
+        caption: localized('會場先行販售的《空之軌跡 the 2nd》原聲帶封面', '会场提前销售的《空之轨迹 the 2nd》原声带封面', '会場で先行販売される『空の軌跡 the 2nd』サントラのジャケット', 'Cover of the Sky 2nd Chapter soundtrack, which goes on sale early at the venue'),
+      },
+    ],
+    references: [
+      ['https://www.falcom.co.jp/jdk/2027/', localized('演唱會專頁與商品清單', '演唱会专题及商品清单', '特設サイト・物販一覧', 'Concert site and merchandise list')],
+      ['https://eplus.jp/sf/detail/4631650001-P0030001', localized('午場購票', '午场购票', '昼公演チケット', 'Afternoon show tickets')],
+      ['https://eplus.jp/sf/detail/4631660001-P0030001', localized('晚場購票', '晚场购票', '夜公演チケット', 'Evening show tickets')],
+    ],
+    sections: localized(
+      [
+        ['東京公演與入場', '2027 年 1 月 17 日在東京大塚 FUTURE 舉行，演出包含《空之軌跡 the 2nd》等作品的音樂。午場 14:30、晚場 18:30 開演，均為日本時間。每場門票含稅 7,000 日圓，入場另付 700 日圓飲品費。'],
+        ['物販時段與商品', '日本時間 12:00 至 13:00 開放無演唱會門票者入場購物。午場 13:30、晚場 17:30 開門後，購物區供該場持票者使用。', ['Falcom 攤位以 3,000 日圓先行販售《空之軌跡 the 2nd》原聲帶初回版，一般發售日為 1 月 27 日。', 'COSPA 攤位販售遊擊士及范恩解決事務所主題提袋，各 3,960 日圓。工畫堂販售《空之軌跡 the 2nd》3D 角色盲抽徽章，每枚 400 日圓。']],
+      ],
+      [
+        ['东京演出与入场', '2027 年 1 月 17 日在东京大塚 FUTURE 举行，曲目涵盖《空之轨迹 the 2nd》等作品。午场 14:30、晚场 18:30 开演，均为日本时间。每场门票含税 7,000 日元，入场另付 700 日元饮品费。'],
+        ['周边销售时段及商品', '日本时间 12:00 至 13:00 对未购演出门票的访客开放。午场 13:30、晚场 17:30 开门后，销售区仅供当场持票观众使用。', ['Falcom 展位以 3,000 日元提前销售《空之轨迹 the 2nd》原声带首发版，普通发售日为 1 月 27 日。', 'COSPA 展位销售游击士和亚克莱德事务所主题手提袋，各 3,960 日元。工画堂销售《空之轨迹 the 2nd》3D 角色随机徽章，每枚 400 日元。']],
+      ],
+      [
+        ['日程とチケット', '2027年1月17日に東京・大塚FUTUREで開催。『空の軌跡 the 2nd』などの楽曲を演奏予定。開演は昼14:30、夜18:30。各公演のチケットは税込7,000円で、入場時に別途ドリンク代700円が必要。'],
+        ['物販の時間と商品', '12:00〜13:00はチケットなしで利用可能。昼13:30、夜17:30の開場後は各回の公演チケットが必要。時刻は日本時間。', ['ファルコムは『空の軌跡 the 2nd』サントラ初回版を会場で税込3,000円で先行販売。一般発売は1月27日。', 'コスパは遊撃士とアークライド解決事務所のバッグを各3,960円で販売。工画堂スタジオの『空の軌跡 the 2nd』3D缶バッジはランダム封入で1個400円。']],
+      ],
+      [
+        ['Shows and admission', 'The concert takes place at Otsuka FUTURE in Tokyo on January 17, 2027, with music from titles including Trails in the Sky 2nd Chapter. The shows begin at 14:30 and 18:30 JST. Tickets cost ¥7,000 per show plus a ¥700 drink charge at the door.'],
+        ['Merchandise hours and highlights', 'Anyone can shop between noon and 13:00 JST. Once doors open at 13:30 or 17:30, the sales area is for ticket holders of the corresponding show.', ['Falcom will sell the first edition of the Sky 2nd Chapter soundtrack early at the venue for ¥3,000. Its general release is January 27.', 'COSPA lists Bracer and Arkride Solutions bags at ¥3,960 each. Kogado Studio lists randomly packed Sky 2nd Chapter 3D character badges at ¥400 each.']],
+      ],
+    ),
+    copy: localized(
+      ['Falcom jdk BAND 東京公演公布第二波周邊，《空之軌跡 the 2nd》原聲帶現場先賣', '1 月 17 日東京大塚兩場演出，COSPA 與工畫堂加入設攤。中午開放無演唱會門票者入場購物。'],
+      ['Falcom jdk BAND 东京演出公布第二批周边，《空之轨迹 the 2nd》原声带现场先售', '1 月 17 日在东京大塚演出两场，COSPA 与工画堂确认参展。中午允许未持演出门票的访客入场购物。'],
+      ['Falcom jdk BAND東京公演の物販第2弾、『空の軌跡 the 2nd』サントラを先行販売', '1月17日に大塚で昼夜2公演。コスパと工画堂スタジオが出店し、昼のフリー入場物販は公演チケット不要。'],
+      ['Falcom jdk BAND Tokyo concert adds merchandise and early Sky 2nd soundtrack sales', 'COSPA and Kogado Studio will join the January 17 event in Otsuka. A midday shopping window is open to visitors without a concert ticket.'],
+    ),
+  },
+  {
+    id: 'comiket-109-falcom-merch',
+    date: '2026-12-17',
+    source: 'https://www.falcom.co.jp/archives/249972',
+    images: [
+      { file: 'comiket-109', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized('Falcom 的 Comiket 109 參展公告圖', 'Falcom 的 Comiket 109 参展公告图', 'ファルコムのコミックマーケット109出展告知画像', 'Falcom’s Comic Market 109 announcement artwork'),
+      },
+      { file: 'comiket-109-sky-badges', width: 750, height: 750,
+        credit: 'Kogado Studio / Nihon Falcom',
+        caption: localized('工畫堂《空之軌跡 the 2nd》3D 角色徽章', '工画堂《空之轨迹 the 2nd》3D 角色徽章', '工画堂スタジオの『空の軌跡 the 2nd』3D缶バッジ', 'Kogado Studio’s Sky 2nd Chapter 3D character badges'),
+      },
+      { file: 'comiket-109-bbshop-lineup', width: 1060, height: 1500,
+        caption: localized('Falcom 公布的 BBshop 攤位商品一覽', 'Falcom 公布的 BBshop 展位商品一览', 'ファルコム公開のBBshopブース物販一覧', 'Falcom’s BBshop booth merchandise lineup'),
+      },
+    ],
+    references: [
+      ['https://www.comiket.co.jp/info-a/C109/C109Info.html', localized('主辦方會場與入場資訊', '主办方会场及入场信息', '準備会の開催・入場案内', 'Organizer’s venue and admission information')],
+      ['https://www.kogado.com/sw/contents/hotnews/26winter_c109_ver1.2.htm', localized('工畫堂攤位商品與贈品規則', '工画堂展位商品及赠品规则', '工画堂スタジオの物販・特典詳細', 'Kogado Studio’s lineup and purchase bonuses')],
+      ['https://www.cospa.com/nijigencospa/special/comiket/', localized('COSPA／BBshop 會場商品清單', 'COSPA／BBshop 会场商品清单', 'コスパ・BBshop会場物販情報', 'COSPA and BBshop booth lineup')],
+    ],
+    sections: localized(
+      [
+        ['日期、會場與入場', 'Comiket 109 於 2026 年 12 月 29 日至 31 日在東京 Big Sight 舉行。企業攤位每日 10:30 開放，前兩天 17:00 結束，最後一天 16:00 結束，均為日本時間。入場須持門票或腕帶式參加證。'],
+        ['工畫堂工作室｜西館 1421', '《空之軌跡 the 2nd》3D 角色盲抽徽章共 17 款，每枚 400 日圓。另有巧克力口味《the 2nd》罐裝麵包、抹茶口味《SC》罐裝麵包，各 900 日圓。單筆消費每滿 2,000 日圓隨機贈《閃之軌跡》浮雕亮面卡一款，送完為止。'],
+        ['Falcom 45 週年展 × BBshop｜南 3・4 館 122', '會場商品包括 45 週年插畫 T 恤（3,300 日圓）、壓克力藝術立牌（2,420 日圓）與《空之軌跡 the 2nd》艾絲蒂爾 T 恤（3,300 日圓）。在該攤位每消費滿 3,300 日圓隨機贈 A 或 B 款貼紙一組。以上價格均含稅。'],
+      ],
+      [
+        ['时间、场地与入场', 'Comiket 109 将于 2026 年 12 月 29 日至 31 日在东京 Big Sight 举行。企业展位每天 10:30 开放，前两天 17:00 结束，最后一天 16:00 结束，均为日本时间。入场须持门票或腕带式参加证。'],
+        ['工画堂工作室｜西馆 1421', '《空之轨迹 the 2nd》3D 角色随机徽章共 17 款，每枚 400 日元。另有巧克力味《the 2nd》罐装面包和抹茶味《SC》罐装面包，各 900 日元。单笔消费每满 2,000 日元随机赠送一款《闪之轨迹》亮面压纹卡，赠完即止。'],
+        ['Falcom 45 周年展 × BBshop｜南 3・4 馆 122', '会场商品包括 45 周年插画 T 恤（3,300 日元）、亚克力艺术立牌（2,420 日元）及《空之轨迹 the 2nd》艾丝蒂尔 T 恤（3,300 日元）。该展位每消费满 3,300 日元随机赠送 A 或 B 款贴纸一套。以上价格均含税。'],
+      ],
+      [
+        ['会場と開催時間', '2026年12月29日から31日まで東京ビッグサイトで開催。企業ブースは各日10:30に始まり、初日と2日目は17:00、最終日は16:00まで（日本時間）。入場にはチケットまたはリストバンド型参加証が必要。'],
+        ['工画堂スタジオ｜西ホール1421', '『空の軌跡 the 2nd』3D缶バッジは全17種のランダム販売で1個400円。チョコ味の『the 2nd』パン缶と抹茶味の『SC』パン缶は各900円。同一会計で2,000円ごとに『閃の軌跡』のグロスエンボスカードがランダムで1枚付き、なくなり次第終了。'],
+        ['ファルコム45周年展 × BBshop｜南3・4ホール122', '45周年イラストTシャツ（3,300円）、アクリルアートスタンド（2,420円）、『空の軌跡 the 2nd』エステルTシャツ（3,300円）などを販売。ブースでの購入額3,300円ごとに、A・Bいずれかのステッカーセットがランダムで付く。価格はいずれも税込。'],
+      ],
+      [
+        ['Dates, venue and admission', 'Comic Market 109 takes place December 29–31, 2026 at Tokyo Big Sight. Exhibitor booths open at 10:30 JST each day and close at 17:00 on the first two days and 16:00 on the last. Entry requires a ticket or admission wristband.'],
+        ['Kogado Studio | West Hall 1421', 'The Sky 2nd Chapter 3D character badges come in 17 designs and cost ¥400 per blind pack. Sky 2nd Chapter chocolate canned bread and Sky SC matcha canned bread cost ¥900 each. Each ¥2,000 spent in a single transaction earns one random Cold Steel gloss-embossed card while supplies last.'],
+        ['Falcom 45th anniversary exhibition and BBshop | South Halls 3–4, booth 122', 'Highlights include the 45th anniversary illustration T-shirt (¥3,300), acrylic art stand (¥2,420), and Sky 2nd Chapter Estelle T-shirt (¥3,300). Every ¥3,300 spent at this booth earns a randomly selected sticker set A or B. Prices include tax.'],
+      ],
+    ),
+    copy: localized(
+      ['Comiket 109 公布兩個 Falcom 周邊攤位與滿額贈品', '12 月 29 日至 31 日，工畫堂與 Falcom 45 週年展 BBshop 將在東京 Big Sight 販售《空之軌跡》等系列周邊。'],
+      ['Comiket 109 公布两个 Falcom 周边展位及满额赠品', '12 月 29 日至 31 日，工画堂和 Falcom 45 周年展 BBshop 将在东京 Big Sight 销售《空之轨迹》等系列周边。'],
+      ['コミケ109でファルコム関連グッズを販売、工画堂とBBshopが出展', '12月29日〜31日、東京ビッグサイトの2ブースで『空の軌跡』などのグッズを販売。各ブースの購入特典も公開された。'],
+      ['Falcom reveals Comic Market 109 merchandise and booth bonuses', 'Kogado Studio and the Falcom 45th anniversary BBshop will bring Trails merchandise to Tokyo Big Sight on December 29–31.'],
     ),
   },
   {
