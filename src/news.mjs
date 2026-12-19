@@ -44,6 +44,48 @@ export const news = [
     ),
   },
   {
+    id: 'cold-steel-4-aurora-stands-waves-2-3',
+    date: '2026-12-18',
+    source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora3',
+    images: [
+      { file: 'aurora-stands-wave-3', width: 750, height: 750, thumbnail: [360, 360],
+        caption: localized('《閃之軌跡 IV》「VII 班、反攻」第三彈立牌的五款設計', '《闪之轨迹 IV》“VII 班、反攻”第三弹立牌的五款设计', '『閃の軌跡IV』「Ⅶ組、反攻」第3弾のアクリルスタンド5種', 'Five acrylic stand designs shown in the third Class VII counterattack wave'),
+      },
+      { file: 'aurora-stands-wave-2', width: 750, height: 750,
+        source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora2',
+        caption: localized('第二彈的五款角色立牌與底座', '第二弹的五款角色立牌及底座', '第2弾のキャラクタースタンドと台座5種', 'Five character stands and bases shown in the second wave'),
+      },
+    ],
+    references: [
+      ['https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora2', localized('Falcom 第二彈商品頁', 'Falcom 第二弹商品页', 'ファルコムの第2弾商品情報', 'Falcom’s second-wave product page')],
+      ['https://iorinpa.thebase.in/categories/652176', localized('io・Ring 販售店家', 'io・Ring 销售店铺', 'ｉｏ・Ｒｉｎｇ取扱店', 'io・Ring retailer')],
+    ],
+    sections: localized(
+      [
+        ['兩彈發售日期', '', ['第二彈於 2026 年 12 月 15 日在日本發售。', '第三彈於 2026 年 12 月 18 日在日本發售。']],
+        ['設計與購買', '兩彈都採用《閃之軌跡 IV》的演出插畫。Falcom 的商品圖各展示五款角色立牌與底座，極光加工會隨光線強弱與觀看角度變色。商品由 io・Ring 發行並獲 Falcom 授權，售價與供貨請見販售店家。'],
+      ],
+      [
+        ['两弹发售日期', '', ['第二弹于 2026 年 12 月 15 日在日本发售。', '第三弹于 2026 年 12 月 18 日在日本发售。']],
+        ['设计与购买', '两弹均采用《闪之轨迹 IV》的演出插画。Falcom 的商品图各展示五款角色立牌及底座，极光工艺会随光线强弱和观看角度变色。商品由 io・Ring 发行并获 Falcom 授权，售价及供货请见销售店铺。'],
+      ],
+      [
+        ['各弾の発売日', '', ['第2弾は2026年12月15日発売。', '第3弾は2026年12月18日発売。']],
+        ['デザインと取扱店', 'いずれも『閃の軌跡IV』のカットインイラストを使い、商品画像にはキャラクタースタンドと台座が各弾5種ずつ掲載されている。オーロラ加工は光の強さや見る角度で色が変わる。日本ファルコムのライセンス商品で、発売元はｉｏ・Ｒｉｎｇ。価格や在庫は取扱店を参照。'],
+      ],
+      [
+        ['Release dates in Japan', '', ['Wave 2 went on sale December 15, 2026.', 'Wave 3 went on sale December 18, 2026.']],
+        ['Design and availability', 'Both waves use cut-in illustrations from Trails of Cold Steel IV. Falcom’s product photos show five character stands with matching bases per wave. The iridescent finish changes color with the light and viewing angle. io・Ring released the stands under license from Nihon Falcom. See the retailer for prices and availability.'],
+      ],
+    ),
+    copy: localized(
+      ['《閃之軌跡 IV》「VII 班、反攻」極光立牌第二、三彈發售', '日本分別於 12 月 15 日和 18 日發售兩彈。官方商品圖各展示五款角色立牌。'],
+      ['《闪之轨迹 IV》“VII 班、反攻”极光立牌第二、三弹发售', '两弹分别于 12 月 15 日和 18 日在日本发售。官方商品图各展示五款角色立牌。'],
+      ['『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第2弾・第3弾が発売', '第2弾は12月15日、第3弾は18日発売。ファルコムの商品画像で各弾5種のデザインを確認できる。'],
+      ['Cold Steel IV Class VII counterattack acrylic stand waves 2 and 3 are out', 'The waves launched in Japan on December 15 and 18. Falcom’s product photos show five character stands in each.'],
+    ),
+  },
+  {
     id: 'falcom-shareholders-meeting-2026',
     date: '2026-12-17',
     source: 'https://www.falcom.co.jp/kai2/',
@@ -58,6 +100,7 @@ export const news = [
       },
     ],
     references: [
+      ['https://www.falcom.co.jp/ir-data/20271217_1', localized('《界之軌跡 II》Falcom 正式新聞稿', '《界之轨迹 II》Falcom 正式新闻稿', '『界の軌跡Ⅱ』ファルコム公式プレスリリース', 'Falcom’s official Horizon II press release')],
       ['https://store.steampowered.com/app/5705640/', localized('Falcom 的 Steam 商店頁與語言表', 'Falcom 的 Steam 商店页及语言表', 'ファルコムのSteamストアページ・対応言語', 'Falcom’s Steam listing and language table')],
       ['https://www.falcom.co.jp/page/wp-content/uploads/2026/12/261217_IR_Traisl_FRP_ANC_JP.pdf', localized('Falcom 完全重製新聞稿', 'Falcom 完全重制新闻稿', 'フルリメイクの公式プレスリリース', 'Falcom’s remake press release')],
       ['https://www.falcom.co.jp/ir-data/20261125', localized('第 25 期股東大會召集通知', '第 25 期股东大会召集通知', '第25期定時株主総会招集通知', 'Notice of the 25th Annual General Meeting')],
