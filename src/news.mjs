@@ -44,6 +44,52 @@ export const news = [
     ),
   },
   {
+    id: 'alisa-reinford-kotobukiya-figure',
+    date: '2026-12-18',
+    source: 'https://www.falcom.co.jp/goods-data/kotobukiya_2026_03',
+    images: [
+      { file: 'alisa-kotobukiya-figure', width: 750, height: 750, thumbnail: [360, 360],
+        caption: localized('壽屋亞莉莎 1/8 模型的官方商品圖', '寿屋亚莉莎 1/8 手办的官方商品图', 'コトブキヤ製アリサの1/8フィギュア商品画像', 'Official product photo of Kotobukiya’s 1/8-scale Alisa figure'),
+      },
+      { file: 'alisa-kotobukiya-face', width: 805, height: 805,
+        caption: localized('壽屋商店限定替換表情零件', '寿屋商店限定替换表情配件', 'コトブキヤショップ限定の表情替えパーツ', 'Alternate expression part exclusive to the Kotobukiya Shop'),
+      },
+      { file: 'alisa-kotobukiya-pass-case', width: 850, height: 850,
+        caption: localized('Falcom 電擊商店限定的萊恩福爾特社票卡夾', 'Falcom 电击商店限定的莱恩福尔特公司卡套', 'ファルコム電撃ストア限定のラインフォルト社パスケース', 'Reinford Company pass case exclusive to the Falcom Dengeki Store'),
+      },
+    ],
+    references: [
+      ['https://www.kotobukiya.co.jp/product/detail/p4934054081219/', localized('壽屋規格與商品相簿', '寿屋规格及商品相册', 'コトブキヤの商品仕様と写真', 'Kotobukiya product specifications and gallery')],
+      ['https://shop.kotobukiya.co.jp/shop/arrival/arrival_schedule.aspx', localized('壽屋日本到貨日程', '寿屋日本到货日程', 'コトブキヤ入荷スケジュール', 'Kotobukiya’s Japanese arrival schedule')],
+      ['https://shop.kotobukiya.co.jp/shop/g/g4934054081219/', localized('壽屋商店商品頁', '寿屋商店商品页', 'コトブキヤショップの商品ページ', 'Kotobukiya Shop listing')],
+      ['https://store.kadokawa.co.jp/shop/g/g7015026123121/', localized('Falcom 電擊商店商品頁', 'Falcom 电击商店商品页', 'ファルコム電撃ストアの商品ページ', 'Falcom Dengeki Store listing')],
+    ],
+    sections: localized(
+      [
+        ['造型與商品規格', '壽屋以亞莉莎・萊恩福爾特從托爾茲軍官學院畢業後的樣貌製作模型，造型取自《閃之軌跡 III》至《創之軌跡》期間，呈現她架起導力弓的姿勢。模型為 1/8 比例塗裝完成品，含底座高約 205 毫米。'],
+        ['日本發售與店家特典', 'Falcom 商品頁與壽屋到貨表皆列 2026 年 12 月 18 日，定價 24,750 日圓（含稅）。壽屋商店的特典是替換表情零件，Falcom 電擊商店的特典則是萊恩福爾特社票卡夾。供貨和特典領取條件以各店商品頁為準。'],
+      ],
+      [
+        ['造型与商品规格', '寿屋以亚莉莎・莱恩福尔特从托尔兹军官学院毕业后的样貌制作手办，造型取自《闪之轨迹 III》至《创之轨迹》期间，呈现她架起导力弓的姿势。手办为 1/8 比例涂装完成品，含底座高约 205 毫米。'],
+        ['日本发售与店铺特典', 'Falcom 商品页与寿屋到货表均列 2026 年 12 月 18 日，定价 24,750 日元（含税）。寿屋商店的特典为替换表情配件，Falcom 电击商店的特典为莱恩福尔特公司卡套。供货和特典领取条件以各店商品页为准。'],
+      ],
+      [
+        ['造形と仕様', 'トールズ士官学院を卒業し、『閃の軌跡III』から『創の軌跡』に登場するアリサを、導力弓を構えた姿で立体化。1/8スケールの塗装済み完成品で、台座を含む全高は約205mm。'],
+        ['国内発売日と店舗特典', 'ファルコムの商品情報とコトブキヤの入荷表では2026年12月18日。価格は税込24,750円。コトブキヤショップでは表情替えパーツ、ファルコム電撃ストアではラインフォルト社パスケースが店舗特典。入手条件と在庫は各商品ページで確認できる。'],
+      ],
+      [
+        ['Design and specifications', 'Kotobukiya depicts Alisa Reinford after graduating from Thors Military Academy, as she appears from Trails of Cold Steel III through Trails into Reverie. The pre-painted 1/8-scale figure poses her with her Orbal Bow and stands approximately 205 mm tall with its base.'],
+        ['Japanese release and store bonuses', 'Falcom’s listing and Kotobukiya’s arrival schedule both give December 18, 2026. The Japanese list price is ¥24,750 including tax. The Kotobukiya Shop lists an alternate expression part and the Falcom Dengeki Store lists a Reinford Company pass case. Check each store for availability and bonus terms.'],
+      ],
+    ),
+    copy: localized(
+      ['壽屋亞莉莎・萊恩福爾特 1/8 模型在日本發售', '以《閃之軌跡 III》至《創之軌跡》的畢業後造型立體化，含稅 24,750 日圓。壽屋與 Falcom 電擊商店各有不同特典。'],
+      ['寿屋亚莉莎・莱恩福尔特 1/8 手办在日本发售', '采用《闪之轨迹 III》至《创之轨迹》中毕业后的造型，含税 24,750 日元。寿屋与 Falcom 电击商店各有不同特典。'],
+      ['コトブキヤのアリサ・ラインフォルト1/8フィギュアが発売', '『閃の軌跡III』から『創の軌跡』に登場する姿を立体化。税込24,750円で、コトブキヤショップとファルコム電撃ストアにはそれぞれ異なる特典がある。'],
+      ['Kotobukiya’s 1/8-scale Alisa Reinford figure launches in Japan', 'The figure depicts her post-graduation design from Cold Steel III through Trails into Reverie and costs ¥24,750. Two stores offer different purchase bonuses.'],
+    ),
+  },
+  {
     id: 'cold-steel-4-aurora-stands-waves-2-3',
     date: '2026-12-18',
     source: 'https://www.falcom.co.jp/goods-data/iorinpa_2026_sen4_acstand_aurora3',
