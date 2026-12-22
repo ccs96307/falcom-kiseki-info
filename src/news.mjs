@@ -4,15 +4,58 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'dengeki-game-live-trails-2026-12-24',
+    date: '2026-12-21',
+    source: 'https://www.falcom.co.jp/archives/253754',
+    images: [
+      { file: 'dengekigame-live-2026-12-24', width: 960, height: 540, thumbnail: [360, 203], credit: 'Dengeki Online / Nihon Falcom',
+        caption: localized('電擊遊戲直播 2026 冬季特別節目第二夜宣傳圖', '电击游戏直播 2026 冬季特别节目第二夜宣传图', '電撃ゲームライブ2026年冬スペシャル第2夜の告知画像', 'Promotional image for night two of the 2026 Dengeki Game Live winter special'),
+      },
+    ],
+    references: [
+      ['https://dengekionline.com/article/202612/97783', localized('電擊 Online 官方節目表', '电击 Online 官方节目表', '電撃オンラインの公式番組表', 'Dengeki Online’s official schedule')],
+      ['https://www.youtube.com/watch?v=8lcNKJase1k', localized('YouTube 官方直播', 'YouTube 官方直播', 'YouTube公式配信', 'Official YouTube stream')],
+    ],
+    sections: localized(
+      [
+        ['收看時間', '12 月 24 日《電擊遊戲直播》冬季特別節目於台北時間 17:50 開始（日本時間 18:50）。「電擊 Falcom 研究所」預計於台北時間 21:00 登場（日本時間 22:00）。各單元時間可能前後調整。'],
+        ['軌跡專題', '主辦方預告將整理 12 月 17 日公布的《界之軌跡 II -Welcome to NO WORLD-》、《空之軌跡 the 3rd》與《零之軌跡》完全重製消息，另介紹周邊並示範《空之軌跡 the 2nd》線上抽獎。'],
+      ],
+      [
+        ['收看时间', '12 月 24 日《电击游戏直播》冬季特别节目于 17:50（UTC+8，日本时间 18:50）开始。“电击 Falcom 研究所”预计于 21:00（UTC+8，日本时间 22:00）登场。各环节时间可能调整。'],
+        ['轨迹专题', '主办方预告将整理 12 月 17 日公布的《界之轨迹 II -Welcome to NO WORLD-》以及《空之轨迹 the 3rd》《零之轨迹》完全重制消息，另将介绍周边并演示《空之轨迹 the 2nd》线上抽奖。'],
+      ],
+      [
+        ['配信日時', '12月24日の冬スペシャルは日本時間18:50に配信開始。「電撃ファルコム研究所 出張版」は22:00からの予定。各コーナーの開始時刻は前後する場合がある。'],
+        ['軌跡特集の内容', '12月17日に発表された『界の軌跡Ⅱ -Welcome to NO WORLD-』と、『空の軌跡 the 3rd』『零の軌跡』のフルリメイク情報を振り返る。グッズ紹介や『空の軌跡 the 2nd』のオンラインくじ実演も予定されている。'],
+      ],
+      [
+        ['When and where to watch', 'The December 24 winter special starts on YouTube at 18:50 JST (17:50 in Taipei). The Falcom segment is scheduled for 22:00 JST (21:00 in Taipei). Segment start times may shift.'],
+        ['Trails lineup', 'Dengeki will recap the December 17 announcements for Trails beyond the Horizon II -Welcome to NO WORLD- and the full remakes of Trails in the Sky the 3rd and Trails from Zero. The segment will also cover merchandise and demo the Sky 2nd Chapter online lottery.'],
+      ],
+    ),
+    copy: localized(
+      ['12 月 24 日電擊直播將介紹《界之軌跡 II》與兩款重製作', 'Falcom 專題預計台北時間 21:00 播出，另有《空之軌跡 the 2nd》線上抽獎示範。'],
+      ['12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品', 'Falcom 专题预计 21:00（UTC+8）播出，另有《空之轨迹 the 2nd》线上抽奖演示。'],
+      ['12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介', 'ファルコム特集は日本時間22:00からの予定。『空の軌跡 the 2nd』オンラインくじの実演も。'],
+      ['December 24 Dengeki stream to cover Horizon II and two Trails remakes', 'The Falcom segment is set for 22:00 JST, with a Sky 2nd Chapter online lottery demo.'],
+    ),
+  },
+  {
     id: 'steam-holiday-sale-2026',
     date: '2026-12-18',
     source: 'https://www.falcom.co.jp/archives/251609',
     images: [
+      { file: 'console-holiday-sale-2026', width: 960, height: 540, thumbnail: [360, 203],
+        caption: localized('Falcom 更新的主機與 Steam 年末特賣圖', 'Falcom 更新的主机与 Steam 年末特卖图', '家庭用ゲーム機とSteam向けの更新版セール画像', 'Updated Falcom holiday sale artwork for consoles and Steam'),
+      },
       { file: 'steam-holiday-sale-2026', width: 960, height: 540, thumbnail: [360, 203],
         caption: localized('Falcom 的 Steam 年末特賣主視覺', 'Falcom 的 Steam 年末特卖主视觉', 'ファルコムのSteamホリデーセール告知画像', 'Falcom’s Steam holiday sale artwork'),
       },
     ],
     references: [
+      ['https://store.playstation.com/ja-jp/concept/10017650', localized('《空之軌跡 the 2nd》日本 PS Store', '《空之轨迹 the 2nd》日本 PS Store', '『空の軌跡 the 2nd』国内PS Store', 'Sky 2nd Chapter on Japan’s PlayStation Store')],
+      ['https://store-jp.nintendo.com/item/software/D70010000132462', localized('《空之軌跡 the 2nd》日本 Switch 2 商店', '《空之轨迹 the 2nd》日本 Switch 2 商店', '『空の軌跡 the 2nd』国内Switch 2 Edition', 'Sky 2nd Chapter Switch 2 Edition on Japan’s Nintendo Store')],
       ['https://store.steampowered.com/app/4225980/', localized('《空之軌跡 the 2nd》Steam 商店', '《空之轨迹 the 2nd》Steam 商店', '『空の軌跡 the 2nd』Steamストア', 'Trails in the Sky 2nd Chapter on Steam')],
       ['https://store.steampowered.com/app/3375780/', localized('《空之軌跡 the 1st》GungHo 版', '《空之轨迹 the 1st》GungHo 版', '『空の軌跡 the 1st』GungHo版', 'Trails in the Sky 1st Chapter, GungHo edition')],
       ['https://store.steampowered.com/app/3447040/', localized('《空之軌跡 the 1st》雲豹中文版／韓文版', '《空之轨迹 the 1st》云豹中文版／韩文版', '『空の軌跡 the 1st』クラウディッドレパード中国語・韓国語版', 'Sky 1st Chapter, Clouded Leopard Chinese/Korean edition')],
@@ -20,27 +63,31 @@ export const news = [
     ],
     sections: localized(
       [
+        ['12 月 21 日更新｜日本主機商店', '日本 PS Store（PS5）與 Nintendo eShop 的活動從 12 月 21 日開始，至 2027 年 1 月 8 日 22:59（台北時間）結束。', ['《空之軌跡 the 2nd》降價 20%，《the 1st》降價 50%。PS5 與 Switch 的標準版、數位豪華版均適用，Switch 2 Edition 也列入標準版折扣。', 'Switch 版《創之軌跡》、《閃之軌跡 I：改》與《II：改》降價 60%，《閃之軌跡 III》與《IV》降價 76%。']],
         ['活動期間', 'Falcom 的 Steam 公告適用於 PC 版，自 2026 年 12 月 18 日起，至 2027 年 1 月 5 日 02:00（台北時間）截止。售價請以 Steam 帳號所在地區顯示為準。'],
         ['折扣與適用版本', '', ['《空之軌跡 the 2nd》首次參加特賣，標準版與數位豪華版都降價 20%。豪華版含本篇與季票。', 'GungHo 發行的《空之軌跡 the 1st》標準版與數位豪華版均降價 50%。雲豹另行發行的中文／韓文版同為 50% 折扣。', '雲豹發行的《創之軌跡》降價 60%。']],
       ],
       [
+        ['12 月 21 日更新｜日本主机商店', '日本 PS Store（PS5）和 Nintendo eShop 从 12 月 21 日开始促销，截至 2027 年 1 月 8 日 22:59（UTC+8）。', ['《空之轨迹 the 2nd》降价 20%，《the 1st》降价 50%。PS5 与 Switch 的标准版、数字豪华版均适用，Switch 2 Edition 也列入标准版折扣。', 'Switch 版《创之轨迹》《闪之轨迹 I：改》《II：改》降价 60%，《闪之轨迹 III》和《IV》降价 76%。']],
         ['活动时间', 'Falcom 的 Steam 公告适用于 PC 版，自 2026 年 12 月 18 日起，截至 2027 年 1 月 5 日 02:00（UTC+8）。售价以 Steam 账户所在地区显示为准。'],
         ['折扣与适用版本', '', ['《空之轨迹 the 2nd》首次参与促销，标准版和数字豪华版均降价 20%。豪华版包含本篇及季票。', 'GungHo 发行的《空之轨迹 the 1st》标准版和数字豪华版均降价 50%。云豹另行发行的中文／韩文版同为 50% 折扣。', '云豹发行的《创之轨迹》降价 60%。']],
       ],
       [
+        ['12月21日追記｜国内の家庭用ゲーム機向けセール', 'PS Store（PS5）とニンテンドーeショップでは12月21日から2027年1月8日23:59（日本時間）まで。', ['『空の軌跡 the 2nd』は20％引き、『the 1st』は50％引き。PS5・Switchの通常版とデジタルデラックス版、Switch 2 Editionの通常版が対象。', 'Switch版の『創の軌跡』『閃の軌跡Ⅰ：改』『Ⅱ：改』は60％引き。『閃の軌跡Ⅲ』『Ⅳ』は76％引き。']],
         ['開催期間', '対象はPC用Steam版。日本時間2026年12月18日から2027年1月5日午前3時まで。販売価格はSteamで利用地域の表示を確認できる。'],
         ['割引対象', '', ['セール初登場の『空の軌跡 the 2nd』は通常版・デジタルデラックス版ともに20％引き。デラックス版はゲーム本編とシーズンパスを収録。', 'GungHo発売の『空の軌跡 the 1st』は通常版・デジタルデラックス版が50％引き。クラウディッドレパード発売の中国語・韓国語版も50％引き。', 'クラウディッドレパード発売の『創の軌跡』は60％引き。']],
       ],
       [
+        ['December 21 update | Japanese console stores', 'The Japanese PlayStation Store (PS5) and Nintendo eShop sales run from December 21 through January 8, 2027 at 23:59 JST.', ['Sky 2nd Chapter is 20% off and 1st Chapter is 50% off. The discounts cover the standard and digital deluxe editions on PS5 and Switch, plus the standard Switch 2 Editions.', 'On Switch, Trails into Reverie and the Kai editions of Cold Steel I and II are 60% off. Cold Steel III and IV are 76% off.']],
         ['Sale period', 'Falcom lists December 18, 2026 through January 5, 2027 at 03:00 JST for the PC sale on Steam. The store displays prices for the account’s region.'],
         ['Discounts by edition', '', ['Trails in the Sky 2nd Chapter is discounted for the first time. The standard and digital deluxe editions are both 20% off. The deluxe edition includes the game and season pass.', 'GungHo’s Trails in the Sky 1st Chapter is 50% off in its standard and digital deluxe editions. Clouded Leopard’s separate Chinese/Korean release is also 50% off.', 'Clouded Leopard’s edition of Trails into Reverie is 60% off.']],
       ],
     ),
     copy: localized(
-      ['《空之軌跡 the 2nd》首次參加 Steam 特賣，兩版本降價 20%', '年末特賣同步涵蓋《空之軌跡 the 1st》和雲豹版《創之軌跡》，截至 2027 年 1 月 5 日 02:00（台北時間）。'],
-      ['《空之轨迹 the 2nd》首次参加 Steam 特卖，两版本降价 20%', '年末促销同时涵盖《空之轨迹 the 1st》和云豹版《创之轨迹》，截至 2027 年 1 月 5 日 02:00（UTC+8）。'],
-      ['『空の軌跡 the 2nd』がSteam初セール、通常版・デラックス版が20％引き', '『空の軌跡 the 1st』とクラウディッドレパード版『創の軌跡』も対象。日本時間2027年1月5日午前3時まで。'],
-      ['Trails in the Sky 2nd Chapter gets its first Steam discount', 'Both editions are 20% off. Sky 1st Chapter and Clouded Leopard’s Trails into Reverie are also included through January 5, 2027 at 03:00 JST.'],
+      ['《空之軌跡 the 2nd》年末特賣降價 20%，日本 PS5 與 Switch 版也加入', 'Steam 自 12 月 18 日開跑。日本主機商店自 12 月 21 日加入，另有《空之軌跡 the 1st》與《閃之軌跡》等折扣。'],
+      ['《空之轨迹 the 2nd》年末特卖降价 20%，日本 PS5 与 Switch 版也加入', 'Steam 自 12 月 18 日开跑。日本主机商店自 12 月 21 日加入，另有《空之轨迹 the 1st》与《闪之轨迹》等折扣。'],
+      ['『空の軌跡 the 2nd』が20％引き、国内PS5・Switchもホリデーセールに', 'Steamは12月18日、国内の家庭用ゲーム機向けは12月21日開始。『空の軌跡 the 1st』や『閃の軌跡』も割引対象。'],
+      ['Sky 2nd Chapter is 20% off on Steam and Japanese console stores', 'Steam’s sale began December 18. Japanese console stores joined on December 21 with discounts on Sky 1st Chapter and other Trails games.'],
     ),
   },
   {
