@@ -35,9 +35,9 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=9c3b2c4464f0"
+  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=d15982c9dd16"
     data-bgm-title="女神の唄 -Instrumental Ver.-" data-bgm-mute="BGMをミュート" data-bgm-enable="BGMを再生">
-    <link rel="stylesheet" href="../assets/news-wall.css?v=b3d5094bd26d">
+    <link rel="stylesheet" href="../assets/news-wall.css?v=bb4e8083d646">
 
     <section class="wiki-masthead">
       <div class="wrap">
@@ -58,7 +58,7 @@
 
     <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
       <div class="news-wall-heading">
-        <h2 id="home-news-title">軌跡シリーズのニュース</h2>
+        <h2 id="home-news-title">最新ニュース</h2>
         <a href="news/">ニュース一覧 ↗</a>
       </div>
       <div class="news-wall-frame">
@@ -149,11 +149,15 @@
             </a>
           </li>
         </ol>
+        <div class="news-wall-progress" data-news-progress hidden aria-hidden="true"><span></span></div>
         <div class="news-wall-controls" data-news-controls hidden>
-          <div class="news-wall-dots" role="group" aria-label="ニュースを切り替える"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="『空の軌跡 the 2nd』オンラインくじが販売開始、缶バッジ全種セットの企画も" title="『空の軌跡 the 2nd』オンラインくじが販売開始、缶バッジ全種セットの企画も"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介" title="12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="『空の軌跡 the 2nd』が20％引き、国内PS5・Switchもホリデーセールに" title="『空の軌跡 the 2nd』が20％引き、国内PS5・Switchもホリデーセールに"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="コトブキヤのアリサ・ラインフォルト1/8フィギュアが発売" title="コトブキヤのアリサ・ラインフォルト1/8フィギュアが発売"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第2弾・第3弾が発売" title="『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第2弾・第3弾が発売"></button></div>
+          <div class="news-wall-position">
+            <span class="news-wall-count" data-news-count aria-hidden="true">01 / 05</span>
+            <div class="news-wall-dots" role="group" aria-label="ニュースを切り替える"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="1 / 5: 『空の軌跡 the 2nd』オンラインくじが販売開始、缶バッジ全種セットの企画も" title="『空の軌跡 the 2nd』オンラインくじが販売開始、缶バッジ全種セットの企画も"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="2 / 5: 12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介" title="12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="3 / 5: 『空の軌跡 the 2nd』が20％引き、国内PS5・Switchもホリデーセールに" title="『空の軌跡 the 2nd』が20％引き、国内PS5・Switchもホリデーセールに"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="4 / 5: コトブキヤのアリサ・ラインフォルト1/8フィギュアが発売" title="コトブキヤのアリサ・ラインフォルト1/8フィギュアが発売"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="5 / 5: 『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第2弾・第3弾が発売" title="『閃の軌跡IV』「Ⅶ組、反攻」オーロラアクリルスタンド第2弾・第3弾が発売"></button></div>
+          </div>
           <div class="news-wall-actions">
             <button type="button" data-news-previous aria-label="前のニュース" title="前のニュース" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
-            <button type="button" data-news-toggle data-pause-label="ニュースの自動再生を停止" data-play-label="ニュースの自動再生を開始" aria-controls="home-news-stories">
+            <button type="button" data-news-toggle aria-label="ニュースの自動再生を開始" data-pause-label="ニュースの自動再生を停止" data-play-label="ニュースの自動再生を開始" aria-controls="home-news-stories">
               <span data-news-pause><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></span>
               <span data-news-play hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></span>
             </button>
