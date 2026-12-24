@@ -11,10 +11,10 @@ const pageCopy = {
 
 const imageSourceLabel = { 'zh-Hant': '圖片來源', 'zh-Hans': '图片来源', ja: '画像出典', en: 'Image source' };
 const wallCopy = {
-  'zh-Hant': ['上一則新聞', '下一則新聞', '暫停新聞輪播', '播放新聞輪播', '切換新聞'],
-  'zh-Hans': ['上一条新闻', '下一条新闻', '暂停新闻轮播', '播放新闻轮播', '切换新闻'],
-  ja: ['前のニュース', '次のニュース', 'ニュースの自動再生を停止', 'ニュースの自動再生を開始', 'ニュースを切り替える'],
-  en: ['Previous story', 'Next story', 'Pause news rotation', 'Start news rotation', 'Choose a story'],
+  'zh-Hant': ['最新新聞', '上一則新聞', '下一則新聞', '暫停新聞輪播', '播放新聞輪播', '切換新聞'],
+  'zh-Hans': ['最新新闻', '上一条新闻', '下一条新闻', '暂停新闻轮播', '播放新闻轮播', '切换新闻'],
+  ja: ['最新ニュース', '前のニュース', '次のニュース', 'ニュースの自動再生を停止', 'ニュースの自動再生を開始', 'ニュースを切り替える'],
+  en: ['Latest news', 'Previous story', 'Next story', 'Pause news rotation', 'Start news rotation', 'Choose a story'],
 };
 
 function renderNewsImage(locale, image, articleSource, root, thumbnailLink, lead = false) {
@@ -97,8 +97,9 @@ export function renderNewsArticle(locale, { id, date, source, copy, sections, re
 
 export function renderNewsPreview(locale) {
   const [, , allNews, read] = pageCopy[locale];
-  const [previous, next, pause, play, choose] = wallCopy[locale].map(esc);
-  const latest = news.toSorted((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+  const [heading, previous, next, pause, play, choose] = wallCopy[locale].map(esc);
+  // The shared archive already sorts by publication date, newest first.
+  const latest = news.slice(0, 5);
   const root = pageRoot(locale, '');
   const slides = latest.map(({ id, date, copy, images = [] }, index) => {
     const [headline, summary] = copy[locale];
@@ -124,23 +125,27 @@ export function renderNewsPreview(locale) {
           </li>`;
   }).join('\n          ');
   const dots = latest.map(({ copy }, index) =>
-    `<button type="button" class="news-wall-dot" data-news-index="${index}" aria-label="${esc(copy[locale][0])}" title="${esc(copy[locale][0])}"></button>`).join('');
+    `<button type="button" class="news-wall-dot" data-news-index="${index}" aria-label="${index + 1} / ${latest.length}: ${esc(copy[locale][0])}" title="${esc(copy[locale][0])}"></button>`).join('');
   const icon = path => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
   return `
     <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
       <div class="news-wall-heading">
-        <h2 id="home-news-title">${esc(locales[locale].newsHeading)}</h2>
+        <h2 id="home-news-title">${heading}</h2>
         <a href="news/">${esc(allNews)} ↗</a>
       </div>
       <div class="news-wall-frame">
         <ol class="news-wall-slides" id="home-news-stories">
           ${slides}
         </ol>
+        <div class="news-wall-progress" data-news-progress hidden aria-hidden="true"><span></span></div>
         <div class="news-wall-controls" data-news-controls hidden>
-          <div class="news-wall-dots" role="group" aria-label="${choose}">${dots}</div>
+          <div class="news-wall-position">
+            <span class="news-wall-count" data-news-count aria-hidden="true">01 / ${String(latest.length).padStart(2, '0')}</span>
+            <div class="news-wall-dots" role="group" aria-label="${choose}">${dots}</div>
+          </div>
           <div class="news-wall-actions">
             <button type="button" data-news-previous aria-label="${previous}" title="${previous}" aria-controls="home-news-stories">${icon('m14 6-6 6 6 6')}</button>
-            <button type="button" data-news-toggle data-pause-label="${pause}" data-play-label="${play}" aria-controls="home-news-stories">
+            <button type="button" data-news-toggle aria-label="${play}" data-pause-label="${pause}" data-play-label="${play}" aria-controls="home-news-stories">
               <span data-news-pause>${icon('M9 5v14m6-14v14')}</span>
               <span data-news-play hidden>${icon('m8 5 11 7-11 7z')}</span>
             </button>

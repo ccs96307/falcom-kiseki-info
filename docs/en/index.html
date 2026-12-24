@@ -35,9 +35,9 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=9c3b2c4464f0"
+  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=d15982c9dd16"
     data-bgm-title="Megami no Uta (Instrumental)" data-bgm-mute="Mute background music" data-bgm-enable="Play background music">
-    <link rel="stylesheet" href="../assets/news-wall.css?v=b3d5094bd26d">
+    <link rel="stylesheet" href="../assets/news-wall.css?v=bb4e8083d646">
 
     <section class="wiki-masthead">
       <div class="wrap">
@@ -58,7 +58,7 @@
 
     <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
       <div class="news-wall-heading">
-        <h2 id="home-news-title">Trails series news</h2>
+        <h2 id="home-news-title">Latest news</h2>
         <a href="news/">All news ↗</a>
       </div>
       <div class="news-wall-frame">
@@ -149,11 +149,15 @@
             </a>
           </li>
         </ol>
+        <div class="news-wall-progress" data-news-progress hidden aria-hidden="true"><span></span></div>
         <div class="news-wall-controls" data-news-controls hidden>
-          <div class="news-wall-dots" role="group" aria-label="Choose a story"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="Trails in the Sky 2nd Chapter lottery opens alongside a full badge-set giveaway" title="Trails in the Sky 2nd Chapter lottery opens alongside a full badge-set giveaway"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="December 24 Dengeki stream to cover Horizon II and two Trails remakes" title="December 24 Dengeki stream to cover Horizon II and two Trails remakes"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="Sky 2nd Chapter is 20% off on Steam and Japanese console stores" title="Sky 2nd Chapter is 20% off on Steam and Japanese console stores"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="Kotobukiya’s 1/8-scale Alisa Reinford figure launches in Japan" title="Kotobukiya’s 1/8-scale Alisa Reinford figure launches in Japan"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="Cold Steel IV Class VII counterattack acrylic stand waves 2 and 3 are out" title="Cold Steel IV Class VII counterattack acrylic stand waves 2 and 3 are out"></button></div>
+          <div class="news-wall-position">
+            <span class="news-wall-count" data-news-count aria-hidden="true">01 / 05</span>
+            <div class="news-wall-dots" role="group" aria-label="Choose a story"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="1 / 5: Trails in the Sky 2nd Chapter lottery opens alongside a full badge-set giveaway" title="Trails in the Sky 2nd Chapter lottery opens alongside a full badge-set giveaway"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="2 / 5: December 24 Dengeki stream to cover Horizon II and two Trails remakes" title="December 24 Dengeki stream to cover Horizon II and two Trails remakes"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="3 / 5: Sky 2nd Chapter is 20% off on Steam and Japanese console stores" title="Sky 2nd Chapter is 20% off on Steam and Japanese console stores"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="4 / 5: Kotobukiya’s 1/8-scale Alisa Reinford figure launches in Japan" title="Kotobukiya’s 1/8-scale Alisa Reinford figure launches in Japan"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="5 / 5: Cold Steel IV Class VII counterattack acrylic stand waves 2 and 3 are out" title="Cold Steel IV Class VII counterattack acrylic stand waves 2 and 3 are out"></button></div>
+          </div>
           <div class="news-wall-actions">
             <button type="button" data-news-previous aria-label="Previous story" title="Previous story" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
-            <button type="button" data-news-toggle data-pause-label="Pause news rotation" data-play-label="Start news rotation" aria-controls="home-news-stories">
+            <button type="button" data-news-toggle aria-label="Start news rotation" data-pause-label="Pause news rotation" data-play-label="Start news rotation" aria-controls="home-news-stories">
               <span data-news-pause><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></span>
               <span data-news-play hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></span>
             </button>

@@ -35,9 +35,9 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=9c3b2c4464f0"
+  <main id="main" tabindex="-1" data-enhancer="../assets/news-wall.js?v=d15982c9dd16"
     data-bgm-title="女神之歌（器乐版）" data-bgm-mute="静音背景音乐" data-bgm-enable="播放背景音乐">
-    <link rel="stylesheet" href="../assets/news-wall.css?v=b3d5094bd26d">
+    <link rel="stylesheet" href="../assets/news-wall.css?v=bb4e8083d646">
 
     <section class="wiki-masthead">
       <div class="wrap">
@@ -58,7 +58,7 @@
 
     <section id="news" class="wrap news-wall" data-news-wall aria-labelledby="home-news-title">
       <div class="news-wall-heading">
-        <h2 id="home-news-title">轨迹系列新闻</h2>
+        <h2 id="home-news-title">最新新闻</h2>
         <a href="news/">查看全部新闻 ↗</a>
       </div>
       <div class="news-wall-frame">
@@ -149,11 +149,15 @@
             </a>
           </li>
         </ol>
+        <div class="news-wall-progress" data-news-progress hidden aria-hidden="true"><span></span></div>
         <div class="news-wall-controls" data-news-controls hidden>
-          <div class="news-wall-dots" role="group" aria-label="切换新闻"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="《空之轨迹 the 2nd》线上抽奖已开卖，另有全套徽章转发抽奖" title="《空之轨迹 the 2nd》线上抽奖已开卖，另有全套徽章转发抽奖"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品" title="12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="《空之轨迹 the 2nd》年末特卖降价 20%，日本 PS5 与 Switch 版也加入" title="《空之轨迹 the 2nd》年末特卖降价 20%，日本 PS5 与 Switch 版也加入"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="寿屋亚莉莎・莱恩福尔特 1/8 手办在日本发售" title="寿屋亚莉莎・莱恩福尔特 1/8 手办在日本发售"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="《闪之轨迹 IV》“VII 班、反攻”极光立牌第二、三弹发售" title="《闪之轨迹 IV》“VII 班、反攻”极光立牌第二、三弹发售"></button></div>
+          <div class="news-wall-position">
+            <span class="news-wall-count" data-news-count aria-hidden="true">01 / 05</span>
+            <div class="news-wall-dots" role="group" aria-label="切换新闻"><button type="button" class="news-wall-dot" data-news-index="0" aria-label="1 / 5: 《空之轨迹 the 2nd》线上抽奖已开卖，另有全套徽章转发抽奖" title="《空之轨迹 the 2nd》线上抽奖已开卖，另有全套徽章转发抽奖"></button><button type="button" class="news-wall-dot" data-news-index="1" aria-label="2 / 5: 12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品" title="12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品"></button><button type="button" class="news-wall-dot" data-news-index="2" aria-label="3 / 5: 《空之轨迹 the 2nd》年末特卖降价 20%，日本 PS5 与 Switch 版也加入" title="《空之轨迹 the 2nd》年末特卖降价 20%，日本 PS5 与 Switch 版也加入"></button><button type="button" class="news-wall-dot" data-news-index="3" aria-label="4 / 5: 寿屋亚莉莎・莱恩福尔特 1/8 手办在日本发售" title="寿屋亚莉莎・莱恩福尔特 1/8 手办在日本发售"></button><button type="button" class="news-wall-dot" data-news-index="4" aria-label="5 / 5: 《闪之轨迹 IV》“VII 班、反攻”极光立牌第二、三弹发售" title="《闪之轨迹 IV》“VII 班、反攻”极光立牌第二、三弹发售"></button></div>
+          </div>
           <div class="news-wall-actions">
             <button type="button" data-news-previous aria-label="上一条新闻" title="上一条新闻" aria-controls="home-news-stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
-            <button type="button" data-news-toggle data-pause-label="暂停新闻轮播" data-play-label="播放新闻轮播" aria-controls="home-news-stories">
+            <button type="button" data-news-toggle aria-label="播放新闻轮播" data-pause-label="暂停新闻轮播" data-play-label="播放新闻轮播" aria-controls="home-news-stories">
               <span data-news-pause><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg></span>
               <span data-news-play hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></span>
             </button>
