@@ -54,8 +54,8 @@ export const news = [
       ],
     ),
     copy: localized(
-      ['近藤季洋：《界之軌跡 II》幾乎全員回歸，重製先做《空之軌跡 the 3rd》', '12 月 24 日電擊直播中，近藤表示共和國篇絕大多數角色將再度登場。《空之軌跡 the 3rd》將與《界之軌跡 II》並行開發，之後再做《零之軌跡》。'],
-      ['近藤季洋：《界之轨迹 II》几乎全员回归，重制先做《空之轨迹 the 3rd》', '12 月 24 日电击直播中，近藤表示共和国篇绝大多数角色将再度登场。《空之轨迹 the 3rd》将与《界之轨迹 II》并行开发，之后再做《零之轨迹》。'],
+      ['近藤季洋：《界之軌跡 II》共和國篇角色幾乎全員回歸，重製先做《空之軌跡 the 3rd》', '12 月 24 日電擊直播中，近藤表示共和國篇絕大多數角色將再度登場。《空之軌跡 the 3rd》將與《界之軌跡 II》並行開發，之後再做《零之軌跡》。'],
+      ['近藤季洋：《界之轨迹 II》共和国篇角色几乎全员回归，重制先做《空之轨迹 the 3rd》', '12 月 24 日电击直播中，近藤表示共和国篇绝大多数角色将再度登场。《空之轨迹 the 3rd》将与《界之轨迹 II》并行开发，之后再做《零之轨迹》。'],
       ['『界の軌跡Ⅱ』に共和国編のほぼ全員が再登場、リメイクは『空の軌跡 the 3rd』から', '12月24日の電撃ゲームライブで近藤季洋社長が開発方針を説明。『界の軌跡Ⅱ』と並行して『空の軌跡 the 3rd』を進め、その後に『零の軌跡』に着手する。'],
       ['Almost the entire Calvard cast will return in Horizon II, Kondo says', 'In his December 24 message, Kondo said work on the Sky the 3rd remake will overlap with Horizon II. The Zero remake will follow.'],
     ),
@@ -103,7 +103,7 @@ export const news = [
     source: 'https://www.falcom.co.jp/archives/252587',
     images: [
       { file: 'okcoffee-altina-2027', width: 960, height: 540, thumbnail: [360, 203], credit: 'OK COFFEE / Nihon Falcom',
-        caption: localized('OK COFFEE 可可與《空之軌跡 the 2nd》玻璃鑰匙圈新品公告圖', 'OK COFFEE 可可与《空之轨迹 the 2nd》玻璃钥匙扣新品公告图', 'OK COFFEEのココアと『空の軌跡 the 2nd』ガラスキーホルダーの告知画像', 'OK COFFEE announcement for the cocoa and Sky 2nd Chapter glass key rings'),
+        caption: localized('OK COFFEE《空之軌跡 the 2nd》四款玻璃鑰匙圈宣傳圖', 'OK COFFEE《空之轨迹 the 2nd》四款玻璃钥匙扣宣传图', 'OK COFFEE『空の軌跡 the 2nd』ガラスキーホルダー4種の告知画像', 'OK COFFEE’s four new Sky 2nd Chapter glass key rings'),
       },
     ],
     references: [
