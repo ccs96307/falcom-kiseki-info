@@ -4,6 +4,139 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'dengeki-game-live-trails-2026-12-24',
+    date: '2026-12-24',
+    source: 'https://dengekionline.com/article/202612/98513',
+    images: [
+      { file: 'dengeki-kondo-dec24-sky', width: 1200, height: 675, thumbnail: [360, 203], credit: 'Dengeki Online / Nihon Falcom',
+        caption: localized('電擊刊載的《空之軌跡》約書亞與艾絲蒂爾畫面', '电击刊载的《空之轨迹》约修亚与艾丝蒂尔画面', '電撃オンライン掲載のヨシュアとエステルの場面', 'Joshua and Estelle in a scene from Trails in the Sky published by Dengeki Online'),
+      },
+      { file: 'dengeki-kondo-dec24-third', width: 728, height: 1000, credit: 'Dengeki Online / Nihon Falcom',
+        caption: localized('原版《空之軌跡 the 3rd》主視覺', '原版《空之轨迹 the 3rd》主视觉', 'オリジナル版『空の軌跡 the 3rd』のビジュアル', 'Key art from the original Trails in the Sky the 3rd'),
+      },
+      { file: 'dengeki-kondo-dec24-zero', width: 728, height: 1000, credit: 'Dengeki Online / Nihon Falcom',
+        caption: localized('原版《零之軌跡》主視覺', '原版《零之轨迹》主视觉', 'オリジナル版『零の軌跡』のビジュアル', 'Key art from the original Trails from Zero'),
+      },
+      { file: 'dengekigame-live-2026-12-24', source: 'https://www.falcom.co.jp/archives/253754', width: 960, height: 540, thumbnail: [360, 203], credit: 'Dengeki Online / Nihon Falcom',
+        caption: localized('電擊遊戲直播 2026 冬季特別節目第二夜宣傳圖', '电击游戏直播 2026 冬季特别节目第二夜宣传图', '電撃ゲームライブ2026年冬スペシャル第2夜の告知画像', 'Promotional image for night two of the 2026 Dengeki Game Live winter special'),
+      },
+    ],
+    references: [
+      ['https://www.falcom.co.jp/archives/252410', localized('Falcom 公布的發售年份與平台', 'Falcom 公布的发售年份与平台', '日本ファルコムの発売年・対応機種発表', 'Falcom’s release window and platforms')],
+      ['https://www.falcom.co.jp/archives/253754', localized('Falcom 12 月 21 日節目預告', 'Falcom 12 月 21 日节目预告', '12月21日の番組告知', 'Falcom’s December 21 program announcement')],
+      ['https://dengekionline.com/article/202612/97783', localized('電擊 Online 官方節目表', '电击 Online 官方节目表', '電撃オンラインの公式番組表', 'Dengeki Online’s official schedule')],
+      ['https://www.youtube.com/watch?v=8lcNKJase1k', localized('YouTube 官方直播', 'YouTube 官方直播', 'YouTube公式配信', 'Official YouTube stream')],
+    ],
+    sections: localized(
+      [
+        ['哪些角色會回來？', '近藤季洋在 12 月 24 日的電擊直播中表示，共和國篇至今登場的人物幾乎都會回歸，還會有人首次參戰。他沒有逐一公布名單，也未說明哪些角色可供操作。'],
+        ['為什麼隔了三年？', '近藤說，團隊在製作《空之軌跡》重製版時就已著手籌備共和國篇結局。除了穿插重製作，串起眾多人物的劇本也花了不少時間。如今前期準備已就緒，團隊正集中開發《界之軌跡 II》。Falcom 預定於 2027 年在 Switch 2、PS5 和 Steam 推出，確切日期尚未公布。'],
+        ['兩款重製作的先後順序', '《空之軌跡 the 3rd》將與《界之軌跡 II》並行開發。《零之軌跡》則排在 the 3rd 之後，兩款重製作不會同時開工。近藤希望玩家不必等上五、六年，但沒有承諾發售年份。'],
+        ['節目回看', '12 月 21 日公布的冬季特別節目於 12 月 24 日台北時間 17:50 開播。想看近藤談開發進度，可從原訂 21:00（日本時間 22:00）的「電擊 Falcom 研究所」單元找起。'],
+      ],
+      [
+        ['哪些角色会回归？', '近藤季洋在 12 月 24 日的电击直播中表示，共和国篇至今登场的人物几乎都会回归，还有人首次参战。他没有逐一公布名单，也未说明哪些角色可供操作。'],
+        ['为什么相隔三年？', '近藤说，团队在制作《空之轨迹》重制版时就已着手筹备共和国篇结局。除了穿插重制作品，串起众多人物的剧本也花了不少时间。如今前期准备已就绪，团队正集中开发《界之轨迹 II》。Falcom 计划于 2027 年在 Switch 2、PS5 和 Steam 推出，具体日期尚未公布。'],
+        ['两款重制作品的开发顺序', '《空之轨迹 the 3rd》将与《界之轨迹 II》并行开发。《零之轨迹》则排在 the 3rd 之后，两款重制作品不会同时开工。近藤希望玩家不必等上五六年，但没有承诺发售年份。'],
+        ['节目回看', '12 月 21 日公布的冬季特别节目于 12 月 24 日 17:50（UTC+8）开播。想看近藤谈开发进度，可从原定 21:00（UTC+8，日本时间 22:00）的“电击 Falcom 研究所”环节找起。'],
+      ],
+      [
+        ['共和国編の顔ぶれ', '12月24日の電撃ゲームライブで近藤季洋社長は、共和国編に登場してきた人物のほぼ全員が再登場し、今回初めて参戦する人物もいると語った。個別の名前や操作できるキャラクターの一覧は示していない。'],
+        ['前作から約3年を要する理由', '『空の軌跡』のリメイクと並行して、共和国編を締めくくるシナリオを練ってきた。リメイクを挟んだこと以上に物語の規模が制作期間に影響したという。準備が整い、『界の軌跡Ⅱ』の開発が本格化している。Switch 2、PS5、Steamで2027年発売予定。具体的な発売日は未発表。'],
+        ['リメイクはまずthe 3rdから', '『界の軌跡Ⅱ』の開発と並行して『空の軌跡 the 3rd』を進め、その後に『零の軌跡』に取りかかる。近藤社長は5、6年も待たせたくないと話したが、リメイク2作の発売年は示していない。'],
+        ['アーカイブの目安', '12月21日に告知された冬スペシャル第2夜は24日18:50（日本時間）に開始。「電撃ファルコム研究所 出張版」の予定時刻は22:00だった。'],
+      ],
+      [
+        ['Who is coming back?', 'In a December 24 message on Dengeki Game Live, Falcom president Toshihiro Kondo said nearly everyone introduced in the Calvard arc will return. Some characters will join the fight for the first time. He did not name them or give a playable roster.'],
+        ['Why the three-year gap?', 'While working on the Sky remakes, Falcom was also writing the conclusion to the Calvard arc. Kondo attributed the wait more to the scale of the story than to the intervening remakes. With preparations complete, the studio is concentrating on Horizon II. It is slated for Switch 2, PS5 and Steam in 2027, with no exact date yet.'],
+        ['Which remake comes first?', 'Work on Trails in the Sky the 3rd will run alongside Horizon II. Trails from Zero will follow rather than starting alongside the other remake. Kondo hopes to avoid a five- or six-year wait but gave no release year for either remake.'],
+        ['Finding the message in the replay', 'Announced December 21, the winter special began at 18:50 JST on December 24. The Falcom segment was scheduled for 22:00 JST (21:00 Taipei time).'],
+      ],
+    ),
+    copy: localized(
+      ['近藤季洋：《界之軌跡 II》幾乎全員回歸，重製先做《空之軌跡 the 3rd》', '12 月 24 日電擊直播中，近藤表示共和國篇絕大多數角色將再度登場。《空之軌跡 the 3rd》將與《界之軌跡 II》並行開發，之後再做《零之軌跡》。'],
+      ['近藤季洋：《界之轨迹 II》几乎全员回归，重制先做《空之轨迹 the 3rd》', '12 月 24 日电击直播中，近藤表示共和国篇绝大多数角色将再度登场。《空之轨迹 the 3rd》将与《界之轨迹 II》并行开发，之后再做《零之轨迹》。'],
+      ['『界の軌跡Ⅱ』に共和国編のほぼ全員が再登場、リメイクは『空の軌跡 the 3rd』から', '12月24日の電撃ゲームライブで近藤季洋社長が開発方針を説明。『界の軌跡Ⅱ』と並行して『空の軌跡 the 3rd』を進め、その後に『零の軌跡』に着手する。'],
+      ['Almost the entire Calvard cast will return in Horizon II, Kondo says', 'In his December 24 message, Kondo said work on the Sky the 3rd remake will overlap with Horizon II. The Zero remake will follow.'],
+    ),
+  },
+  {
+    id: 'famitsu-kai2-no1977',
+    date: '2026-12-23',
+    source: 'https://www.famitsu.com/article/202612/98308',
+    images: [
+      { file: 'famitsu-kai2-no1977', width: 1200, height: 675, thumbnail: [360, 203], credit: 'Famitsu / Nihon Falcom',
+        caption: localized('《週刊 Fami 通》第 1977 期《界之軌跡 II》專題預告畫面', '《周刊 Fami 通》第 1977 期《界之轨迹 II》专题预告画面', '週刊ファミ通第1977号の『界の軌跡Ⅱ』特集予告画像', 'Horizon II feature preview from Weekly Famitsu No. 1977'),
+      },
+    ],
+    references: [
+      ['https://www.falcom.co.jp/kai2/', localized('《界之軌跡 II》官方網站', '《界之轨迹 II》官网', '『界の軌跡Ⅱ』公式サイト', 'Official Japanese game site')],
+    ],
+    sections: localized(
+      [
+        ['序章與遊戲畫面', '編輯部於 12 月 23 日公布專題預告。12 月 24 日在日本發售的第 1977 期是 2027 年 1 月 7 日、14 日合併號。專題前半以遊戲截圖搭配故事序章，介紹從《黎之軌跡》展開的共和國篇如何走向結局。'],
+        ['近藤季洋訪談談了什麼？', '後半由製作人近藤季洋談《界之軌跡 II》、兩款完全重製作《空之軌跡 the 3rd》與《零之軌跡》，以及 Falcom 自 2027 年起的作品規劃。網路預告只列出討論主題，完整問答收錄於雜誌。'],
+      ],
+      [
+        ['序章与游戏画面', '编辑部于 12 月 23 日公布专题预告。12 月 24 日在日本发售的第 1977 期是 2027 年 1 月 7 日、14 日合刊。专题前半以游戏截图搭配故事序章，介绍从《黎之轨迹》展开的共和国篇如何走向结局。'],
+        ['近藤季洋访谈谈了什么？', '后半由制作人近藤季洋谈《界之轨迹 II》、两款完全重制作品《空之轨迹 the 3rd》和《零之轨迹》，以及 Falcom 自 2027 年起的作品规划。网络预告只列出讨论主题，完整问答收录于杂志。'],
+      ],
+      [
+        ['序章を画面写真とともに紹介', '12月23日に編集部が予告した第1977号は、12月24日発売の2027年1月7・14日合併号。特集前半では『黎の軌跡』に始まる共和国編の完結作について、物語の導入を画面写真とともに紹介する。'],
+        ['近藤季洋プロデューサーへの取材', '後半は『界の軌跡Ⅱ』のほか、『空の軌跡 the 3rd』と『零の軌跡』のフルリメイク、2027年以降のファルコム作品の展望を取り上げる。ウェブ予告は取材テーマの紹介で、詳しい受け答えは本誌に掲載されている。'],
+      ],
+      [
+        ['The prologue in screenshots', 'Famitsu published its preview on December 23. Issue 1977 went on sale in Japan on December 24 despite carrying the January 7 and 14, 2027 double-issue dates. The first half pairs screenshots with the opening of the game that closes the Calvard arc begun in Trails through Daybreak.'],
+        ['Inside the interview', 'Producer Toshihiro Kondo discusses Horizon II, the full remakes of Trails in the Sky the 3rd and Trails from Zero, and Falcom’s plans for 2027 and beyond. The online preview outlines the topics; the full interview appears in the magazine.'],
+      ],
+    ),
+    copy: localized(
+      ['《週刊 Fami 通》第 1977 期刊出《界之軌跡 II》序章與近藤專訪', '12 月 24 日發售的合併號以遊戲畫面介紹共和國篇完結作，訪談也涵蓋《空之軌跡 the 3rd》與《零之軌跡》重製計畫。'],
+      ['《周刊 Fami 通》第 1977 期刊登《界之轨迹 II》序章与近藤专访', '12 月 24 日发售的合刊以游戏画面介绍共和国篇完结作，访谈也涵盖《空之轨迹 the 3rd》和《零之轨迹》重制计划。'],
+      ['週刊ファミ通第1977号に『界の軌跡Ⅱ』の序章と近藤季洋氏のインタビューを掲載', '12月24日発売の合併号では、共和国編完結作の画面写真に加え、『空の軌跡 the 3rd』『零の軌跡』のリメイクについても扱う。'],
+      ['Weekly Famitsu No. 1977 features the Horizon II prologue and a Kondo interview', 'The December 24 issue pairs screenshots with the opening of the Calvard finale. The interview also covers the Sky the 3rd and Zero remakes.'],
+    ),
+  },
+  {
+    id: 'okcoffee-altina-sky-2027',
+    date: '2026-12-23',
+    source: 'https://www.falcom.co.jp/archives/252587',
+    images: [
+      { file: 'okcoffee-altina-2027', width: 960, height: 540, thumbnail: [360, 203], credit: 'OK COFFEE / Nihon Falcom',
+        caption: localized('OK COFFEE 可可與《空之軌跡 the 2nd》玻璃鑰匙圈新品公告圖', 'OK COFFEE 可可与《空之轨迹 the 2nd》玻璃钥匙扣新品公告图', 'OK COFFEEのココアと『空の軌跡 the 2nd』ガラスキーホルダーの告知画像', 'OK COFFEE announcement for the cocoa and Sky 2nd Chapter glass key rings'),
+      },
+    ],
+    references: [
+      ['https://okcoffeeroastery.com/collections/falcom_kiseki_series', localized('OK COFFEE 軌跡聯名商店', 'OK COFFEE 轨迹联名商店', 'OK COFFEE 軌跡シリーズ通販', 'OK COFFEE Trails storefront')],
+      ['https://x.com/okcoffee_/status/2135661775223972144', localized('品牌可可公告', '品牌可可公告', 'ココアの公式告知', 'Cocoa announcement')],
+      ['https://x.com/okcoffee_/status/2135662219438284946', localized('四款鑰匙圈公告', '四款钥匙扣公告', '追加4種の公式告知', 'Key ring announcement')],
+    ],
+    sections: localized(
+      [
+        ['開賣時間', 'Falcom 於 12 月 23 日公布筒井商店旗下 OK COFFEE 的聯名新品。兩類商品將於 2027 年 1 月 15 日（五）台北時間 17:00、日本時間 18:00 開賣。'],
+        ['可可與四款玻璃鑰匙圈', '可可《黒兎のあたたかな時間》以《創之軌跡》的亞爾緹娜為靈感。《空之軌跡 the 2nd》玻璃鑰匙圈系列則追加克蘿賽、阿加特、緹妲與凱文四款。Falcom 公告未列售價或海外配送範圍，下單前請查看商店商品頁。'],
+      ],
+      [
+        ['开售时间', 'Falcom 于 12 月 23 日公布筒井商店旗下 OK COFFEE 的联名新品。两类商品将于 2027 年 1 月 15 日（周五）17:00（UTC+8，日本时间 18:00）开售。'],
+        ['可可与四款玻璃钥匙扣', '可可《黒兎のあたたかな時間》以《创之轨迹》的亚尔缇娜为灵感。《空之轨迹 the 2nd》玻璃钥匙扣系列新增科洛丝、阿加特、提妲与凯文四款。Falcom 公告未列出售价或海外配送范围，下单前请查看商店商品页。'],
+      ],
+      [
+        ['販売日時', '12月23日に日本ファルコムが発表した筒井商店のOK COFFEEとのコラボ商品は、2027年1月15日（金）18:00（日本時間）から販売される。'],
+        ['ココアと追加のガラスキーホルダー', '『創の軌跡』のアルティナをイメージしたココアの名前は《黒兎のあたたかな時間》。『空の軌跡 the 2nd』のガラスキーホルダーにはクローゼ、アガット、ティータ、ケビンの4人が加わる。公式告知には価格や海外配送の記載がないため、購入時は通販ページを確認したい。'],
+      ],
+      [
+        ['When sales start', 'Falcom announced the additions to Tsutsui Shoten’s OK COFFEE range on December 23. Both products go on sale on Friday, January 15, 2027 at 18:00 JST (17:00 in Taipei).'],
+        ['One cocoa and four more key rings', 'The cocoa, sold as 黒兎のあたたかな時間, takes its inspiration from Altina in Trails into Reverie. Kloe, Agate, Tita and Kevin join the Trails in the Sky 2nd Chapter glass key ring collection. Check the storefront for prices and shipping destinations, which Falcom did not list in its announcement.'],
+      ],
+    ),
+    copy: localized(
+      ['OK COFFEE 推出亞爾緹娜可可，《空之軌跡 the 2nd》玻璃鑰匙圈新增四款', '克蘿賽、阿加特、緹妲與凱文加入鑰匙圈系列，與《創之軌跡》主題可可同於 2027 年 1 月 15 日開賣。'],
+      ['OK COFFEE 推出亚尔缇娜可可，《空之轨迹 the 2nd》玻璃钥匙扣新增四款', '科洛丝、阿加特、提妲与凯文加入钥匙扣系列，与《创之轨迹》主题可可同于 2027 年 1 月 15 日开售。'],
+      ['OK COFFEEにアルティナのココアと『空の軌跡 the 2nd』のガラスキーホルダー4種が登場', 'クローゼ、アガット、ティータ、ケビンの4種と『創の軌跡』のココアが2027年1月15日に発売される。'],
+      ['OK COFFEE adds Altina cocoa and four Sky 2nd Chapter glass key rings', 'Kloe, Agate, Tita and Kevin join the collection on January 15, 2027, alongside a cocoa inspired by Altina from Trails into Reverie.'],
+    ),
+  },
+  {
     id: 'sky-2nd-kujibikido-2026',
     date: '2026-12-22',
     source: 'https://www.falcom.co.jp/archives/249663',
@@ -63,44 +196,6 @@ export const news = [
       ['《空之轨迹 the 2nd》线上抽奖已开卖，另有全套徽章转发抽奖', '奖品包括玲与艾丝蒂尔主题杯碟套装。日本场次于 12 月 22 日开卖，截至 2027 年 1 月 21 日 15:59（UTC+8）。'],
       ['『空の軌跡 the 2nd』オンラインくじが販売開始、缶バッジ全種セットの企画も', 'レンとエステルのカップ＆ソーサーなどが当たる。国内販売は12月22日開始、2027年1月21日16:59（日本時間）まで。'],
       ['Trails in the Sky 2nd Chapter lottery opens alongside a full badge-set giveaway', 'The Japanese lottery featuring Renne and Estelle cup-and-saucer sets opened December 22 and runs through January 21, 2027 at 16:59 JST.'],
-    ),
-  },
-  {
-    id: 'dengeki-game-live-trails-2026-12-24',
-    date: '2026-12-21',
-    source: 'https://www.falcom.co.jp/archives/253754',
-    images: [
-      { file: 'dengekigame-live-2026-12-24', width: 960, height: 540, thumbnail: [360, 203], credit: 'Dengeki Online / Nihon Falcom',
-        caption: localized('電擊遊戲直播 2026 冬季特別節目第二夜宣傳圖', '电击游戏直播 2026 冬季特别节目第二夜宣传图', '電撃ゲームライブ2026年冬スペシャル第2夜の告知画像', 'Promotional image for night two of the 2026 Dengeki Game Live winter special'),
-      },
-    ],
-    references: [
-      ['https://dengekionline.com/article/202612/97783', localized('電擊 Online 官方節目表', '电击 Online 官方节目表', '電撃オンラインの公式番組表', 'Dengeki Online’s official schedule')],
-      ['https://www.youtube.com/watch?v=8lcNKJase1k', localized('YouTube 官方直播', 'YouTube 官方直播', 'YouTube公式配信', 'Official YouTube stream')],
-    ],
-    sections: localized(
-      [
-        ['收看時間', '12 月 24 日《電擊遊戲直播》冬季特別節目於台北時間 17:50 開始（日本時間 18:50）。「電擊 Falcom 研究所」預計於台北時間 21:00 登場（日本時間 22:00）。各單元時間可能前後調整。'],
-        ['軌跡專題', '主辦方預告將整理 12 月 17 日公布的《界之軌跡 II -Welcome to NO WORLD-》、《空之軌跡 the 3rd》與《零之軌跡》完全重製消息，另介紹周邊並示範《空之軌跡 the 2nd》線上抽獎。'],
-      ],
-      [
-        ['收看时间', '12 月 24 日《电击游戏直播》冬季特别节目于 17:50（UTC+8，日本时间 18:50）开始。“电击 Falcom 研究所”预计于 21:00（UTC+8，日本时间 22:00）登场。各环节时间可能调整。'],
-        ['轨迹专题', '主办方预告将整理 12 月 17 日公布的《界之轨迹 II -Welcome to NO WORLD-》以及《空之轨迹 the 3rd》《零之轨迹》完全重制消息，另将介绍周边并演示《空之轨迹 the 2nd》线上抽奖。'],
-      ],
-      [
-        ['配信日時', '12月24日の冬スペシャルは日本時間18:50に配信開始。「電撃ファルコム研究所 出張版」は22:00からの予定。各コーナーの開始時刻は前後する場合がある。'],
-        ['軌跡特集の内容', '12月17日に発表された『界の軌跡Ⅱ -Welcome to NO WORLD-』と、『空の軌跡 the 3rd』『零の軌跡』のフルリメイク情報を振り返る。グッズ紹介や『空の軌跡 the 2nd』のオンラインくじ実演も予定されている。'],
-      ],
-      [
-        ['When and where to watch', 'The December 24 winter special starts on YouTube at 18:50 JST (17:50 in Taipei). The Falcom segment is scheduled for 22:00 JST (21:00 in Taipei). Segment start times may shift.'],
-        ['Trails lineup', 'Dengeki will recap the December 17 announcements for Trails beyond the Horizon II -Welcome to NO WORLD- and the full remakes of Trails in the Sky the 3rd and Trails from Zero. The segment will also cover merchandise and demo the Sky 2nd Chapter online lottery.'],
-      ],
-    ),
-    copy: localized(
-      ['12 月 24 日電擊直播將介紹《界之軌跡 II》與兩款重製作', 'Falcom 專題預計台北時間 21:00 播出，另有《空之軌跡 the 2nd》線上抽獎示範。'],
-      ['12 月 24 日电击直播将介绍《界之轨迹 II》与两款重制作品', 'Falcom 专题预计 21:00（UTC+8）播出，另有《空之轨迹 the 2nd》线上抽奖演示。'],
-      ['12月24日の電撃ゲームライブで『界の軌跡Ⅱ』とリメイク2作を紹介', 'ファルコム特集は日本時間22:00からの予定。『空の軌跡 the 2nd』オンラインくじの実演も。'],
-      ['December 24 Dengeki stream to cover Horizon II and two Trails remakes', 'The Falcom segment is set for 22:00 JST, with a Sky 2nd Chapter online lottery demo.'],
     ),
   },
   {
