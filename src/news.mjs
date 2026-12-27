@@ -4,6 +4,44 @@ function localized(zhHant, zhHans, ja, en) {
 
 export const news = [
   {
+    id: 'kaiyodo-estelle-revoltech-release-2026',
+    date: '2026-12-25',
+    source: 'https://kaiyodo.co.jp/items/revoltech/nr127/',
+    images: [
+      { file: 'kaiyodo-estelle-sc', width: 1200, height: 1200, thumbnail: [360, 360], credit: 'Kaiyodo / Nihon Falcom',
+        caption: localized('海洋堂《空之軌跡 SC》艾絲蒂爾・布萊特 Revoltech 商品樣品圖', '海洋堂《空之轨迹 SC》艾丝蒂尔・布莱特 Revoltech 商品样品图', '海洋堂のリボルテック エステル・ブライト『空の軌跡SC』Ver. 商品サンプル', 'Kaiyodo’s Revoltech Estelle Bright: Trails in the Sky SC version, sample image'),
+      },
+    ],
+    references: [
+      ['https://www.falcom.co.jp/goods-data/kyd_2026_estelle', localized('Falcom 授權商品資料', 'Falcom 授权商品资料', '日本ファルコムの商品情報', 'Falcom’s licensed merchandise listing')],
+      ['https://x.com/kaiyodo_PR', localized('海洋堂官方社群', '海洋堂官方社交账号', '海洋堂公式X', 'Kaiyodo’s official X account')],
+    ],
+    sections: localized(
+      [
+        ['日本發售與售價', '海洋堂宣布《英雄傳說 空之軌跡 SC》版艾絲蒂爾・布萊特 Revoltech 可動人偶於 12 月 25 日在日本推出。官方商品頁列價 11,000 日圓（含稅），高約 140 毫米。海外販售與庫存請洽各地店家。'],
+        ['配件與限定預購特典', '人偶附六款替換手、四款替換臉、棍棒、火焰特效、約書亞的口琴及展示架。海洋堂直營店曾為指定期限內的預購提供眨眼臉；期限為 2026 年 6 月 19 日 15:00（日本時間），並非一般版固定配件。'],
+      ],
+      [
+        ['日本发售与售价', '海洋堂宣布《英雄传说 空之轨迹 SC》版艾丝蒂尔・布莱特 Revoltech 可动人偶于 12 月 25 日在日本推出。官方商品页标价 11,000 日元（含税），高约 140 毫米。海外销售与库存请询问当地店铺。'],
+        ['配件与限定预购特典', '人偶附六款替换手、四款替换脸、棍棒、火焰特效、约修亚的口琴及展示架。海洋堂直营店曾为指定期限内的预购提供眨眼脸；期限为 2026 年 6 月 19 日 15:00（日本时间），并非普通版固定配件。'],
+      ],
+      [
+        ['発売日と価格', '海洋堂は『英雄伝説 空の軌跡SC』版のリボルテック エステル・ブライトを12月25日に国内発売。税込11,000円、全高約140mm。海外販売や在庫は各販売店に確認したい。'],
+        ['付属品と予約特典', '交換用手首6種、交換用表情4種、棍棒、炎のエフェクト、ヨシュアのハーモニカ、台座が付属する。直営店のウィンク顔は6月19日15時（日本時間）までの予約特典で、通常版の付属品ではない。'],
+      ],
+      [
+        ['Japanese release and price', 'Kaiyodo announced the Revoltech Estelle Bright figure in her Trails in the Sky SC outfit on sale in Japan on December 25. Its listed price is ¥11,000 including tax, and it stands about 140 mm tall. Check local retailers for overseas availability.'],
+        ['Accessories and former preorder bonus', 'The figure includes six optional hands, four optional faces, a staff, flame effect, Joshua’s harmonica and a display stand. A winking face was offered for qualifying Kaiyodo direct-store preorders through June 19, 2026 at 15:00 JST; it is not a standard accessory.'],
+      ],
+    ),
+    copy: localized(
+      ['海洋堂艾絲蒂爾・布萊特 Revoltech 可動人偶於日本發售', '《空之軌跡 SC》版 12 月 25 日推出，含稅 11,000 日圓，附棍棒、火焰特效與約書亞的口琴。'],
+      ['海洋堂艾丝蒂尔・布莱特 Revoltech 可动人偶于日本发售', '《空之轨迹 SC》版 12 月 25 日推出，含税 11,000 日元，附棍棒、火焰特效与约修亚的口琴。'],
+      ['リボルテック エステル・ブライト『空の軌跡SC』Ver.が発売', '12月25日発売、税込11,000円。棍棒や炎のエフェクト、ヨシュアのハーモニカが付属する。'],
+      ['Kaiyodo releases the Trails in the Sky SC Estelle Bright Revoltech figure', 'The ¥11,000 figure went on sale in Japan on December 25 with a staff, flame effect and Joshua’s harmonica.'],
+    ),
+  },
+  {
     id: 'dengeki-game-live-trails-2026-12-24',
     date: '2026-12-24',
     source: 'https://dengekionline.com/article/202612/98513',
