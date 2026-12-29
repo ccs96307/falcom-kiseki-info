@@ -26,6 +26,7 @@ const storyReferences = {
   daybreak: loreSources.daybreakStory[1],
   'daybreak-2': loreSources.daybreak2Story[1],
   horizon: falcom + '/kai/story/',
+  'horizon-sequel': falcom + '/kai2/',
   nayuta: 'https://www.nisamerica.com/games/legend-nayuta-boundless-trails',
   'ys-vs-trails': falcom + '/ys_vs_sora/top.html',
   akatsuki: falcom + '/license-data/userjoy',
@@ -76,6 +77,13 @@ export function renderGameWiki(locale, game) {
   const references = [
     [t.reference, storyReferences[game.id] ?? game.source],
     ...(links ? [[t.steamStore, links.store]] : []),
+    ...(game.id === 'horizon-sequel' ? [
+      [{ 'zh-Hant': 'Falcom 正式發表', 'zh-Hans': 'Falcom 正式发表', ja: 'ファルコムの正式発表', en: 'Falcom’s announcement' }[locale], 'https://www.falcom.co.jp/ir-data/20271217_1'],
+      [{ 'zh-Hant': 'Steam 商店', 'zh-Hans': 'Steam 商店', ja: 'Steamストア', en: 'Steam store' }[locale], 'https://store.steampowered.com/app/5705640/'],
+      [{ 'zh-Hant': '近藤季洋電擊直播訪談', 'zh-Hans': '近藤季洋电击直播访谈', ja: '電撃ゲームライブの近藤社長コメント', en: 'Kondo’s Dengeki Game Live message' }[locale], 'https://dengekionline.com/article/202612/98513'],
+      [{ 'zh-Hant': '股東大會與續作新聞整理', 'zh-Hans': '股东大会与续作新闻整理', ja: '株主総会・続編ニュース', en: 'Shareholders’ meeting and sequel coverage' }[locale], '../../news/falcom-shareholders-meeting-2026/'],
+      [{ 'zh-Hant': '近藤季洋談角色回歸與重製', 'zh-Hans': '近藤季洋谈角色回归与重制', ja: '近藤社長の開発方針コメント', en: 'Kondo on returning characters and remakes' }[locale], '../../news/dengeki-game-live-trails-2026-12-24/'],
+    ] : []),
   ];
   const story = `
       <section id="story" class="panel wiki-article">

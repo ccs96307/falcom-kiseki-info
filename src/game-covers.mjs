@@ -37,6 +37,12 @@ export const gameCovers = {
   daybreak: steamCover(2138610),
   'daybreak-2': steamCover(2668430),
   horizon: steamCover(3316940, 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3316940/b0313637ada94f14979cf3712552feb50b6aa393/header.jpg'),
+  'horizon-sequel': {
+    source: 'https://www.falcom.co.jp/ir-data/20271217_1',
+    credit: 'Nihon Falcom',
+    width: 1200,
+    height: 1200,
+  },
   nayuta: steamCover(1668530),
   'ys-vs-trails': steamCover(1794880),
   akatsuki: trailerCover('eVdVKOOuRec', 'USERJOY JAPAN'),
