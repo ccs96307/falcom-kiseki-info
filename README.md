@@ -23,6 +23,19 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 角色立繪按作品管理於 `src/portraits.mjs`，依作品首發日期由新到舊排列，並連回各自的官方角色頁。確認登場的作品個別列出佐證，背景設定提及的作品會另外標示。各篇章擴充資料維護在 `src/lore-expansion.mjs` 與 `src/timeline-expansion.mjs`。
 
+## 獎盃查核與防雷
+
+每次更新平台資料、教學或分級後執行：
+
+```sh
+node src/build.mjs
+node src/audit-trophies.mjs
+```
+
+加上輸出路徑（例如 `node src/audit-trophies.mjs /tmp/trails.csv`）可匯出含劇透的四語逐列工作表，請勿放進公開的 `docs/`。檢核對照 Steam App ID、按平台合併的 PSN 組、已收錄的 Switch 紀錄對照表，並檢查四語條目順序、條件、教學、引用、章節跳轉及遮罩一致性。跨版本共通目標會分列；Switch 遊戲內獎勵門檻另計。檢核不代表實機解鎖驗證。
+
+新增資料時，須在 `src/trophy-guidance.mjs` 引入具體解法，在 `src/trophy-spoilers.mjs` 核對各版本 ID，另確認操作說明有沒有提到劇情。請勿以顯示順序連接不同版次。完成進度按作品、版本和原始資料鍵寫入瀏覽器本機儲存，不同步至伺服器，也不記住劇透展開狀態。
+
 ## GitHub Pages
 
 [GitHub Pages](https://github.com/ccs96307/falcom-kiseki-info/settings/pages) 從 `gh-pages` 根目錄發布。網站網址為 [ccs96307.github.io/falcom-kiseki-info](https://ccs96307.github.io/falcom-kiseki-info/)。

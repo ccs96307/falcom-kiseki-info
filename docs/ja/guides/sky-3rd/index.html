@@ -13,19 +13,20 @@
   <meta name="description" content="進行順に時限依頼、取り逃しやすい収集物、実績の条件を確認できる。対応する版と出典を各項目に記載。">
   <meta name="theme-color" content="#121e2b">
   <title>空の軌跡 the 3rd · 章別収集・トロフィー | 軌跡アーカイブ</title>
+  <link rel="icon" href="../../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-3rd/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-3rd/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-3rd/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-3rd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/sky-3rd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-3rd/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-sky-3rd">
   <a class="skip" href="#main">メインコンテンツへ移動</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../../ja/"><span class="mark" aria-hidden="true">✦</span><span>軌跡アーカイブ</span></a>
+      <a class="brand" href="../../../ja/"><span class="mark" aria-hidden="true"></span><span>軌跡アーカイブ</span></a>
       <nav class="sections" aria-label="軌跡アーカイブ"><a href="../../../ja/games/">作品</a><a href="../../../ja/timeline/">年表</a><a href="../../../ja/characters/">人物</a><a href="../../../ja/story/">物語</a><a href="../../../ja/guides/" aria-current="location">攻略・実績</a><a href="../../../ja/news/">ニュース</a><a href="../../../ja/#merch">グッズ</a></nav>
       <nav class="languages" aria-label="サイトの言語">
         <a href="../../../guides/sky-3rd/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
@@ -35,516 +36,977 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神の唄 -Instrumental Ver.-" data-bgm-mute="BGMをミュート" data-bgm-enable="BGMを再生">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/sky-3rd/"><img src="../../../assets/covers/sky-3rd.webp" alt="作品ページ"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>空の軌跡 the 3rd</h1>
-        <p>トロフィー・実績一覧 · 章の目次</p>
+        <p>トロフィー・実績一覧 · 章の目次</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="章別収集・トロフィー"><a href="../">攻略索引</a><a href="../../games/sky-3rd/">作品ページ</a><a href="#trophies">トロフィー・実績一覧</a><a href="#chapters">章の目次</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="sky-3rd" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">トロフィー・実績一覧</h2>
-    <p class="wiki-note">隠し条件・ネタバレあり。プレイする版を開いて参照。</p>
+    <p class="wiki-note">ネタバレは項目ごとに表示できます。閉じた内容は検索対象外です。</p>
     <nav class="wiki-toc" aria-label="トロフィー・実績一覧">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">プレイヤー攻略と議論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="取得済み" hidden>
+      <select aria-label="全バージョン"><option value="">全バージョン</option></select>
       <label for="trophy-search">実績・トロフィーを検索</label>
       <input type="search" id="trophy-search" placeholder="名称・条件・版で検索" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 未取得のみ</label>
+      <button type="button">絞り込み解除</button>
+      <small class="save-note" data-error="チェックを保存できません。">チェックはこのブラウザーにのみ保存。</small>
       <span role="status" data-trophy-results data-label="{n}件が見つかりました"></span>
     </div>
+
     <ul class="trophy-warnings"><li>オリジナル版はSteam実績、EvolutionはPS Vitaトロフィー。PS5・Switch・Switch 2のネイティブ版は未確認。 <a href="https://www.falcom.co.jp/games-data/sora3rdevo">製品情報 ↗</a></li></ul>
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam実績</h3>
       <p>選択言語が提供されない実績は配信版の原文を表示。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-436670">
     <summary><strong>Steam · 436670</strong><span>26件</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">Steam ↗</a> · <a href="https://store.steampowered.com/app/436670/">製品情報 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="CLEARPROLOGUE">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Gralsritter</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>序章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch0">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Phantasma</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第1章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>第1話で月の扉1が開く。前編だけ見た場合は後編を残していると記録。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch1">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Otherworldly Capital</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第2章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>ギルド3階で月2、城前・教会2階・空中庭園で星1〜3を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch2">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Golden Road, Silver Road</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第3章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>最初のマップの北東で星4、北西で月3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch3">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Dark Stigma</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第4章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>北エリア北西の足場に星5。別の最初のマップの南西から南へ行くと月4。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch4">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Labyrinth of Shadows and Light</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第5章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>星7は最初のマップ南東、星8は次のマップの中央。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch5">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Guardians&#39; Trials</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第6章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>女子寮で星9と月5。緑・青のカード部屋で星10・11、司令部1階で星12。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch6">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Distant Flames</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第7章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch7">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Future We Dream Of</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終章をクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>深淵B20に星15。全扉を回収する際は、最終条件で開く星14も確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#finale">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARSTARDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Starry-Eyed</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>星の扉をすべてクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の深淵最下部でレンを連れ星の扉15へ。他の扉をすべて終えたら黒の方舟の聖堂で星の扉14を開く。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の深淵最下部でレンを連れ星の扉15へ。他の扉をすべて終えたら黒の方舟の聖堂で星の扉14を開く。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARMOONDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>Honeymoon</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>月の扉の全エピソードをクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>月の扉5つを指定メンバーで攻略。月の扉1の前後編を両方終えるとSteamの記録は計6になる。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>月の扉5つを指定メンバーで攻略。月の扉1の前後編を両方終えるとSteamの記録は計6になる。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARSUNDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>Sunny Days</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>太陽の扉をすべてクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略で太陽の扉5つを探して各ミニゲームをクリア。入場メンバーを確認し、闘技場・クイズの最高難度実績も別途狙う。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略で太陽の扉5つを探して各ミニゲームをクリア。入場メンバーを確認し、闘技場・クイズの最高難度実績も別途狙う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARARENA_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Farewell, My Nightmares</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>裏武術大会をナイトメアでクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の深淵17階で招待状を取り、太陽の扉3のナイトメアに挑戦。最後の黒騎士を倒す。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の深淵17階で招待状を取り、太陽の扉3のナイトメアに挑戦。最後の黒騎士を倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARQUIZ_MANIAC">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>You Know Too Much</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>クイズをマニアックでクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第6話の太陽の扉5へ。先に下位の出題モードを攻略し、解放したマニアックをクリア。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第6話の太陽の扉5へ。先に下位の出題モードを攻略し、解放したマニアックをクリア。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARMINIGAMES">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>Minigame Madness</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>すべてのミニゲームを任意の難易度でクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略で太陽の扉5つを探して各ミニゲームをクリア。入場メンバーを確認し、闘技場・クイズの最高難度実績も別途狙う。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略で太陽の扉5つを探して各ミニゲームをクリア。入場メンバーを確認し、闘技場・クイズの最高難度実績も別途狙う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BEATABYSSBOSSES">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Tempting Fate</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>深淵のボスをすべて撃破。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の深淵で庭園へ戻らず最初の3体を連続撃破し、出現した4体目も倒す。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の深淵で庭園へ戻らず最初の3体を連続撃破し、出現した4体目も倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="READALLBOOKS">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>Bookworm</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>隠者の庭園の図書室の本をすべて読む。</dd></div>
-      <div><dt>攻略の手順</dt><dd>隠者の庭園の図書室で52冊の一覧を見て一冊ずつ読む。『カーネリア』は第2話で庭園に戻った際に読む。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>隠者の庭園の図書室で52冊の一覧を見て一冊ずつ読む。『カーネリア』は第2話で庭園に戻った際に読む。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="READGILBERTBOOK">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Please Erase My Memories</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>忘れたくなるような本を読む。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第6話で隠者の庭園に戻り、シェラザードから『肉体改造論』を受け取って読む。 <a href="https://www.neoseeker.com/legend-of-heroes-trails-in-the-sky-3rd/walkthrough/Chapter_6">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第6話で隠者の庭園に戻り、シェラザードから『肉体改造論』を受け取って読む。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://www.neoseeker.com/legend-of-heroes-trails-in-the-sky-3rd/walkthrough/Chapter_6">攻略参考 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">作品別のプレイヤー攻略 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SPECIALQUARTZ1">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <div class="trophy-body">
     <h4>Fierce Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>勇敢に戦った報酬の特殊クオーツを入手。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章に庭園の泉で対象クオーツを受け取る。Fierce Fighterは戦闘300回以上かつ退却0、Flighty Fighterは退却300回以上。前者の取得後、受取前をロードして退却を稼げたという報告あり。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章に庭園の泉で対象クオーツを受け取る。Fierce Fighterは戦闘300回以上かつ退却0、Flighty Fighterは退却300回以上。前者の取得後、受取前をロードして退却を稼げたという報告あり。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SPECIALQUARTZ2">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <div class="trophy-body">
     <h4>Flighty Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>退却の記録に対応する特殊クオーツを入手。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章に庭園の泉で対象クオーツを受け取る。Fierce Fighterは戦闘300回以上かつ退却0、Flighty Fighterは退却300回以上。前者の取得後、受取前をロードして退却を稼げたという報告あり。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章に庭園の泉で対象クオーツを受け取る。Fierce Fighterは戦闘300回以上かつ退却0、Flighty Fighterは退却300回以上。前者の取得後、受取前をロードして退却を稼げたという報告あり。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_EASY">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>Easy Peasy</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>EASY以上でクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_NORMAL">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <div class="trophy-body">
     <h4>Straight and Narrow</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>NORMAL以上でクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_HARD">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <div class="trophy-body">
     <h4>Proud Powerhouse</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>HARD以上でクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>Only In Your Dreams</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ナイトメアでクリア。</dd></div>
-      <div><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>対象難易度で始めて終章をクリア。ナイトメアをクリアすると下位難易度3件も解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BEATCASSIUS_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Dadliest</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最高難度でカシウスを撃破。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ナイトメアで第6話のカシウスに勝つ。リトライで戦闘を易しくせず、開幕はケビンの全体防御で鳳凰烈波に備える。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ナイトメアで第6話のカシウスに勝つ。リトライで戦闘を易しくせず、開幕はケビンの全体防御で鳳凰烈波に備える。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLTREASURETALKS">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Sidetracked Chest-Tracker</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終章に入る前に空箱メッセージを必要数確認。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の前に地域別リストを照合し、中身を取った箱を再調査。攻略の目安は空箱メッセージ246件で、終章の深淵・幻影城は対象外。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=919859226">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の前に地域別リストを照合し、中身を取った箱を再調査。攻略の目安は空箱メッセージ246件で、終章の深淵・幻影城は対象外。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=919859226">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStationトロフィー</h3>
 
-      <details class="trophy-edition">
-    <summary><strong>PS Vita Evolution · 日本語 (日本)</strong><span>52件</span></summary>
+      <details class="trophy-edition" data-edition="psn-4483">
+    <summary><strong>PS Vita Evolution · 日本語 (日本) · NPWR10518_00</strong><span>52件</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/4483">PSRay · NPWR10518_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>THE LEGEND OF HEROES <small class="trophy-rank platinum">プラチナ</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">プラチナ</small></div>
+    <div class="trophy-body">
+    <h4>THE LEGEND OF HEROES</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのトロフィーを獲得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>残りのトロフィーを取得する。累計項目は初周の終盤データ、強化戦は周回データを用意。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>残りのトロフィーを取得する。累計項目は初周の終盤データ、強化戦は周回データを用意。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>魔槍ロア <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>魔槍ロア</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>ケビンが『魔槍ロア』を修得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ケビンの本編を第7話まで進める。2つはイベント習得で、聖槍ウルは煉獄。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ケビンの本編を第7話まで進める。2つはイベント習得で、聖槍ウルは煉獄。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>聖槍ウル <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>聖槍ウル</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>ケビンが『聖槍ウル』を修得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ケビンの本編を第7話まで進める。2つはイベント習得で、聖槍ウルは煉獄。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ケビンの本編を第7話まで進める。2つはイベント習得で、聖槍ウルは煉獄。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>星杯騎士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>星杯騎士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第零話『星杯騎士』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>影の国 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch0">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>影の国</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第一話『影の国』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>第1話で月の扉1が開く。前編だけ見た場合は後編を残していると記録。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>異界化王都 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch1">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>異界化王都</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第二話『異界化王都』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>ギルド3階で月2、城前・教会2階・空中庭園で星1〜3を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>金の道、銀の道 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch2">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>金の道、銀の道</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第三話『金の道、銀の道』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>最初のマップの北東で星4、北西で月3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>昏き聖痕 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch3">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>昏き聖痕</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第四話『昏き聖痕』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>北エリア北西の足場に星5。別の最初のマップの南西から南へ行くと月4。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>光と影の迷宮 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch4">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>光と影の迷宮</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第五話『光と影の迷宮』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>星7は最初のマップ南東、星8は次のマップの中央。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>守護者の試練 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch5">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>守護者の試練</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第六話『守護者の試練』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>女子寮で星9と月5。緑・青のカード部屋で星10・11、司令部1階で星12。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>遠い炎群 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch6">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>遠い炎群</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第七話『遠い炎群』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>いつか、辿り着く場所 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch7">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>いつか、辿り着く場所</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>最終話『いつか、辿り着く場所』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>章別攻略に沿って指定区間を進める。章を移る前に時限収集を確認し、別枠にセーブ。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>深淵B20に星15。全扉を回収する際は、最終条件で開く星14も確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不倒の勇者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#finale">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>不倒の勇者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>いずれかの星層を戦闘不能回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>短い章・星層で狙い、戦闘前に別枠セーブ。戦闘不能や退却が発生したら開始時か戦闘前のデータから再開。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>短い章・星層で狙い、戦闘前に別枠セーブ。戦闘不能や退却が発生したら開始時か戦闘前のデータから再開。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>勇往の獅子 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>勇往の獅子</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>いずれかの星層を戦闘退却回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>短い章・星層で狙い、戦闘前に別枠セーブ。戦闘不能や退却が発生したら開始時か戦闘前のデータから再開。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>短い章・星層で狙い、戦闘前に別枠セーブ。戦闘不能や退却が発生したら開始時か戦闘前のデータから再開。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不滅の英雄 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>不滅の英雄</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>リトライ回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ボスの前に別枠セーブし、全滅後はリトライを選ばずロードする。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ボスの前に別枠セーブし、全滅後はリトライを選ばずロードする。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>孤高の栄冠 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>孤高の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ノーマル以上、全員レベル140以下でゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ノーマル以上の低レベル用データを作り、深淵のボスや終盤の稼ぎを避ける。幻影城前に全員Lv.140以下を確認し、終盤の経験値分も見込む。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ノーマル以上の低レベル用データを作り、深淵のボスや終盤の稼ぎを避ける。幻影城前に全員Lv.140以下を確認し、終盤の経験値分も見込む。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剛毅の栄冠 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>剛毅の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ハード以上でゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>条件に合わせてハードかナイトメアで始め、難易度を維持してクリア。戦闘前に別枠保存して編成を調整できるようにする。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>条件に合わせてハードかナイトメアで始め、難易度を維持してクリア。戦闘前に別枠保存して編成を調整できるようにする。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>地獄の栄冠 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank gold">ゴールド</small></div>
+    <div class="trophy-body">
+    <h4>地獄の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ナイトメアでゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>条件に合わせてハードかナイトメアで始め、難易度を維持してクリア。戦闘前に別枠保存して編成を調整できるようにする。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>条件に合わせてハードかナイトメアで始め、難易度を維持してクリア。戦闘前に別枠保存して編成を調整できるようにする。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>記憶の扉 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank silver">シルバー</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>記憶の扉</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>記憶の扉のエピソードを全て閲覧した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>扉を調べて転移先を確保し、指定の仲間・アイテムを揃えて月・星・太陽を巡る。幻影城前に閲覧済みと前後編を確認。 <a href="https://kago.jara-blog.com/sora3_tobira">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>扉を調べて転移先を確保し、指定の仲間・アイテムを揃えて月・星・太陽を巡る。幻影城前に閲覧済みと前後編を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>天眼の識者 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://kago.jara-blog.com/sora3_tobira">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank gold">ゴールド</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>天眼の識者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>魔獣手帳の全情報を集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>初遭遇でアナライズし、序章の船内と煉獄に注意。周回では強化守護者と裏武術大会のアリアンロードも登録。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>初遭遇でアナライズし、序章の船内と煉獄に注意。周回では強化守護者と裏武術大会のアリアンロードも登録。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>改造マニア <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>改造マニア</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全員のオーブメントのスロットを最大まで強化した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>庭園で各キャラのスロットを強化し、最後の仲間が揃ってから全員分を照合。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>庭園で各キャラのスロットを強化し、最後の仲間が揃ってから全員分を照合。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クラフトマスター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>クラフトマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのクラフトを修得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>扉報酬のSクラフトを同じ周で取得し、全員を育ててレベル習得分も埋める。扉報酬のSクラフトは周回で消えるとの報告あり。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>扉報酬のSクラフトを同じ周で取得し、全員を育ててレベル習得分も埋める。扉報酬のSクラフトは周回で消えるとの報告あり。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>アーツマスター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>アーツマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのアーツを使用した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>手帳の属性値を参照してクオーツを組み替え、未使用のアーツを戦闘で一つずつ発動。工房のある拠点を使うと便利。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>手帳の属性値を参照してクオーツを組み替え、未使用のアーツを戦闘で一つずつ発動。工房のある拠点を使うと便利。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>至高の剣 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>至高の剣</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>最強武器を作成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第七星層の深淵のボスでゼムリアストーンを取り、庭園でセレストに作成を依頼。4体目を出すには最初の3体を庭園に戻らず倒す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第七星層の深淵のボスでゼムリアストーンを取り、庭園でセレストに作成を依頼。4体目を出すには最初の3体を庭園に戻らず倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クオーツコレクター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>クオーツコレクター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのクオーツを集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>各層で工房、宝箱、扉報酬、調べられる料理を確認。幻影城前にレシピと入手したクオーツの種類を照合。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>各層で工房、宝箱、扉報酬、調べられる料理を確認。幻影城前にレシピと入手したクオーツの種類を照合。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>炎の料理人 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>炎の料理人</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのレシピを集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>各層で工房、宝箱、扉報酬、調べられる料理を確認。幻影城前にレシピと入手したクオーツの種類を照合。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>各層で工房、宝箱、扉報酬、調べられる料理を確認。幻影城前にレシピと入手したクオーツの種類を照合。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>ブックマニア <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>ブックマニア</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>隠者の庭園の書架の本を全て集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>各話の開始時に庭園の発光する本棚を調べる。第6話はシェラザードと会話し、鏡の隠れ家後に東の本棚へ。最終話も東の本棚を確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>各話の開始時に庭園の発光する本棚を調べる。第6話はシェラザードと会話し、鏡の隠れ家後に東の本棚へ。最終話も東の本棚を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>トレジャーハンター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>トレジャーハンター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全ての宝箱を開いた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序章のルシタニア号と煉獄は退出前に開封。アルセイユ内、月の扉2、星の扉6も確認して幻影城へ。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>序章のルシタニア号と煉獄は退出前に開封。アルセイユ内、月の扉2、星の扉6も確認して幻影城へ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百万長者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>百万長者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>所持金が100万ミラ以上になった。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章で別保存し、余ったセピスや装備を売って所持ミラを100万まで増やす。解除後は売却前のデータへ戻せる。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章で別保存し、余ったセピスや装備を売って所持ミラを100万まで増やす。解除後は売却前のデータへ戻せる。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>継続の粋人 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>継続の粋人</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>プレイ時間が50時間を越えた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>同じ進行データを進め、セーブのプレイ時間を確認。SCは100時間超、the 3rdは50時間超。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>同じ進行データを進め、セーブのプレイ時間を確認。SCは100時間超、the 3rdは50時間超。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>無双の烈士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>無双の烈士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>メンバー全員のレベルを140まで上げた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の深淵などで仲間を入れ替えて全員をLv.140まで育てる。低レベル用のセーブは別に残す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の深淵などで仲間を入れ替えて全員をLv.140まで育てる。低レベル用のセーブは別に残す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>力戦の勇士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>力戦の勇士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数100回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>奮戦の猛者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>奮戦の猛者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数300回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歴戦の勝者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>歴戦の勝者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数500回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百討の志士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>百討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵を100体以上倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千討の志士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>千討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵を1000体以上倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利数は弱い敵、撃破数は多数編成で稼ぐ。同じ進行で手帳を見て対象の数値が増えたか確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>雷光一閃 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>雷光一閃</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>先制・奇襲攻撃を合計100回発生させた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>背後から接触して先制・奇襲の表示を確認。序盤の探索から積み上げ、接触前に逃げる敵は避ける。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>背後から接触して先制・奇襲の表示を確認。序盤の探索から積み上げ、接触前に逃げる敵は避ける。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>超絶秘技 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>超絶秘技</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>Ｓブレイクを100回発動した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>CPをためて行動順への割り込みでSブレイクを発動。通常クラフトは別扱い。消費なしのターンボーナスも活用。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>CPをためて行動順への割り込みでSブレイクを発動。通常クラフトは別扱い。消費なしのターンボーナスも活用。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花迎撃 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>百花迎撃</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵の技・アーツの駆動を100回阻止した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第6話のエルベ周遊道でスードルード・タロスと戦い、絶耀珠を付けて武器を外す。詠唱と駆動解除を繰り返す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第6話のエルベ周遊道でスードルード・タロスと戦い、絶耀珠を付けて武器を外す。詠唱と駆動解除を繰り返す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>起死回生 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>起死回生</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘でピンチ状態を立て直した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>事前にセーブし全体回復を用意。味方のHPが低くBGMが変わった状態から回復し、曲を元に戻す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>事前にセーブし全体回復を用意。味方のHPが低くBGMが変わった状態から回復し、曲を元に戻す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>八頭撃滅 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>八頭撃滅</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵8体を同時に倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第2話の王城前の強制戦、または第三星層の金の道で敵8体を探す。CPをため、リースかヨシュアの全体Sクラフトで同時撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第2話の王城前の強制戦、または第三星層の金の道で敵8体を探す。CPをため、リースかヨシュアの全体Sクラフトで同時撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>ヤマネコカプアの特急便 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>ヤマネコカプアの特急便</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>『ヤマネコカプアの特急便』をHP50%以上でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ジョゼットを連れて太陽の扉1へ。イージーでも可。接近する敵を優先して撃ち、HPを半分以上残す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ジョゼットを連れて太陽の扉1へ。イージーでも可。接近する敵を優先して撃ち、HPを半分以上残す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>爆釣伝説エステル <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>爆釣伝説エステル</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>『爆釣伝説エステル』を釣果1500pt以上でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>太陽の扉2の最終戦でマリンスターとコエビでシヴァスを確保。トライデントに替えてシヴァスを餌に高得点の大物を狙う。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>太陽の扉2の最終戦でマリンスターとコエビでシヴァスを確保。トライデントに替えてシヴァスを餌に高得点の大物を狙う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>裏武術大会 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>裏武術大会</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>『裏武術大会』のナイトメアモードをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>深淵で招待状を拾い、太陽の扉3で裏武術大会のナイトメアを選択して勝つ。初周で通常分、周回で追加戦を狙える。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>深淵で招待状を拾い、太陽の扉3で裏武術大会のナイトメアを選択して勝つ。初周で通常分、周回で追加戦を狙える。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>賭博師ジャック <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>賭博師ジャック</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>『賭博師ジャック』で5ラウンド以内にジャックに勝利した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>太陽の扉4後半のジャック戦で好手にレイズし、5ラウンド以内に勝つ。苦戦時は敗北後のミニゲーム難度調整も利用可。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>太陽の扉4後半のジャック戦で好手にレイズし、5ラウンド以内に勝つ。苦戦時は敗北後のミニゲーム難度調整も利用可。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>軌跡でポン <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>軌跡でポン</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>『軌跡でポン』をRank 1でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>太陽の扉5のクイズ難度を順に解放し、マニアックで正答を重ねて結果のRank 1を狙う。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>太陽の扉5のクイズ難度を順に解放し、マニアックで正答を重ねて結果のRank 1を狙う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剣狐 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>剣狐</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第一の守護者のフィリップ（強化版）を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>飛燕紅児 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>飛燕紅児</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第二の守護者のキリカ（強化版）を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剣聖 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-48">
+    <div class="trophy-meta"><span class="trophy-number">#49</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>剣聖</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第三の守護者のカシウス（強化版）を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>黒騎士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-49">
+    <div class="trophy-meta"><span class="trophy-number">#50</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>黒騎士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第四の守護者の黒騎士（強化版）を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>外法狩り <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-50">
+    <div class="trophy-meta"><span class="trophy-number">#51</span><small class="trophy-rank silver">シルバー</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>外法狩り</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全ての守護者（強化版）を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回でハード以上。第6話はエステルを入れると4人すべての強化版を出せる。演出を確認して同じ周で全員を解析・撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千の護り手 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-51">
+    <div class="trophy-meta"><span class="trophy-number">#52</span><small class="trophy-rank gold">ゴールド</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>千の護り手</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>アリアンロードを倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>周回の第6話で黒騎士を倒し、マップを離れる前に鉄騎隊の証を拾う。裏武術大会ナイトメアの最終戦で「はい」を選び、アリアンロードを倒す。 <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>周回の第6話で黒騎士を倒し、マップを離れる前に鉄騎隊の証を拾う。裏武術大会ナイトメアの最終戦で「はい」を選び、アリアンロードを倒す。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -556,10 +1018,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>プレイヤー攻略と議論</h3>
-      <ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">作品別のプレイヤー攻略 ↗</a></li>
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">作品別のプレイヤー攻略 ↗</a></li>
         <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539#comments">コメント欄に別セーブを使った読書の補完と退却分岐の両取りの報告。 ↗</a></li><li><a href="https://www.yukkun20.com/index.php/news/26379/">Vitaでの先制攻撃と駆動解除のカウントに関するプレイ検証。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">章別の扉・書物一覧。コメント欄には別セーブで読書実績が進んだという報告あり。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/436670/discussions/">Steam掲示板 · 436670 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -571,107 +1036,125 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="ch0">
             <h3>第0話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>実績条件</dt><dd>第零話の後から、星・月・太陽の扉を分けて記録する。
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart0.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第1話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>第1話で月の扉1が開く。前編だけ見た場合は後編を残していると記録。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart1.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第2話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>ギルド3階で月2、城前・教会2階・空中庭園で星1〜3を確認。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart2.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第3話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>最初のマップの北東で星4、北西で月3。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart3.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch4">
             <h3>第4話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>北エリア北西の足場に星5。別の最初のマップの南西から南へ行くと月4。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart4.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch5">
             <h3>第5話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>星7は最初のマップ南東、星8は次のマップの中央。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart5.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch6">
             <h3>第6話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>女子寮で星9と月5。緑・青のカード部屋で星10・11、司令部1階で星12。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart6.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch7">
             <h3>第7話</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/4483">ブロンズ · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart7.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale">
             <h3>終章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>この欄は個別確認中。該当章の出典を参照。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>深淵B20に星15。全扉を回収する際は、最終条件で開く星14も確認。</dd></div>
-              <div><dt>実績条件</dt><dd>Vita Evolutionではノーマル以上・全員レベル140以下、ナイトメアクリア、裏武術大会のナイトメアは別。</dd></div>
-            </dl>
+              <div><dt>実績条件</dt><dd>Vita Evolutionではノーマル以上・全員レベル140以下、ナイトメアクリア、裏武術大会のナイトメアは別。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart8.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
         </div>
@@ -680,7 +1163,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -703,6 +1186,6 @@
     </button>
   </div>
   <script src="../../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

@@ -1,3 +1,8 @@
+import { skyExtraTip } from './sky-extra-tips.mjs';
+import { empireTip } from './empire-tips.mjs';
+import { calvardTip } from './calvard-tips.mjs';
+import { skyFirstTip } from './sky-first-tips.mjs';
+import { fieldTip } from './field-tips.mjs';
 import { text } from './lore-sources.mjs';
 import { originalSkyDiscussions, originalSkyMethod } from './sky-original-trophies.mjs';
 import { coldSteel2TrophyMethod } from './cold-steel-2-trophy-methods.mjs';
@@ -15,6 +20,8 @@ const horizonGuide = 'https://gamefaqs.gamespot.com/ps5/466294-the-legend-of-her
 
 export const trophyGuides = {
   'sky-fc': fcGuide,
+  nayuta: steamGuide(3039036429),
+  'ys-vs-trails': 'https://w.atwiki.jp/ysvssora/pages/40.html',
   'sky-sc': scGuide,
   'sky-3rd': steamGuide(1583932539),
   'sky-1st': remakeGuide,
@@ -143,7 +150,8 @@ const fcMethods = {
 
 export function trophyMethod(gameId, key, condition) {
   if (gameId === 'sky-fc' && fcMethods[key]) return fcMethods[key];
-  const specific = originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key)
+  const specific = skyExtraTip(gameId, key, condition) ?? empireTip(gameId, key, condition) ?? calvardTip(gameId, key, condition)
+    ?? skyFirstTip(gameId, key, condition) ?? fieldTip(gameId, key) ?? originalSkyMethod(gameId, key) ?? crossbellTrophyMethod(gameId, key)
     ?? (gameId === 'cold-steel' ? coldSteelTrophyMethod(key) : undefined)
     ?? (gameId === 'cold-steel-2' ? coldSteel2TrophyMethod(key) : undefined)
     ?? specificMethod(gameId, key);
@@ -151,7 +159,7 @@ export function trophyMethod(gameId, key, condition) {
   const match = categoryRules.find(([pattern]) => pattern.test(`${condition} ${key}`));
   if (!match) return null;
   const [, tip, category, label] = match;
-  return { tip, category, source: trophyGuides[gameId], label };
+  return { tip, category, general: true, source: trophyGuides[gameId], label };
 }
 
 export const trophyDiscussions = {

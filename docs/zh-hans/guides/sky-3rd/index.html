@@ -13,19 +13,20 @@
   <meta name="description" content="按游戏进度查找限时委托、易漏收集与成就条件。每段标注适用版本与参考资料。">
   <meta name="theme-color" content="#121e2b">
   <title>空之轨迹 the 3rd · 逐章收集与主机奖杯 | 轨迹档案馆</title>
+  <link rel="icon" href="../../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-3rd/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-3rd/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-3rd/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-3rd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/sky-3rd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-3rd/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-sky-3rd">
   <a class="skip" href="#main">跳转至主要内容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../../zh-hans/"><span class="mark" aria-hidden="true">✦</span><span>轨迹档案馆</span></a>
+      <a class="brand" href="../../../zh-hans/"><span class="mark" aria-hidden="true"></span><span>轨迹档案馆</span></a>
       <nav class="sections" aria-label="轨迹档案馆"><a href="../../../zh-hans/games/">作品</a><a href="../../../zh-hans/timeline/">年谱</a><a href="../../../zh-hans/characters/">角色</a><a href="../../../zh-hans/story/">剧情</a><a href="../../../zh-hans/guides/" aria-current="location">攻略与成就</a><a href="../../../zh-hans/news/">新闻</a><a href="../../../zh-hans/#merch">周边</a></nav>
       <nav class="languages" aria-label="网站语言">
         <a href="../../../guides/sky-3rd/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
@@ -35,516 +36,977 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神之歌（器乐版）" data-bgm-mute="静音背景音乐" data-bgm-enable="播放背景音乐">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/sky-3rd/"><img src="../../../assets/covers/sky-3rd.webp" alt="作品条目"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>空之轨迹 the 3rd</h1>
-        <p>全奖杯与平台成就 · 章节目录</p>
+        <p>全奖杯与平台成就 · 章节目录</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="逐章收集与主机奖杯"><a href="../">攻略索引</a><a href="../../games/sky-3rd/">作品条目</a><a href="#trophies">全奖杯与平台成就</a><a href="#chapters">章节目录</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="sky-3rd" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">全奖杯与平台成就</h2>
-    <p class="wiki-note">列表含隐藏条件与剧透。展开所玩版本即可查阅。</p>
+    <p class="wiki-note">剧透已遮住，点开单项才会显示。搜索不会匹配未揭开的内容。</p>
     <nav class="wiki-toc" aria-label="全奖杯与平台成就">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">玩家攻略与讨论</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="已获得" hidden>
+      <select aria-label="全部版本"><option value="">全部版本</option></select>
       <label for="trophy-search">搜索成就／奖杯</label>
       <input type="search" id="trophy-search" placeholder="按名称、条件或版本搜索" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 只看未获得</label>
+      <button type="button">清除筛选</button>
+      <small class="save-note" data-error="浏览器无法保存勾选进度。">勾选进度只存在此浏览器。</small>
       <span role="status" data-trophy-results data-label="找到 {n} 项"></span>
     </div>
+
     <ul class="trophy-warnings"><li>原版可在 Steam 查成就，Evolution 奖杯属 PS Vita。尚未核实 PS5、Switch 或 Switch 2 原生发行版。 <a href="https://www.falcom.co.jp/games-data/sora3rdevo">发行资料 ↗</a></li></ul>
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam 成就</h3>
       <p>未提供所选语言的条目沿用发行版原文。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-436670">
     <summary><strong>Steam · 436670</strong><span>26 项</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/436670/">发行资料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="CLEARPROLOGUE">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Gralsritter</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成序章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch0">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Phantasma</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 1 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>第一话开放月之门 1。若只完成前篇，保留记录以便日后回收后篇。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch1">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Otherworldly Capital</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 2 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>协会三楼查月之门 2；城前、教堂二楼与空中庭园分别查星之门 1、2、3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch2">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Golden Road, Silver Road</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 3 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>首张地图的东北及西北分别找星之门 4、月之门 3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch3">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Dark Stigma</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 4 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>北区西北平台有星之门 5，另一段地图西南往南有月之门 4。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch4">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Labyrinth of Shadows and Light</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 5 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>星之门 7 在第一张地图东南，星之门 8 在第二张地图中部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch5">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Guardians&#39; Trials</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 6 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>查女宿一楼星 9、二楼屋顶月 5，再依绿／蓝卡通行收星 10、11，司令部一楼深处有星 12。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch6">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Distant Flames</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成第 7 章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#ch7">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Future We Dream Of</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>完成终章。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>深渊 B20 有星之门 15。补做全门时也确认收尾条件才开放的星之门 14。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a> <a href="#finale">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARSTARDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Starry-Eyed</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>通过全部星之门。</dd></div>
-      <div><dt>实作解法</dt><dd>在终章深渊底带玲开星之门 15。其余门全部完成后，到第 6 话黑色方舟圣堂补星之门 14。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在终章深渊底带玲开星之门 15。其余门全部完成后，到第 6 话黑色方舟圣堂补星之门 14。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARMOONDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>Honeymoon</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>通过全部月之门的剧情段落。</dd></div>
-      <div><dt>实作解法</dt><dd>逐一查看五扇月之门及所需角色。月之门 1 有前后两段，后段也要补，Steam 进度会计到六。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>逐一查看五扇月之门及所需角色。月之门 1 有前后两段，后段也要补，Steam 进度会计到六。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARSUNDOORS">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>Sunny Days</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>通过全部太阳之门。</dd></div>
-      <div><dt>实作解法</dt><dd>按章节攻略找五扇太阳之门，通过各自的小游戏。补门前确认所需队员，武术大会和问答最高难度另有成就。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按章节攻略找五扇太阳之门，通过各自的小游戏。补门前确认所需队员，武术大会和问答最高难度另有成就。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARARENA_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Farewell, My Nightmares</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 Nightmare 通过里武术大会。</dd></div>
-      <div><dt>实作解法</dt><dd>终章到深渊第 17 层取得武术大会邀请函，再回太阳之门 3 挑战 Nightmare，击败最后的黑骑士。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>终章到深渊第 17 层取得武术大会邀请函，再回太阳之门 3 挑战 Nightmare，击败最后的黑骑士。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARQUIZ_MANIAC">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>You Know Too Much</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 Maniac 通过问答游戏。</dd></div>
-      <div><dt>实作解法</dt><dd>第 6 话找到太阳之门 5，依次通过前置题库，解锁 Maniac 后完成该难度。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>第 6 话找到太阳之门 5，依次通过前置题库，解锁 Maniac 后完成该难度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARMINIGAMES">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>Minigame Madness</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以任意难度通过所有小游戏。</dd></div>
-      <div><dt>实作解法</dt><dd>按章节攻略找五扇太阳之门，通过各自的小游戏。补门前确认所需队员，武术大会和问答最高难度另有成就。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按章节攻略找五扇太阳之门，通过各自的小游戏。补门前确认所需队员，武术大会和问答最高难度另有成就。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BEATABYSSBOSSES">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Tempting Fate</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>击倒深渊所有首领。</dd></div>
-      <div><dt>实作解法</dt><dd>终章进深渊后，在同一次探索连打前三位首领，中途留在深渊。最后一位出现后再击败。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>终章进深渊后，在同一次探索连打前三位首领，中途留在深渊。最后一位出现后再击败。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="READALLBOOKS">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>Bookworm</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>读完隐者庭园图书室的书籍。</dd></div>
-      <div><dt>实作解法</dt><dd>回隐者庭园后去图书室逐册读完，按章节的 52 册清单核对。第 2 话回庭园时补读《Carnelia》。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>回隐者庭园后去图书室逐册读完，按章节的 52 册清单核对。第 2 话回庭园时补读《Carnelia》。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="READGILBERTBOOK">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Please Erase My Memories</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>读到一本令人想忘掉的书。</dd></div>
-      <div><dt>实作解法</dt><dd>第 6 话回隐者庭园与雪拉扎德交谈，拿到并阅读 From Fat to Fit。 <a href="https://www.neoseeker.com/legend-of-heroes-trails-in-the-sky-3rd/walkthrough/Chapter_6">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>第 6 话回隐者庭园与雪拉扎德交谈，拿到并阅读 From Fat to Fit。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://www.neoseeker.com/legend-of-heroes-trails-in-the-sky-3rd/walkthrough/Chapter_6">攻略参考 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">本作品的玩家攻略 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SPECIALQUARTZ1">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <div class="trophy-body">
     <h4>Fierce Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>获得勇战分支的特殊回路。</dd></div>
-      <div><dt>实作解法</dt><dd>在终章向庭园水池领取对应回路。Fierce Fighter 要满 300 场战斗且零撤退，Flighty Fighter 要撤退至少 300 次。玩家反馈可先拿零撤退分支，再读回领奖前的档改刷撤退。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在终章向庭园水池领取对应回路。Fierce Fighter 要满 300 场战斗且零撤退，Flighty Fighter 要撤退至少 300 次。玩家反馈可先拿零撤退分支，再读回领奖前的档改刷撤退。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SPECIALQUARTZ2">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <div class="trophy-body">
     <h4>Flighty Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>获得撤退分支的特殊回路。</dd></div>
-      <div><dt>实作解法</dt><dd>在终章向庭园水池领取对应回路。Fierce Fighter 要满 300 场战斗且零撤退，Flighty Fighter 要撤退至少 300 次。玩家反馈可先拿零撤退分支，再读回领奖前的档改刷撤退。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在终章向庭园水池领取对应回路。Fierce Fighter 要满 300 场战斗且零撤退，Flighty Fighter 要撤退至少 300 次。玩家反馈可先拿零撤退分支，再读回领奖前的档改刷撤退。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_EASY">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>Easy Peasy</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 EASY 以上难度通关。</dd></div>
-      <div><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_NORMAL">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <div class="trophy-body">
     <h4>Straight and Narrow</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 NORMAL 以上难度通关。</dd></div>
-      <div><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_HARD">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <div class="trophy-body">
     <h4>Proud Powerhouse</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 HARD 以上难度通关。</dd></div>
-      <div><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARGAME_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>Only In Your Dreams</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以 Nightmare 难度通关。</dd></div>
-      <div><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以目标难度开档并打完整个终章。直接通过 Nightmare 可一起解锁较低的三项。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BEATCASSIUS_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Dadliest</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>以最高难度击败卡西乌斯。</dd></div>
-      <div><dt>实作解法</dt><dd>用 Nightmare 存档到第 6 话击败卡西乌斯，重试时维持难度。开场可用凯文的全体防护挡凤凰烈波。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>用 Nightmare 存档到第 6 话击败卡西乌斯，重试时维持难度。开场可用凯文的全体防护挡凤凰烈波。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLTREASURETALKS">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Sidetracked Chest-Tracker</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件 <small>本站译文</small></dt><dd>在终章前调查足够的空箱消息。</dd></div>
-      <div><dt>实作解法</dt><dd>进终章前按区域清单核对，拿物后再调查空箱。玩家清单以 246 段空箱消息为目标，终章深渊和幻影城的箱子不用于补这项。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=919859226">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>进终章前按区域清单核对，拿物后再调查空箱。玩家清单以 246 段空箱消息为目标，终章深渊和幻影城的箱子不用于补这项。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/436670/?l=schinese">条件出处 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=919859226">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStation 奖杯</h3>
 
-      <details class="trophy-edition">
-    <summary><strong>PS Vita Evolution · 日语（日本）</strong><span>52 项</span></summary>
+      <details class="trophy-edition" data-edition="psn-4483">
+    <summary><strong>PS Vita Evolution · 日语（日本） · NPWR10518_00</strong><span>52 项</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/4483">PSRay · NPWR10518_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>THE LEGEND OF HEROES <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <div class="trophy-body">
+    <h4>THE LEGEND OF HEROES</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全てのトロフィーを獲得した。</dd></div>
-      <div><dt>实作解法</dt><dd>先完成其余奖杯，保留首轮的终章存档补累计项目，再用二周目处理强化战。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>先完成其余奖杯，保留首轮的终章存档补累计项目，再用二周目处理强化战。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>魔槍ロア <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>魔槍ロア</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>ケビンが『魔槍ロア』を修得した。</dd></div>
-      <div><dt>实作解法</dt><dd>以凯文推进主线至第 7 话，两招分别在剧情事件后习得，圣枪在炼狱。用战技列表确认。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以凯文推进主线至第 7 话，两招分别在剧情事件后习得，圣枪在炼狱。用战技列表确认。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>聖槍ウル <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>聖槍ウル</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>ケビンが『聖槍ウル』を修得した。</dd></div>
-      <div><dt>实作解法</dt><dd>以凯文推进主线至第 7 话，两招分别在剧情事件后习得，圣枪在炼狱。用战技列表确认。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>以凯文推进主线至第 7 话，两招分别在剧情事件后习得，圣枪在炼狱。用战技列表确认。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>星杯騎士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>星杯騎士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第零話『星杯騎士』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>影の国 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch0">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>影の国</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第一話『影の国』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>第一话开放月之门 1。若只完成前篇，保留记录以便日后回收后篇。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>異界化王都 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch1">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>異界化王都</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第二話『異界化王都』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>协会三楼查月之门 2；城前、教堂二楼与空中庭园分别查星之门 1、2、3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>金の道、銀の道 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch2">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>金の道、銀の道</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第三話『金の道、銀の道』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>首张地图的东北及西北分别找星之门 4、月之门 3。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>昏き聖痕 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch3">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>昏き聖痕</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第四話『昏き聖痕』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>北区西北平台有星之门 5，另一段地图西南往南有月之门 4。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>光と影の迷宮 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch4">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>光と影の迷宮</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第五話『光と影の迷宮』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>星之门 7 在第一张地图东南，星之门 8 在第二张地图中部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>守護者の試練 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch5">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>守護者の試練</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第六話『守護者の試練』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>查女宿一楼星 9、二楼屋顶月 5，再依绿／蓝卡通行收星 10、11，司令部一楼深处有星 12。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>遠い炎群 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch6">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>遠い炎群</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第七話『遠い炎群』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>いつか、辿り着く場所 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#ch7">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>いつか、辿り着く場所</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>最終話『いつか、辿り着く場所』をクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a> <a href="#chapters">章节目录 ↓</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按逐章攻略推进主线，完成条件指定的段落。离开本章前核对限时收集并保留单独存档。</dd></div>
+      <div class="trophy-optional"><dt>本章顺手收集（非必要）</dt><dd>深渊 B20 有星之门 15。补做全门时也确认收尾条件才开放的星之门 14。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不倒の勇者 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a> <a href="#finale">章节目录 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>不倒の勇者</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>いずれかの星層を戦闘不能回数0回でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>在较早且短的章节或星层挑战。单独保留战前档；有队员倒下或撤退时，读回本章入口或战前重打。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在较早且短的章节或星层挑战。单独保留战前档；有队员倒下或撤退时，读回本章入口或战前重打。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>勇往の獅子 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>勇往の獅子</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>いずれかの星層を戦闘退却回数0回でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>在较早且短的章节或星层挑战。单独保留战前档；有队员倒下或撤退时，读回本章入口或战前重打。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在较早且短的章节或星层挑战。单独保留战前档；有队员倒下或撤退时，读回本章入口或战前重打。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不滅の英雄 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>不滅の英雄</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>リトライ回数0回でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>首领战前另存。战败后读档，整轮避免用战败菜单的重新战斗。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>首领战前另存。战败后读档，整轮避免用战败菜单的重新战斗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>孤高の栄冠 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>孤高の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>難易度ノーマル以上、全員レベル140以下でゲームをクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>另开 Normal 以上的低等级档，避免刷深渊和后期怪。进幻影城前核对所有队员不超过 140 级，给最终战经验留空间。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>另开 Normal 以上的低等级档，避免刷深渊和后期怪。进幻影城前核对所有队员不超过 140 级，给最终战经验留空间。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剛毅の栄冠 <small class="trophy-rank silver">银</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">银</small></div>
+    <div class="trophy-body">
+    <h4>剛毅の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>難易度ハード以上でゲームをクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按条件从 Hard 或 Nightmare 开档并维持难度到结局。战前另存，失败时用存档调整队伍。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按条件从 Hard 或 Nightmare 开档并维持难度到结局。战前另存，失败时用存档调整队伍。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>地獄の栄冠 <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>地獄の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>難易度ナイトメアでゲームをクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>按条件从 Hard 或 Nightmare 开档并维持难度到结局。战前另存，失败时用存档调整队伍。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按条件从 Hard 或 Nightmare 开档并维持难度到结局。战前另存，失败时用存档调整队伍。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>記憶の扉 <small class="trophy-rank silver">银</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank silver">银</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>記憶の扉</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>記憶の扉のエピソードを全て閲覧した。</dd></div>
-      <div><dt>实作解法</dt><dd>遇门先调查以开传送，按角色与道具条件回头补月、星、太阳三类。进幻影城前逐一核对已看的事件和分段。 <a href="https://kago.jara-blog.com/sora3_tobira">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>遇门先调查以开传送，按角色与道具条件回头补月、星、太阳三类。进幻影城前逐一核对已看的事件和分段。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>天眼の識者 <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://kago.jara-blog.com/sora3_tobira">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>天眼の識者</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>魔獣手帳の全情報を集めた。</dd></div>
-      <div><dt>实作解法</dt><dd>初次遇敌就解析，特别留意序章船上和炼狱。二周目再登记强化守护者与里武术大会的亚莉安赫德。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>初次遇敌就解析，特别留意序章船上和炼狱。二周目再登记强化守护者与里武术大会的亚莉安赫德。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>改造マニア <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>改造マニア</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全員のオーブメントのスロットを最大まで強化した。</dd></div>
-      <div><dt>实作解法</dt><dd>用庭园的强化功能逐一升级所有角色的插槽，等最后几位队员加入后再核对完整名单。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>用庭园的强化功能逐一升级所有角色的插槽，等最后几位队员加入后再核对完整名单。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クラフトマスター <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>クラフトマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全てのクラフトを修得した。</dd></div>
-      <div><dt>实作解法</dt><dd>在同一轮领取记忆之门授予的 S 战技，再升级让每位队员学齐普通战技。玩家反馈门的 S 战技在周回会消失。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在同一轮领取记忆之门授予的 S 战技，再升级让每位队员学齐普通战技。玩家反馈门的 S 战技在周回会消失。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>アーツマスター <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>アーツマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全てのアーツを使用した。</dd></div>
-      <div><dt>实作解法</dt><dd>按手册属性需求配置回路，将没用过的魔法逐项配出并在战斗中施放。可在同一个有工房的据点换装测试。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>按手册属性需求配置回路，将没用过的魔法逐项配出并在战斗中施放。可在同一个有工房的据点换装测试。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>至高の剣 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>至高の剣</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>最強武器を作成した。</dd></div>
-      <div><dt>实作解法</dt><dd>去第七星层的深渊击倒首领取塞姆利亚石，再回庭园找塞雷斯特制作。想解锁第四位首领时，前三位要连战且中途不回庭园。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>去第七星层的深渊击倒首领取塞姆利亚石，再回庭园找塞雷斯特制作。想解锁第四位首领时，前三位要连战且中途不回庭园。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クオーツコレクター <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>クオーツコレクター</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全てのクオーツを集めた。</dd></div>
-      <div><dt>实作解法</dt><dd>逐层核对工房、宝箱、门的奖励和场景可互动点。先查缺漏再进幻影城；料理成就登记食谱，回路按获得种类统计。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>逐层核对工房、宝箱、门的奖励和场景可互动点。先查缺漏再进幻影城；料理成就登记食谱，回路按获得种类统计。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>炎の料理人 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>炎の料理人</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全てのレシピを集めた。</dd></div>
-      <div><dt>实作解法</dt><dd>逐层核对工房、宝箱、门的奖励和场景可互动点。先查缺漏再进幻影城；料理成就登记食谱，回路按获得种类统计。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>逐层核对工房、宝箱、门的奖励和场景可互动点。先查缺漏再进幻影城；料理成就登记食谱，回路按获得种类统计。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>ブックマニア <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>ブックマニア</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>隠者の庭園の書架の本を全て集めた。</dd></div>
-      <div><dt>实作解法</dt><dd>每话开始就回隐者庭园收书架发光点。第 6 话再找雪拉扎德，镜之藏身处完成后查看东侧书架；终章也回东侧领新刊。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>每话开始就回隐者庭园收书架发光点。第 6 话再找雪拉扎德，镜之藏身处完成后查看东侧书架；终章也回东侧领新刊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>トレジャーハンター <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>トレジャーハンター</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全ての宝箱を開いた。</dd></div>
-      <div><dt>实作解法</dt><dd>序章游轮与炼狱在离开前开完。另查飞船、月之门 2 和星之门 6 的箱子，再进幻影城。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>序章游轮与炼狱在离开前开完。另查飞船、月之门 2 和星之门 6 的箱子，再进幻影城。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百万長者 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>百万長者</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>所持金が100万ミラ以上になった。</dd></div>
-      <div><dt>实作解法</dt><dd>终章先另存，用工房换掉剩余晶片或卖多余物品，确认当前持有 100 万米拉，解锁后可读档还原。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>终章先另存，用工房换掉剩余晶片或卖多余物品，确认当前持有 100 万米拉，解锁后可读档还原。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>継続の粋人 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>継続の粋人</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>プレイ時間が50時間を越えた。</dd></div>
-      <div><dt>实作解法</dt><dd>保留同一进度，查看游戏内存档的计时。SC 要超过 100 小时，the 3rd 要超过 50 小时。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>保留同一进度，查看游戏内存档的计时。SC 要超过 100 小时，the 3rd 要超过 50 小时。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>無双の烈士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>無双の烈士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>メンバー全員のレベルを140まで上げた。</dd></div>
-      <div><dt>实作解法</dt><dd>终章在深渊等高等级区换人练到全员 140 级。先复制存档，保留低等级通关所用进度。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>终章在深渊等高等级区换人练到全员 140 级。先复制存档，保留低等级通关所用进度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>力戦の勇士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>力戦の勇士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>戦闘勝利回数100回達成した。</dd></div>
-      <div><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>奮戦の猛者 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>奮戦の猛者</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>戦闘勝利回数300回達成した。</dd></div>
-      <div><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歴戦の勝者 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>歴戦の勝者</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>戦闘勝利回数500回達成した。</dd></div>
-      <div><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百討の志士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>百討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>敵を100体以上倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千討の志士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>千討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>敵を1000体以上倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>补胜场可反复打弱敌；补击倒数就选多敌队伍。使用同一进度并查看游戏内战绩，确认哪项数值在增加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>雷光一閃 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>雷光一閃</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>先制・奇襲攻撃を合計100回発生させた。</dd></div>
-      <div><dt>实作解法</dt><dd>从敌人背后接触，确认实际出现先制或奇袭。可在前期清图时累计，避开接触前就逃走的弱敌。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>从敌人背后接触，确认实际出现先制或奇袭。可在前期清图时累计，避开接触前就逃走的弱敌。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>超絶秘技 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>超絶秘技</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>Ｓブレイクを100回発動した。</dd></div>
-      <div><dt>实作解法</dt><dd>累计足够 CP 后从行动顺序用 S-Break 插队，与普通战技分开记。遇到免 CP 的回合奖励可趁机再用。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>累计足够 CP 后从行动顺序用 S-Break 插队，与普通战技分开记。遇到免 CP 的回合奖励可趁机再用。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花迎撃 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>百花迎撃</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>敵の技・アーツの駆動を100回阻止した。</dd></div>
-      <div><dt>实作解法</dt><dd>第 6 话艾尔贝周游道找会咏唱的 Talos。装备绝耀珠、卸下高伤害武器，让敌人重复咏唱并打断。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>第 6 话艾尔贝周游道找会咏唱的 Talos。装备绝耀珠、卸下高伤害武器，让敌人重复咏唱并打断。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>起死回生 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>起死回生</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>戦闘でピンチ状態を立て直した。</dd></div>
-      <div><dt>实作解法</dt><dd>先存档并备全体回复。让全队低血至战斗音乐切换，再把队员血量拉起来，直到恢复原来的音乐。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>先存档并备全体回复。让全队低血至战斗音乐切换，再把队员血量拉起来，直到恢复原来的音乐。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>八頭撃滅 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>八頭撃滅</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>敵8体を同時に倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>第 2 话王城前的强制战或第三星层金之道可遇八敌。攒足 CP，让莉丝或约书亚用全体 S 战技一次击败。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>第 2 话王城前的强制战或第三星层金之道可遇八敌。攒足 CP，让莉丝或约书亚用全体 S 战技一次击败。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>ヤマネコカプアの特急便 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>ヤマネコカプアの特急便</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>『ヤマネコカプアの特急便』をHP50%以上でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>带乔丝特开太阳之门 1，射击关卡可从简单难度开始。先击破逼近的敌人，完成时保留至少一半 HP。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>带乔丝特开太阳之门 1，射击关卡可从简单难度开始。先击破逼近的敌人，完成时保留至少一半 HP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>爆釣伝説エステル <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>爆釣伝説エステル</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>『爆釣伝説エステル』を釣果1500pt以上でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>打到太阳之门 2 钓鱼最后一轮。用 Marine Star 配小虾先钓可做饵的大鱼，再换三叉竿与这些鱼冲 1,500 分。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>打到太阳之门 2 钓鱼最后一轮。用 Marine Star 配小虾先钓可做饵的大鱼，再换三叉竿与这些鱼冲 1,500 分。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>裏武術大会 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>裏武術大会</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>『裏武術大会』のナイトメアモードをクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>拿深渊邀请函后回太阳之门 3，选择里武术大会的 Nightmare 并打完。首轮可先解这项，二周目再开追加对手。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>拿深渊邀请函后回太阳之门 3，选择里武术大会的 Nightmare 并打完。首轮可先解这项，二周目再开追加对手。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>賭博師ジャック <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>賭博師ジャック</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>『賭博師ジャック』で5ラウンド以内にジャックに勝利した。</dd></div>
-      <div><dt>实作解法</dt><dd>在太阳之门 4 的后半对战杰克。留好牌再加注，五轮内结束；卡关时可用小游戏战败后的难度调整。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在太阳之门 4 的后半对战杰克。留好牌再加注，五轮内结束；卡关时可用小游戏战败后的难度调整。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>軌跡でポン <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">铜</small></div>
+    <div class="trophy-body">
+    <h4>軌跡でポン</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>『軌跡でポン』をRank 1でクリアした。</dd></div>
-      <div><dt>实作解法</dt><dd>在太阳之门 5 选择问答难度，逐关解锁，解锁 Maniac 后提高答对率，结算时确认达 Rank 1。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>在太阳之门 5 选择问答难度，逐关解锁，解锁 Maniac 后提高答对率，结算时确认达 Rank 1。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剣狐 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>剣狐</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第一の守護者のフィリップ（強化版）を倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>飛燕紅児 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>飛燕紅児</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第二の守護者のキリカ（強化版）を倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剣聖 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-48">
+    <div class="trophy-meta"><span class="trophy-number">#49</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>剣聖</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第三の守護者のカシウス（強化版）を倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>黒騎士 <small class="trophy-rank bronze">铜</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-49">
+    <div class="trophy-meta"><span class="trophy-number">#50</span><small class="trophy-rank bronze">铜</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>黒騎士</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>第四の守護者の黒騎士（強化版）を倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>外法狩り <small class="trophy-rank silver">银</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-50">
+    <div class="trophy-meta"><span class="trophy-number">#51</span><small class="trophy-rank silver">银</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>外法狩り</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>全ての守護者（強化版）を倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目开 Hard 以上。第 6 话四位守护者均可用艾丝蒂尔触发强化版；开打前确认强化演出，同一轮击倒并解析四位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千の護り手 <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-4483-51">
+    <div class="trophy-meta"><span class="trophy-number">#52</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>千の護り手</h4>
     <dl>
       <div data-trophy-condition><dt>解锁条件</dt><dd>アリアンロードを倒した。</dd></div>
-      <div><dt>实作解法</dt><dd>二周目第 6 话击败黑骑士后，在离开地图前捡铁骑队之证。持证进入 Nightmare 里武术大会，在末战选择追加对手亚莉安赫德并击败。 <a href="https://trocon-syugi.com/sora-3rd-evo/">解法来源 ↗</a></dd></div>
+      <div data-trophy-method><dt>实作解法</dt><dd>二周目第 6 话击败黑骑士后，在离开地图前捡铁骑队之证。持证进入 Nightmare 里武术大会，在末战选择追加对手亚莉安赫德并击败。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/4483">条件出处 ↗</a> <a href="https://trocon-syugi.com/sora-3rd-evo/">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -556,10 +1018,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>玩家攻略与讨论</h3>
-      <ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">本作品的玩家攻略 ↗</a></li>
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">本作品的玩家攻略 ↗</a></li>
         <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539#comments">玩家评论反馈跨存档补读书籍，以及同一轮靠读档取得两个撤退分支。 ↗</a></li><li><a href="https://www.yukkun20.com/index.php/news/26379/">Vita 玩家逐项记录先制攻击和咏唱打断的计数方式。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1583932539">玩家逐章标出记忆之门与书籍，评论中有读书成就跨存档的回报。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/436670/discussions/">Steam 讨论区 · 436670 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -571,107 +1036,125 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="ch0">
             <h3>第 0 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>成就条件</dt><dd>零话没有往后的记忆之门路线；完成序幕后开始分开追踪星、月、太阳门。
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart0.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第 1 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>第一话开放月之门 1。若只完成前篇，保留记录以便日后回收后篇。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart1.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第 2 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>协会三楼查月之门 2；城前、教堂二楼与空中庭园分别查星之门 1、2、3。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart2.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第 3 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>首张地图的东北及西北分别找星之门 4、月之门 3。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart3.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch4">
             <h3>第 4 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>北区西北平台有星之门 5，另一段地图西南往南有月之门 4。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart4.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch5">
             <h3>第 5 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>星之门 7 在第一张地图东南，星之门 8 在第二张地图中部。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart5.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch6">
             <h3>第 6 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>查女宿一楼星 9、二楼屋顶月 5，再依绿／蓝卡通行收星 10、11，司令部一楼深处有星 12。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart6.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch7">
             <h3>第 7 话</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>成就条件</dt><dd>
                 <p class="completion-milestone">完成本章或路线段落后，解锁对应剧情奖杯。
                   <a href="https://psray.net/trophies/4483">铜 · NPWR10518_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart7.html">逐步流程来源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale">
             <h3>终章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含剧透，点开查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限时委托</dt><dd>本栏尚待逐项核对，请以本章来源查找。</dd></div>
               <div><dt>容易错过的道具与记录</dt><dd>深渊 B20 有星之门 15。补做全门时也确认收尾条件才开放的星之门 14。</dd></div>
-              <div><dt>成就条件</dt><dd>Vita Evolution 另有普通以上且全员不超过等级 140、梦魇通关，以及里武术大会梦魇模式等独立条件。</dd></div>
-            </dl>
+              <div><dt>成就条件</dt><dd>Vita Evolution 另有普通以上且全员不超过等级 140、梦魇通关，以及里武术大会梦魇模式等独立条件。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sora3rd/chart8.html">逐步流程来源 ↗</a></li></ul>
           </article>
         </div>
@@ -680,7 +1163,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 轨迹档案馆 <span class="footer-note">玩家维护的非官方资料站</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 轨迹档案馆 <span class="footer-note">玩家维护的非官方资料站</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -703,6 +1186,6 @@
     </button>
   </div>
   <script src="../../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

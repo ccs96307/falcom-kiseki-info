@@ -13,19 +13,20 @@
   <meta name="description" content="按遊戲進度查找限時委託、易漏收集與成就條件。每段標示適用版本與參考資料。">
   <meta name="theme-color" content="#121e2b">
   <title>伊蘇 vs. 空之軌跡 Alternative Saga · 逐章收集與主機獎盃 | 軌跡檔案館</title>
+  <link rel="icon" href="../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/guides/ys-vs-trails/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/ys-vs-trails/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/ys-vs-trails/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/ys-vs-trails/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/ys-vs-trails/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/ys-vs-trails/">
-  <link rel="stylesheet" href="../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-ys-vs-trails">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../"><span class="mark" aria-hidden="true">✦</span><span>軌跡檔案館</span></a>
+      <a class="brand" href="../../"><span class="mark" aria-hidden="true"></span><span>軌跡檔案館</span></a>
       <nav class="sections" aria-label="軌跡檔案館"><a href="../../games/">作品</a><a href="../../timeline/">年譜</a><a href="../../characters/">角色</a><a href="../../story/">劇情</a><a href="../../guides/" aria-current="location">攻略與成就</a><a href="../../news/">新聞</a><a href="../../#merch">周邊</a></nav>
       <nav class="languages" aria-label="網站語言">
         <a href="../../guides/ys-vs-trails/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
@@ -35,904 +36,1605 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/ys-vs-trails/"><img src="../../assets/covers/ys-vs-trails.webp" alt="作品條目"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>伊蘇 vs. 空之軌跡 Alternative Saga</h1>
-        <p>全獎盃與平台成就 · 章節目錄</p>
+        <p>全獎盃與平台成就 · 章節目錄</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="逐章收集與主機獎盃"><a href="../">攻略索引</a><a href="../../games/ys-vs-trails/">作品條目</a><a href="#trophies">全獎盃與平台成就</a><a href="#chapters">章節目錄</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="ys-vs-trails" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">全獎盃與平台成就</h2>
-    <p class="wiki-note">清單含隱藏條件與劇透。展開所玩的版本即可查閱。</p>
+    <p class="wiki-note">劇透已遮住，點開單項才會顯示。搜尋不會比對未揭開的內容。</p>
     <nav class="wiki-toc" aria-label="全獎盃與平台成就">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">玩家攻略與討論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="已取得" hidden>
+      <select aria-label="全部版本"><option value="">全部版本</option></select>
       <label for="trophy-search">搜尋成就／獎盃</label>
       <input type="search" id="trophy-search" placeholder="依名稱、條件或版本搜尋" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 只看未取得</label>
+      <button type="button">清除篩選</button>
+      <small class="save-note" data-error="瀏覽器無法儲存勾選進度。">勾選進度只存在此瀏覽器。</small>
       <span role="status" data-trophy-results data-label="找到 {n} 項"></span>
     </div>
+    <aside class="trophy-comparison"><strong>版本對照</strong><p>Steam 的 58 項包含 16 組指定搭檔勝利。PS4 與 PS5 各列 42 項，不必為白金補這 16 組。</p>
+      <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/">Steam ↗</a> <a href="https://psray.net/trophies/36724">PS4 ↗</a> <a href="https://psray.net/trophies/36814">PS5 ↗</a></div></aside>
 
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam 成就</h3>
       <p>未提供所選語言的條目沿用發行版原文。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-1794880">
     <summary><strong>Steam · 1794880</strong><span>58 項</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/1794880/">發行資料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_PLATINUM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <div class="trophy-body">
     <h4>Warrior of Xanadu</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Obtained all achievements.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依遊玩平台核對剩下的清單。先通關故事和街機模式，再補商店、戰鬥挑戰；Steam 另有搭檔勝利條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_ADOL">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Giving Voice to the Voiceless</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_ESTELLE">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Airhead vs. Dragon</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_GEIS">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Fine, Guess I&#39;ll Handle It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_KROSE">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>A Princess&#39;s Duty</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_TITA">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Her True Potential</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_STORY_ALL">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Dragon Slayer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared all Story Modes</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回到故事選角，逐一完成亞特魯、艾絲蒂爾、蓋修、克蘿賽、緹妲五條路線；同一人重打不能補缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_ADOL">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <div class="trophy-body">
     <h4>Red Head Resolver</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_DOGI">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>I Just... I Just Hate Walls, Man</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Dogi&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_GEIS">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>The Black-Clad Mercenary</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_AISHA">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>Earning Her Crown</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Aisha&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_ERK">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>Making Grandma Proud</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Elk&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_KRSHE">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>Little Lady, Big Hammer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Cruxie&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_MISHERA">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>One With the Winds</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Mishera&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_CHESTER">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>All for Elena</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Chester&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_ESTELLE">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>Bracer for Impact</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_JOSHUA">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Astray No Longer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Joshua&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_KROSE">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Liberl&#39;s in Good Hands</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_OLIVIER">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>One Night With the Prince</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Olivier&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_TITA">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>She Really is Erika&#39;s Daughter!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_AGATE">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>So THAT&#39;S Why They Call Him The Heavy Blade</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Agate&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_RENNE">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>To a Bright Future</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Renne&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_LOWE">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>In Memory of Hamel</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Loewe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_ROID">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>That&#39;s How We Do It in Crossbell</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Lloyd&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_ARC_ALL">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <div class="trophy-body">
     <h4>Bring the Arcade Home</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared everybody&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把 17 位操作角色列成清單，每通關一次就劃掉一人。優先用已開放角色拿 BP，再補尚未開放的角色。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_LV99_ANY">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <div class="trophy-body">
     <h4>Yeah, I Play Falcom Games</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Get a character to Level 99.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>集中培養一人，反覆用他通關街機模式。看角色自己的等級，不看對戰開始時的臨時設定。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_24H_PLAYING">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>Ys vs. Trails in the Couch</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Played for 24 hours total.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先完成各角色路線與收藏，在同一存檔看遊玩時數，再用未完成的對戰挑戰補剩下的時間。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ITEM_COMPLETE">
+    <div class="trophy-meta"><span class="trophy-number">#28</span></div>
+    <div class="trophy-body">
     <h4>You Never Know When You Might Need It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Collect all Items.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買齊莫娜商店的道具後仍有缺項，就逐人檢查最終裝備強化與等級解鎖品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_MATE_COMPLETE">
+    <div class="trophy-meta"><span class="trophy-number">#29</span></div>
+    <div class="trophy-body">
     <h4>Building My Museum</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed the Material Collection.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>升級商店並買下尚缺的收藏。新場地開放後先在自由模式打一場，再回店查看新增品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_STAGE_COMPLETE">
+    <div class="trophy-meta"><span class="trophy-number">#30</span></div>
+    <div class="trophy-body">
     <h4>I Can Fight Anywhere</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Unlock all stages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>通關各角色故事與街機模式、領取實績獎勵，再去莫娜商店購買仍未開放的場地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_100HIT">
+    <div class="trophy-meta"><span class="trophy-number">#31</span></div>
+    <div class="trophy-body">
     <h4>Couldn&#39;t Do That With the Bump System</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Performed a 100-hit combo.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先提升緹妲或艾夏的射擊技能到可貫穿。讓多個對手排成一直線，連續射擊維持同一次連擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_5000DAMAGE">
+    <div class="trophy-meta"><span class="trophy-number">#32</span></div>
+    <div class="trophy-body">
     <h4>One Shot is All it Takes</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Dealt over 5,000 damage at once.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>自由模式設一對三，調高我方優勢並裝開場加 SP 的飾品，等敵人聚在一起再放高威力範圍技。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_100SUPPORT">
+    <div class="trophy-meta"><span class="trophy-number">#33</span></div>
+    <div class="trophy-body">
     <h4>The Power of Friendship</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used support actions 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每場開局先叫一次支援，避免秒殺後沒用到。拿到可追加支援次數的裝備後再加速累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_100BURST">
+    <div class="trophy-meta"><span class="trophy-number">#34</span></div>
+    <div class="trophy-body">
     <h4>Burstin&#39; Makes Me Feel Good</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used E-Burst 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選皮皮洛與布庫爾支援，效果生效時反覆發動 E-Burst，保留足夠體力再開下一局。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_10FLASH">
+    <div class="trophy-meta"><span class="trophy-number">#35</span></div>
+    <div class="trophy-body">
     <h4>Nothing Gets By Me</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 10 Flash Guards in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找出招慢的大型敵人，在攻擊命中前一刻防禦。先別打倒牠，同一場做完十次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_5EXTRA">
+    <div class="trophy-meta"><span class="trophy-number">#36</span></div>
+    <div class="trophy-body">
     <h4>A Little Extra EXTRA</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 5 EXTRA Skills in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用破壞物件能補 EXTRA 的飾品，沿場邊打物件蓄滿，背對敵人施放以免提早結束；同一場重複五次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/601918959991864368/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_200MONASHOP">
+    <div class="trophy-meta"><span class="trophy-number">#37</span></div>
+    <div class="trophy-body">
     <h4>Mona²⁰⁰</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Visited Mona&#39;s Shop 200 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從主選單進入莫娜商店再退出，重複進店。計算的是造訪次數，不必每次都買東西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALLCONDITIONS">
+    <div class="trophy-meta"><span class="trophy-number">#38</span></div>
+    <div class="trophy-body">
     <h4>Sick Day</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Afflicted with every status ailment.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶吉爾巴特當支援，反覆開戰呼叫他。效果隨機，目標是自己同時陷入所有異常，不是對敵人施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CL_HGSTORY">
+    <div class="trophy-meta"><span class="trophy-number">#39</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Alternative Saga, Alternative Nightmare</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Alternative Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先把慣用角色練高，另選 Alternative 故事路線，調低難度打到最後；一般故事通關不能替代。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_MULTIPLAYER">
+    <div class="trophy-meta"><span class="trophy-number">#40</span></div>
+    <div class="trophy-body">
     <h4>Gathering My Party</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Play a multiplayer match.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入多人模式，和另一名玩家完成一場對戰並等到結算。只進入大廳不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_8BURNINGHEART">
+    <div class="trophy-meta"><span class="trophy-number">#41</span></div>
+    <div class="trophy-body">
     <h4>This is fine</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Use Burning Heart 8 times without getting stunned</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選羅伊德，帶能回復 SP 的配置。保持距離，趁燃燒之心效果結束前再發動，連用八次，中途暈眩就重試。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SURVIVE_13000DAMAGE">
+    <div class="trophy-meta"><span class="trophy-number">#42</span></div>
+    <div class="trophy-body">
     <h4>Made of Sapphirl</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match after surviving more than 13000 damage</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶回復支援，保留對手讓他分次造成傷害。邊回復邊承受超過 13,000 傷害後，還要贏下同一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_ADOL_GODDESS">
+    <div class="trophy-meta"><span class="trophy-number">#43</span></div>
+    <div class="trophy-body">
     <h4>Ancient Ys Vanished</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Adol with Feena &amp; Reah as supports.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_ADOL_DARK">
+    <div class="trophy-meta"><span class="trophy-number">#44</span></div>
+    <div class="trophy-body">
     <h4>That&#39;s Fact Up</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Adol with Dark Fact as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_OLIVIER_SCHERA">
+    <div class="trophy-meta"><span class="trophy-number">#45</span></div>
+    <div class="trophy-body">
     <h4>A Match Made in Heaven</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Olivier with Scherazard as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_GEIS_ERNST">
+    <div class="trophy-meta"><span class="trophy-number">#46</span></div>
+    <div class="trophy-body">
     <h4>This Shouldn&#39;t Traumatize Anyone</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Geis with Ernst as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_AISHA_SIGROON">
+    <div class="trophy-meta"><span class="trophy-number">#47</span></div>
+    <div class="trophy-body">
     <h4>Oh, There She Is</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Aisha with Sigroon as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_ROID_ELIE">
+    <div class="trophy-meta"><span class="trophy-number">#48</span></div>
+    <div class="trophy-body">
     <h4>Special Support Section</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Lloyd with Elie as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_KRSHE_MUSTAFA">
+    <div class="trophy-meta"><span class="trophy-number">#49</span></div>
+    <div class="trophy-body">
     <h4>Bring the Hammer Down</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Cruxie with Mustafa as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_CHESTER_ELENA">
+    <div class="trophy-meta"><span class="trophy-number">#50</span></div>
+    <div class="trophy-body">
     <h4>Stoddart Stalwart</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Chester with Elena as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_DOGI_JIN">
+    <div class="trophy-meta"><span class="trophy-number">#51</span></div>
+    <div class="trophy-body">
     <h4>Big Boy Beatdown</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Dogi with Zin as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_LOWE_CAMPANELLA">
+    <div class="trophy-meta"><span class="trophy-number">#52</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>0 and II</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Loewe with Campanella as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_MISHERA_TIAMAYA">
+    <div class="trophy-meta"><span class="trophy-number">#53</span></div>
+    <div class="trophy-body">
     <h4>Carried on the Winds</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Mishera with Tia &amp; Maya as supports.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_JOSHUA_JOSETTE">
+    <div class="trophy-meta"><span class="trophy-number">#54</span></div>
+    <div class="trophy-body">
     <h4>JoJo&#39;s Unusual Predicament</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Joshua with Josette as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_RENNE_GILBERT">
+    <div class="trophy-meta"><span class="trophy-number">#55</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Best and Worst of Ouroboros</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Renne with Gilbert as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_KROSE_OLHA">
+    <div class="trophy-meta"><span class="trophy-number">#56</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Reluctant Leaders</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Kloe with Olha as a support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_ERK_KEVIN">
+    <div class="trophy-meta"><span class="trophy-number">#57</span></div>
+    <div class="trophy-body">
     <h4>Ya Gotta Have Green Hair</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Elk with Kevin as support.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPAIR_TITA_YUNICAHUGO">
+    <div class="trophy-meta"><span class="trophy-number">#58</span></div>
+    <div class="trophy-body">
     <h4>Big Shoes to Fill</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match as Tita with Yunica &amp; Hugo as supports.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在選角畫面把前者設為操作角色，後者設為支援。若支援未開放，先推進故事與街機模式；用指定組合贏一場。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1794880/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStation 獎盃</h3>
       <p>下列是原生平台的清單。若以 PS5 執行相容的 PS4 版，仍看 PS4 的獎盃組。</p>
-      <details class="trophy-edition">
-    <summary><strong>PS5 · 英文（美國）</strong><span>42 項</span></summary>
+      <details class="trophy-edition" data-edition="psn-36814">
+    <summary><strong>PS5 · 英文（美國） · NPWR55848_00</strong><span>42 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/36814">PSRay · NPWR55848_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>Warrior of Xanadu <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <div class="trophy-body">
+    <h4>Warrior of Xanadu</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Obtained all trophies.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依遊玩平台核對剩下的清單。先通關故事和街機模式，再補商店、戰鬥挑戰；Steam 另有搭檔勝利條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Giving Voice to the Voiceless <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Giving Voice to the Voiceless</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Airhead vs. Dragon <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Airhead vs. Dragon</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Fine, Guess I&#39;ll Handle It <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Fine, Guess I&#39;ll Handle It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Princess&#39;s Duty <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A Princess&#39;s Duty</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Her True Potential <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Her True Potential</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Dragon Slayer <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Dragon Slayer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared all Story Modes</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回到故事選角，逐一完成亞特魯、艾絲蒂爾、蓋修、克蘿賽、緹妲五條路線；同一人重打不能補缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Red Head Resolver <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Red Head Resolver</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>I Just... I Just Hate Walls, Man <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>I Just... I Just Hate Walls, Man</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Dogi&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Black-Clad Mercenary <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>The Black-Clad Mercenary</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Earning Her Crown <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Earning Her Crown</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Aisha&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Making Grandma Proud <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Making Grandma Proud</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Elk&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Little Lady, Big Hammer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Little Lady, Big Hammer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Cruxie&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One With the Winds <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>One With the Winds</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Mishera&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>All for Elena <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>All for Elena</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Chester&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Bracer for Impact <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Bracer for Impact</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Astray No Longer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Astray No Longer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Joshua&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Liberl&#39;s in Good Hands <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Liberl&#39;s in Good Hands</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One Night With the Prince <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>One Night With the Prince</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Olivier&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>She Really is Erika&#39;s Daughter! <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>She Really is Erika&#39;s Daughter!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>So THAT&#39;S Why They Call Him The Heavy Blade <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>So THAT&#39;S Why They Call Him The Heavy Blade</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Agate&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>To a Bright Future <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>To a Bright Future</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Renne&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>In Memory of Hamel <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>In Memory of Hamel</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Loewe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>That&#39;s How We Do It in Crossbell <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>That&#39;s How We Do It in Crossbell</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Lloyd&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Bring the Arcade Home <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>Bring the Arcade Home</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared everybody&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把 17 位操作角色列成清單，每通關一次就劃掉一人。優先用已開放角色拿 BP，再補尚未開放的角色。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Yeah, I Play Falcom Games <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>Yeah, I Play Falcom Games</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Get a character to Level 99.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>集中培養一人，反覆用他通關街機模式。看角色自己的等級，不看對戰開始時的臨時設定。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ys vs. Trails in the Couch <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Ys vs. Trails in the Couch</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Played for 24 hours total.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先完成各角色路線與收藏，在同一存檔看遊玩時數，再用未完成的對戰挑戰補剩下的時間。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>You Never Know When You Might Need It <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>You Never Know When You Might Need It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Collect all Items.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買齊莫娜商店的道具後仍有缺項，就逐人檢查最終裝備強化與等級解鎖品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Building My Museum <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Building My Museum</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed the Material Collection.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>升級商店並買下尚缺的收藏。新場地開放後先在自由模式打一場，再回店查看新增品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>I Can Fight Anywhere <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>I Can Fight Anywhere</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Unlock all stages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>通關各角色故事與街機模式、領取實績獎勵，再去莫娜商店購買仍未開放的場地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Couldn&#39;t Do That With the Bump System <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Couldn&#39;t Do That With the Bump System</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Performed a 100-hit combo.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先提升緹妲或艾夏的射擊技能到可貫穿。讓多個對手排成一直線，連續射擊維持同一次連擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One Shot is All it Takes <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>One Shot is All it Takes</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Dealt over 5,000 damage at once.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>自由模式設一對三，調高我方優勢並裝開場加 SP 的飾品，等敵人聚在一起再放高威力範圍技。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Power of Friendship <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>The Power of Friendship</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used support actions 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每場開局先叫一次支援，避免秒殺後沒用到。拿到可追加支援次數的裝備後再加速累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Burstin&#39; Makes Me Feel Good <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Burstin&#39; Makes Me Feel Good</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used E-Burst 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選皮皮洛與布庫爾支援，效果生效時反覆發動 E-Burst，保留足夠體力再開下一局。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Nothing Gets By Me <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Nothing Gets By Me</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 10 Flash Guards in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找出招慢的大型敵人，在攻擊命中前一刻防禦。先別打倒牠，同一場做完十次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Little Extra EXTRA <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>A Little Extra EXTRA</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 5 EXTRA Skills in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用破壞物件能補 EXTRA 的飾品，沿場邊打物件蓄滿，背對敵人施放以免提早結束；同一場重複五次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Mona²⁰⁰ <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/601918959991864368/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Mona²⁰⁰</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Visited Mona&#39;s Shop 200 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從主選單進入莫娜商店再退出，重複進店。計算的是造訪次數，不必每次都買東西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Sick Day <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Sick Day</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Afflicted with every status ailment.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶吉爾巴特當支援，反覆開戰呼叫他。效果隨機，目標是自己同時陷入所有異常，不是對敵人施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Alternative Saga, Alternative Nightmare <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Alternative Saga, Alternative Nightmare</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Alternative Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先把慣用角色練高，另選 Alternative 故事路線，調低難度打到最後；一般故事通關不能替代。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Gathering My Party <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Gathering My Party</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Play a multiplayer match.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入多人模式，和另一名玩家完成一場對戰並等到結算。只進入大廳不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>This is fine <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>This is fine</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Use Burning Heart 8 times without getting stunned</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選羅伊德，帶能回復 SP 的配置。保持距離，趁燃燒之心效果結束前再發動，連用八次，中途暈眩就重試。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Made of Sapphirl <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36814-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Made of Sapphirl</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match after surviving more than 13000 damage</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶回復支援，保留對手讓他分次造成傷害。邊回復邊承受超過 13,000 傷害後，還要贏下同一場。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36814">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
   </li></ul>
-  </details><details class="trophy-edition">
-    <summary><strong>PS4 · 英文（美國）</strong><span>42 項</span></summary>
+  </details><details class="trophy-edition" data-edition="psn-36724">
+    <summary><strong>PS4 · 英文（美國） · NPWR55849_00</strong><span>42 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/36724">PSRay · NPWR55849_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>Warrior of Xanadu <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <div class="trophy-body">
+    <h4>Warrior of Xanadu</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Obtained all trophies.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依遊玩平台核對剩下的清單。先通關故事和街機模式，再補商店、戰鬥挑戰；Steam 另有搭檔勝利條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Giving Voice to the Voiceless <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Giving Voice to the Voiceless</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Airhead vs. Dragon <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Airhead vs. Dragon</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Fine, Guess I&#39;ll Handle It <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Fine, Guess I&#39;ll Handle It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Princess&#39;s Duty <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A Princess&#39;s Duty</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Her True Potential <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Her True Potential</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入 Story，選條件中指定的主角。用簡單難度打到該路線結算後存檔，街機模式不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Dragon Slayer <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Dragon Slayer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared all Story Modes</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回到故事選角，逐一完成亞特魯、艾絲蒂爾、蓋修、克蘿賽、緹妲五條路線；同一人重打不能補缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Red Head Resolver <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Red Head Resolver</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Adol&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>I Just... I Just Hate Walls, Man <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>I Just... I Just Hate Walls, Man</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Dogi&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Black-Clad Mercenary <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>The Black-Clad Mercenary</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Geis&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Earning Her Crown <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Earning Her Crown</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Aisha&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Making Grandma Proud <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Making Grandma Proud</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Elk&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Little Lady, Big Hammer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Little Lady, Big Hammer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Cruxie&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One With the Winds <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>One With the Winds</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Mishera&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>All for Elena <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>All for Elena</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Chester&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Bracer for Impact <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Bracer for Impact</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Estelle&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Astray No Longer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Astray No Longer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Joshua&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Liberl&#39;s in Good Hands <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Liberl&#39;s in Good Hands</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Kloe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One Night With the Prince <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>One Night With the Prince</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Olivier&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>She Really is Erika&#39;s Daughter! <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>She Really is Erika&#39;s Daughter!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Tita&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>So THAT&#39;S Why They Call Him The Heavy Blade <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>So THAT&#39;S Why They Call Him The Heavy Blade</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Agate&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>To a Bright Future <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>To a Bright Future</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Renne&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>In Memory of Hamel <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>In Memory of Hamel</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Loewe&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>That&#39;s How We Do It in Crossbell <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>That&#39;s How We Do It in Crossbell</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Lloyd&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選 Arcade，讓指定角色當操作角色而非支援，打完最後一戰。若不能選，先用其他角色解遊戲內實績賺 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Bring the Arcade Home <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>Bring the Arcade Home</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared everybody&#39;s Arcade Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把 17 位操作角色列成清單，每通關一次就劃掉一人。優先用已開放角色拿 BP，再補尚未開放的角色。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Yeah, I Play Falcom Games <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>Yeah, I Play Falcom Games</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Get a character to Level 99.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>集中培養一人，反覆用他通關街機模式。看角色自己的等級，不看對戰開始時的臨時設定。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ys vs. Trails in the Couch <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Ys vs. Trails in the Couch</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Played for 24 hours total.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先完成各角色路線與收藏，在同一存檔看遊玩時數，再用未完成的對戰挑戰補剩下的時間。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>You Never Know When You Might Need It <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/achievements/1794880/">版本對照 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>You Never Know When You Might Need It</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Collect all Items.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買齊莫娜商店的道具後仍有缺項，就逐人檢查最終裝備強化與等級解鎖品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Building My Museum <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Building My Museum</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed the Material Collection.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>升級商店並買下尚缺的收藏。新場地開放後先在自由模式打一場，再回店查看新增品。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>I Can Fight Anywhere <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>I Can Fight Anywhere</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Unlock all stages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>通關各角色故事與街機模式、領取實績獎勵，再去莫娜商店購買仍未開放的場地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Couldn&#39;t Do That With the Bump System <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Couldn&#39;t Do That With the Bump System</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Performed a 100-hit combo.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先提升緹妲或艾夏的射擊技能到可貫穿。讓多個對手排成一直線，連續射擊維持同一次連擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>One Shot is All it Takes <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>One Shot is All it Takes</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Dealt over 5,000 damage at once.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>自由模式設一對三，調高我方優勢並裝開場加 SP 的飾品，等敵人聚在一起再放高威力範圍技。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Power of Friendship <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>The Power of Friendship</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used support actions 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每場開局先叫一次支援，避免秒殺後沒用到。拿到可追加支援次數的裝備後再加速累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Burstin&#39; Makes Me Feel Good <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Burstin&#39; Makes Me Feel Good</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used E-Burst 100 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選皮皮洛與布庫爾支援，效果生效時反覆發動 E-Burst，保留足夠體力再開下一局。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Nothing Gets By Me <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Nothing Gets By Me</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 10 Flash Guards in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找出招慢的大型敵人，在攻擊命中前一刻防禦。先別打倒牠，同一場做完十次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Little Extra EXTRA <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>A Little Extra EXTRA</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Used 5 EXTRA Skills in one battle.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用破壞物件能補 EXTRA 的飾品，沿場邊打物件蓄滿，背對敵人施放以免提早結束；同一場重複五次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Mona²⁰⁰ <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/601918959991864368/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Mona²⁰⁰</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Visited Mona&#39;s Shop 200 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從主選單進入莫娜商店再退出，重複進店。計算的是造訪次數，不必每次都買東西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Sick Day <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Sick Day</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Afflicted with every status ailment.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶吉爾巴特當支援，反覆開戰呼叫他。效果隨機，目標是自己同時陷入所有異常，不是對敵人施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Alternative Saga, Alternative Nightmare <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Alternative Saga, Alternative Nightmare</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared Alternative Story Mode.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先把慣用角色練高，另選 Alternative 故事路線，調低難度打到最後；一般故事通關不能替代。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Gathering My Party <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://w.atwiki.jp/ysvssora/pages/40.html">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Gathering My Party</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Play a multiplayer match.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入多人模式，和另一名玩家完成一場對戰並等到結算。只進入大廳不算。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>This is fine <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>This is fine</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Use Burning Heart 8 times without getting stunned</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選羅伊德，帶能回復 SP 的配置。保持距離，趁燃燒之心效果結束前再發動，連用八次，中途暈眩就重試。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Made of Sapphirl <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-36724-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Made of Sapphirl</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Win a match after surviving more than 13000 damage</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶回復支援，保留對手讓他分次造成傷害。邊回復邊承受超過 13,000 傷害後，還要贏下同一場。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/36724">條件出處 ↗</a> <a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">攻略參考 ↗</a></div>
+  </div>
   </li></ul>
   </details>
     </section>
@@ -948,10 +1650,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>玩家攻略與討論</h3>
-      <ul class="trophy-discussions">
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://w.atwiki.jp/ysvssora/pages/40.html">本作品的玩家攻略 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/1794880/discussions/0/725768672857077690/">玩家討論更新後新增的遊戲內紀錄與 Steam 成就。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/1794880/discussions/">Steam 討論區 · 1794880 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -962,29 +1667,35 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="story">
             <h3>故事模式</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>在故事模式完成每名有故事路線的角色，按版本核對各自的初次過關解鎖。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>在故事模式完成每名有故事路線的角色，按版本核對各自的初次過關解鎖。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://www.falcom.co.jp/ys_vs_sora/system/system04.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="arcade">
             <h3>街機模式</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>PS4／PS5 現代版各 42 項獎盃，Steam 為 58 項。各角色的街機通關與全員通關請分別對照。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>PS4／PS5 現代版各 42 項獎盃，Steam 為 58 項。各角色的街機通關與全員通關請分別對照。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://w.atwiki.jp/ysvssora/pages/41.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="collection">
             <h3>收藏與商店</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>原版的音樂、桌布和對戰舞台分開追蹤。商店可購買哪些品項，會隨玩家使用新舞台而變化。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://w.atwiki.jp/ysvssora/pages/40.html">逐步流程來源 ↗</a></li></ul>
           </article>
         </div>
@@ -993,7 +1704,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -1016,6 +1727,6 @@
     </button>
   </div>
   <script src="../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

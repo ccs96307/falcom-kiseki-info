@@ -13,19 +13,20 @@
   <meta name="description" content="按遊戲進度查找限時委託、易漏收集與成就條件。每段標示適用版本與參考資料。">
   <meta name="theme-color" content="#121e2b">
   <title>那由多之軌跡 · 逐章收集與主機獎盃 | 軌跡檔案館</title>
+  <link rel="icon" href="../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/guides/nayuta/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/nayuta/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/nayuta/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/nayuta/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/nayuta/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/nayuta/">
-  <link rel="stylesheet" href="../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-nayuta">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../"><span class="mark" aria-hidden="true">✦</span><span>軌跡檔案館</span></a>
+      <a class="brand" href="../../"><span class="mark" aria-hidden="true"></span><span>軌跡檔案館</span></a>
       <nav class="sections" aria-label="軌跡檔案館"><a href="../../games/">作品</a><a href="../../timeline/">年譜</a><a href="../../characters/">角色</a><a href="../../story/">劇情</a><a href="../../guides/" aria-current="location">攻略與成就</a><a href="../../news/">新聞</a><a href="../../#merch">周邊</a></nav>
       <nav class="languages" aria-label="網站語言">
         <a href="../../guides/nayuta/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
@@ -35,1208 +36,2174 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/nayuta/"><img src="../../assets/covers/nayuta.webp" alt="作品條目"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>那由多之軌跡</h1>
-        <p>全獎盃與平台成就 · 章節目錄</p>
+        <p>全獎盃與平台成就 · 章節目錄</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="逐章收集與主機獎盃"><a href="../">攻略索引</a><a href="../../games/nayuta/">作品條目</a><a href="#trophies">全獎盃與平台成就</a><a href="#chapters">章節目錄</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="nayuta" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">全獎盃與平台成就</h2>
-    <p class="wiki-note">清單含隱藏條件與劇透。展開所玩的版本即可查閱。</p>
+    <p class="wiki-note">劇透已遮住，點開單項才會顯示。搜尋不會比對未揭開的內容。</p>
     <nav class="wiki-toc" aria-label="全獎盃與平台成就">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">玩家攻略與討論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="已取得" hidden>
+      <select aria-label="全部版本"><option value="">全部版本</option></select>
       <label for="trophy-search">搜尋成就／獎盃</label>
       <input type="search" id="trophy-search" placeholder="依名稱、條件或版本搜尋" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 只看未取得</label>
+      <button type="button">清除篩選</button>
+      <small class="save-note" data-error="瀏覽器無法儲存勾選進度。">勾選進度只存在此瀏覽器。</small>
       <span role="status" data-trophy-results data-label="找到 {n} 項"></span>
     </div>
+
 
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam 成就</h3>
       <p>未提供所選語言的條目沿用發行版原文。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-1668530">
     <summary><strong>Steam · 1668530</strong><span>48 項</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/1668530/">發行資料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_PLATINUM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <div class="trophy-body">
     <h4>Eternal Adventurer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all achievements.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關檔開第二輪，補第四季、追加委託與收集，再核對難度獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_GAMESTART">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Handyman, ho!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Started the handyman business.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>序章回島後跟著主線對話，和希格納一起開張便利屋，接下第一件工作。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_QUEST">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <div class="trophy-body">
     <h4>Hero of Remnant Isle</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed all quests.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。  · <a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=quests&amp;lang=en">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>二周目從頭重接。每章進神殿最深處前先回島交差，並對照攻略找隱藏委託，前一輪進度不累計。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_ENEMY">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <div class="trophy-body">
     <h4>War Stories</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Disclosed all enemy information.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季核對戰鬥紀錄中缺資料的敵人，回原關卡反覆擊倒。另查二周目的高位魔獸與第四季。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_COOKING">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <div class="trophy-body">
     <h4>Gourmet Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Learned all lunchbox recipes.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>逐章檢查商店與 NPC 的料理來源；比對食譜冊的缺項。若條件指定成品類型，請核對實際成品。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先看料理頁：全灰是未學會，暗色只是缺材料。帶材料回家請姊姊教全灰的便當。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_EQUIP">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <div class="trophy-body">
     <h4>Weapon Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all equipment.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先存滿百萬米拉再買高價品。核對兩人的裝備，別漏掉博物館捐滿後給諾伊的頭飾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_MAGIC">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <div class="trophy-body">
     <h4>Philosopher of the Arts</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all arts.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季重走各關，看到高位魔獸就擊倒並核對諾伊的新魔法。二周目再找第四季的缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_COLLECT">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <div class="trophy-body">
     <h4>First-Class Collector</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Donated all collectibles.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買狗屋後到海岬墓地附近收養小狗，過關後回家領取收藏品。連同任務獎品帶到博物館捐出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_CRAFT">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>Master-Level License</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed swordsman training with Master Orbus.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把關卡補到三星，包含二周目的第四季。帶著收集到的印章回海灘找師父，完成最後一項訓練。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_STAGE">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>Explorer of the Other World</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared all stages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在大陸地圖逐一切換季節，找沒有通關標記的關卡。第四季要以通關檔進入下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_STAR">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>Star Fragment Observer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Analyzed all Star Fragments.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先搜委託報酬和第四季寶箱，再把碎片帶回解析。最後核對每章是否都找到咪西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_NORMAL">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>Prospective Scholar</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Normal difficulty or above.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_HARD">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>Prodigy</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Hard difficulty or above.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>Ace of the Starry Sea</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Infinite difficulty.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_LV50">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>The Little Giant</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Reached level 50.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶滿便當重打能穩定過關的高等關卡，受傷就吃便當補血兼賺經驗，回島再補貨。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_GOLD">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>Mr. Millionaire</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Possessed over 1,000,000 mira at once.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先不買高價裝備。捐過的收藏品有多餘就賣掉，確認帳面餘額超過一百萬，再開始花錢。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ALL_MICHY">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>Mishy&#39;s Friend</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Found Mishy in every hiding place.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每章先找咪西並對話，共九次。序章查村長家圍牆，第一章查漁夫家右側，後日談別漏海岬遺跡頂端。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_STAGE_1">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <div class="trophy-body">
     <h4>Diligent Student</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared stages 10 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_STAGE_2">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <div class="trophy-body">
     <h4>Inquisitive Mind</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared stages 50 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_1">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <div class="trophy-body">
     <h4>Daring Warrior</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 200 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_2">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>Veteran Combatant</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 2,000 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_3">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <div class="trophy-body">
     <h4>Furious Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 5,000 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_A">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <div class="trophy-body">
     <h4>Peerless Magician</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 1,000 enemies with arts.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶諾伊回低等關卡，先引怪聚在一起，停下劍擊，改用範圍魔法收尾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_C">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>Secret Sword Dance</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 100 enemies with Sword Techniques.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找血量低的小怪，以師父教的劍技打出最後一擊；暫停用諾伊的魔法補刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_GUARD">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <div class="trophy-body">
     <h4>Hundred Flowers Interception</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Blocked 100 attacks with Guard.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>留一隻出招慢的敵人，對準揮擊時機防禦。成功擋下後拉開距離再引誘出手。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SLIP">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <div class="trophy-body">
     <h4>Spirit of Fortitude</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Fell 20 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先另存，找起點旁有深坑的關卡，從邊緣走下去。重生後補血再試，避免整隊失敗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BREAK">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>Incarnation of Destruction</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Destroyed 1,000 objects.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿途打碎木箱、木樁等可破壞物，過關後再跑一次。學會用破壞物延續連擊後可一起刷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_STAR">
+    <div class="trophy-meta"><span class="trophy-number">#28</span></div>
+    <div class="trophy-body">
     <h4>Crystal Stone Maniac</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Picked up 5,000 Small Crystal Stones.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿著關卡地面的小晶石路線走，連支路也撿完。只看場上原本放置的小晶石，不靠敵人掉落。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_NO_DAMAGE">
+    <div class="trophy-meta"><span class="trophy-number">#29</span></div>
+    <div class="trophy-body">
     <h4>Unstoppable Machine</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared a stage without taking damage 10 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>強化遠攻魔法後回第一大陸春季第一關，隔著距離清怪。受傷就重來，不要用補血替代無傷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_COMBO_100">
+    <div class="trophy-meta"><span class="trophy-number">#30</span></div>
+    <div class="trophy-body">
     <h4>Hundred Flower Strikes</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved CHAIN 100.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_COMBO_200">
+    <div class="trophy-meta"><span class="trophy-number">#31</span></div>
+    <div class="trophy-body">
     <h4>Like a Meteor Shower</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved CHAIN 200.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SPEEDCLEAR_1">
+    <div class="trophy-meta"><span class="trophy-number">#32</span></div>
+    <div class="trophy-body">
     <h4>Lightning Speed</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared a stage within 1 minute.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回春季第一關，先熟悉最短路徑。跳過支路和不必打的敵人，在 60 秒前碰到終點。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_GAMETIME50H">
+    <div class="trophy-meta"><span class="trophy-number">#33</span></div>
+    <div class="trophy-body">
     <h4>Unending Play</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved 50 hours of play time.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一存檔補收集與各季評價，每次存檔查看遊戲內計時，別把平台顯示的執行時間相加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS01">
+    <div class="trophy-meta"><span class="trophy-number">#34</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Twin Crags</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Duoscuri.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等平台翹起跳打頭部；躲過砸地的衝擊波，拉遠時改用魔法。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS02">
+    <div class="trophy-meta"><span class="trophy-number">#35</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Lightning Water Caller</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Palreschia.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等牠撲空，用蓄力技或魔法破壞背刺，再打露出的核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS03">
+    <div class="trophy-meta"><span class="trophy-number">#36</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Devil&#39;s Armor of Annihilation</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Cravaltarf.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用連跳登上頭頂，以武器擊落後追打；第二階段跳到背上瞄準核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS04">
+    <div class="trophy-meta"><span class="trophy-number">#37</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Red-Hot Goliath</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Sagischiron.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>不要用魔法。破壞四腳護甲，趁倒地從尾巴爬上背部，集中砍核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS05">
+    <div class="trophy-meta"><span class="trophy-number">#38</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Wheel of Judgment</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Livadriggar.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用齒輪驅動對準中央紅點移動，閃過彈幕後再切回中心碰撞。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS06">
+    <div class="trophy-meta"><span class="trophy-number">#39</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Violent Amber Wings</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Laigipan.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先用冰魔法減速繞打尾巴。飛起後改用齒輪驅動追撞，不再靠普通攻擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS07">
+    <div class="trophy-meta"><span class="trophy-number">#40</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Azure Ogre</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Ishtaurus.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用蓄力技破冰，鑽到身下打核心。第二階段不要站在頭部正前方。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS08">
+    <div class="trophy-meta"><span class="trophy-number">#41</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Jade Sword King</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Gradleon.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準翡翠稱號。打嘴裡的核心，升空後乘旋風抓齒輪，跳打尾巴讓牠墜地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS09">
+    <div class="trophy-meta"><span class="trophy-number">#42</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Crimson Demon Empress</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Armadaries.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準紅蓮稱號。先繞背打尾巴，看到抬蹄就防禦；熔岩出現後用防護圈靠近。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS10">
+    <div class="trophy-meta"><span class="trophy-number">#43</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Star-Slashing Knight</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Selam el Ordine.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>此戰無法用魔法。等對方衝來砍一下就翻滾退出，殘血時別貪刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS11">
+    <div class="trophy-meta"><span class="trophy-number">#44</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Usher of Myth</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Zechst di Quarius.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用魔法先打掉環繞的光球，護盾消失就追擊本體。下一輪重新找光球。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS12">
+    <div class="trophy-meta"><span class="trophy-number">#45</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Vacant Star Core</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Stel Alacran.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>抓住尾巴登高，破壞手臂後沿手臂前進，蓄力破開掌側護甲再打核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_AFTERSTART">
+    <div class="trophy-meta"><span class="trophy-number">#46</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>New Days</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Started the After Story.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線結束後繼續遊玩，進入後日談再回島探索，不要另開全新進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS13">
+    <div class="trophy-meta"><span class="trophy-number">#47</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Divine Armor of Purity</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Labe Virgo.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先破壞雙手核心，再左右各點亮齒輪兩次；平台升高後攻擊頭部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOSS14">
+    <div class="trophy-meta"><span class="trophy-number">#48</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Weaver of Paradise</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Noi Steladia.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>別追本體，先清平台上的怪物。倒數開始後沿場地繞一圈，在時限內破壞全部花朵。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1668530/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
-  </details><details class="trophy-edition">
+  </details><details class="trophy-edition" data-edition="steam-1732390">
     <summary><strong>Steam · 雲豹娛樂版 · 1732390</strong><span>48 項</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/1732390/">發行資料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="PLATINUM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <div class="trophy-body">
     <h4>稱霸《那由多之軌跡》 <small class="trophy-original-title">Nayuta no Kiseki Mastery</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得了所有成就</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關檔開第二輪，補第四季、追加委託與收集，再核對難度獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="GAMESTART">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>萬事屋開工！ <small class="trophy-original-title">Start of a Handyman!</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開始萬事屋的工作</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>序章回島後跟著主線對話，和希格納一起開張便利屋，接下第一件工作。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_QUEST">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <div class="trophy-body">
     <h4>失落之島的英雄 <small class="trophy-original-title">Hero of Remnant Island</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成所有委託</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。  · <a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=quests&amp;lang=en">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>二周目從頭重接。每章進神殿最深處前先回島交差，並對照攻略找隱藏委託，前一輪進度不累計。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_ENEMY">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <div class="trophy-body">
     <h4>戰記傳承者 <small class="trophy-original-title">Teller of Battles</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>解鎖所有的敵人資訊</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季核對戰鬥紀錄中缺資料的敵人，回原關卡反覆擊倒。另查二周目的高位魔獸與第四季。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_COOKING">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <div class="trophy-body">
     <h4>美食大師 <small class="trophy-original-title">Gourmet Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>學會所有便當作法</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>逐章檢查商店與 NPC 的料理來源；比對食譜冊的缺項。若條件指定成品類型，請核對實際成品。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先看料理頁：全灰是未學會，暗色只是缺材料。帶材料回家請姊姊教全灰的便當。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_EQUIP">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <div class="trophy-body">
     <h4>武器大師 <small class="trophy-original-title">Weapon Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有裝備</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先存滿百萬米拉再買高價品。核對兩人的裝備，別漏掉博物館捐滿後給諾伊的頭飾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_MAGIC">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <div class="trophy-body">
     <h4>操縱萬象者 <small class="trophy-original-title">Hand of All Creation</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有魔法</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季重走各關，看到高位魔獸就擊倒並核對諾伊的新魔法。二周目再找第四季的缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_COLLECT">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <div class="trophy-body">
     <h4>一流收藏家 <small class="trophy-original-title">Top-Class Collector</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>捐贈所有收藏道具</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買狗屋後到海岬墓地附近收養小狗，過關後回家領取收藏品。連同任務獎品帶到博物館捐出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_CRAFT">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>盡得真傳 <small class="trophy-original-title">Fully Licensed</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成師父的所有鍛鍊項目</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把關卡補到三星，包含二周目的第四季。帶著收集到的印章回海灘找師父，完成最後一項訓練。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_STAGE">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>踏遍異世界 <small class="trophy-original-title">Otherworldly Traveler</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成所有關卡</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在大陸地圖逐一切換季節，找沒有通關標記的關卡。第四季要以通關檔進入下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_STAR">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>星辰碎片觀測士 <small class="trophy-original-title">Star Shard Observer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>解析所有星辰碎片</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先搜委託報酬和第四季寶箱，再把碎片帶回解析。最後核對每章是否都找到咪西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="NORMAL">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>初出茅廬 <small class="trophy-original-title">Beginner Scholar</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以NORMAL以上難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="HARD">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>明日之星 <small class="trophy-original-title">Future Talent</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以HARD以上難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>星海智者 <small class="trophy-original-title">God of the Sea of Stars</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以INFINITY難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="LV50">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>小小巨人 <small class="trophy-original-title">Little Giant</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>將等級提升至50</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶滿便當重打能穩定過關的高等關卡，受傷就吃便當補血兼賺經驗，回島再補貨。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_GOLD">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>百萬富翁 <small class="trophy-original-title">Millionaire</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>持有金錢達到100萬米拉以上</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先不買高價裝備。捐過的收藏品有多餘就賣掉，確認帳面餘額超過一百萬，再開始花錢。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALL_MICHY">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>咪西之友 <small class="trophy-original-title">Friend to Mishy</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>掌握時機找到所有咪西</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每章先找咪西並對話，共九次。序章查村長家圍牆，第一章查漁夫家右側，後日談別漏海岬遺跡頂端。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="STAGE_1">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <div class="trophy-body">
     <h4>充滿好奇心 <small class="trophy-original-title">Diligent Curiosity</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成關卡10次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="STAGE_2">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <div class="trophy-body">
     <h4>鋼鐵探究心 <small class="trophy-original-title">Inquisitive Spirit of Steel</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成關卡50次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILL_1">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <div class="trophy-body">
     <h4>果敢戰士 <small class="trophy-original-title">Fierce Warrior</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒200個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILL_2">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>歷戰鬥士 <small class="trophy-original-title">Historic Warrior</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒2000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILL_3">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <div class="trophy-body">
     <h4>驍勇強者 <small class="trophy-original-title">Intense Warrior</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒5000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILL_A">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <div class="trophy-body">
     <h4>魔道無雙 <small class="trophy-original-title">Peerless Magic</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以魔法打倒1000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶諾伊回低等關卡，先引怪聚在一起，停下劍擊，改用範圍魔法收尾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILL_C">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>祕劍亂舞 <small class="trophy-original-title">Secret Sword Dancer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以劍技打倒100個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找血量低的小怪，以師父教的劍技打出最後一擊；暫停用諾伊的魔法補刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="GUARD">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <div class="trophy-body">
     <h4>百花迎擊 <small class="trophy-original-title">A Hundred Counters</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>防禦100次攻擊</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>留一隻出招慢的敵人，對準揮擊時機防禦。成功擋下後拉開距離再引誘出手。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SLIP">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <div class="trophy-body">
     <h4>不屈不撓 <small class="trophy-original-title">Indomitable Spirit</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>滑落20次</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先另存，找起點旁有深坑的關卡，從邊緣走下去。重生後補血再試，避免整隊失敗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BREAK">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>破壞的化身 <small class="trophy-original-title">Avatar of Destruction</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>破壞1000個物件</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿途打碎木箱、木樁等可破壞物，過關後再跑一次。學會用破壞物延續連擊後可一起刷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="STAR">
+    <div class="trophy-meta"><span class="trophy-number">#28</span></div>
+    <div class="trophy-body">
     <h4>晶石狂熱者 <small class="trophy-original-title">Crystal Maniac</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>拾取5000個小型晶石</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿著關卡地面的小晶石路線走，連支路也撿完。只看場上原本放置的小晶石，不靠敵人掉落。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="NO_DAMAGE">
+    <div class="trophy-meta"><span class="trophy-number">#29</span></div>
+    <div class="trophy-body">
     <h4>鋒頭正健 <small class="trophy-original-title">Spirited Advance</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>無傷完成關卡10次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>強化遠攻魔法後回第一大陸春季第一關，隔著距離清怪。受傷就重來，不要用補血替代無傷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="COMBO_100">
+    <div class="trophy-meta"><span class="trophy-number">#30</span></div>
+    <div class="trophy-body">
     <h4>百花連擊 <small class="trophy-original-title">Hundred Cuts</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成100 CHAIN</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="COMBO_200">
+    <div class="trophy-meta"><span class="trophy-number">#31</span></div>
+    <div class="trophy-body">
     <h4>宛如星雨 <small class="trophy-original-title">Like a Rain of Stars</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成200 CHAIN</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SPEEDCLEAR_1">
+    <div class="trophy-meta"><span class="trophy-number">#32</span></div>
+    <div class="trophy-body">
     <h4>電光石火 <small class="trophy-original-title">Lightning Speed</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在1分鐘內完成關卡</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回春季第一關，先熟悉最短路徑。跳過支路和不必打的敵人，在 60 秒前碰到終點。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="GAMETIME50H">
+    <div class="trophy-meta"><span class="trophy-number">#33</span></div>
+    <div class="trophy-body">
     <h4>持之以恆 <small class="trophy-original-title">Expert Player</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>遊玩時間超過50小時</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一存檔補收集與各季評價，每次存檔查看遊戲內計時，別把平台顯示的執行時間相加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS01">
+    <div class="trophy-meta"><span class="trophy-number">#34</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《雙生巨岩》 <small class="trophy-original-title">Twin Colossi</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《雙生巨岩》孿生克洛伊茲</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等平台翹起跳打頭部；躲過砸地的衝擊波，拉遠時改用魔法。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS02">
+    <div class="trophy-meta"><span class="trophy-number">#35</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《招雷水君》 <small class="trophy-original-title">Caller of Lightning</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《招雷水君》帕爾雷席亞</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等牠撲空，用蓄力技或魔法破壞背刺，再打露出的核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS03">
+    <div class="trophy-meta"><span class="trophy-number">#36</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《殲滅魔甲》 <small class="trophy-original-title">Armor of Annihilation</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《殲滅魔甲》庫拉巴塔爾夫</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用連跳登上頭頂，以武器擊落後追打；第二階段跳到背上瞄準核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS04">
+    <div class="trophy-meta"><span class="trophy-number">#37</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《灼熱凶獸》 <small class="trophy-original-title">Scorching Fury</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《灼熱凶獸》薩傑斯凱隆</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>不要用魔法。破壞四腳護甲，趁倒地從尾巴爬上背部，集中砍核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS05">
+    <div class="trophy-meta"><span class="trophy-number">#38</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《審判車輪》 <small class="trophy-original-title">Wheel of Judgement</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《審判車輪》里巴德里格</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用齒輪驅動對準中央紅點移動，閃過彈幕後再切回中心碰撞。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS06">
+    <div class="trophy-meta"><span class="trophy-number">#39</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《琥珀暴翼》 <small class="trophy-original-title">Amber Wing</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《琥珀暴翼》萊奇巴恩</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先用冰魔法減速繞打尾巴。飛起後改用齒輪驅動追撞，不再靠普通攻擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS07">
+    <div class="trophy-meta"><span class="trophy-number">#40</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《碧藍剛鬼》 <small class="trophy-original-title">Azure Ogre</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《碧藍剛鬼》伊修塔洛斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用蓄力技破冰，鑽到身下打核心。第二階段不要站在頭部正前方。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS08">
+    <div class="trophy-meta"><span class="trophy-number">#41</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《翡翠劍王》 <small class="trophy-original-title">Jade Sword King</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《翡翠劍王》格蘭德里恩</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準翡翠稱號。打嘴裡的核心，升空後乘旋風抓齒輪，跳打尾巴讓牠墜地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS09">
+    <div class="trophy-meta"><span class="trophy-number">#42</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《紅蓮魔帝》 <small class="trophy-original-title">Crimson Demon Lord</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《紅蓮魔帝》阿瑪達利埃斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準紅蓮稱號。先繞背打尾巴，看到抬蹄就防禦；熔岩出現後用防護圈靠近。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS10">
+    <div class="trophy-meta"><span class="trophy-number">#43</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《星伐騎士》 <small class="trophy-original-title">Starfall Knight</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《星伐騎士》瑟拉姆・伊爾・奧爾丁</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>此戰無法用魔法。等對方衝來砍一下就翻滾退出，殘血時別貪刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS11">
+    <div class="trophy-meta"><span class="trophy-number">#44</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《神話引導者》 <small class="trophy-original-title">Mythic Leader</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《神話引導者》傑克斯特・吉・居里亞斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用魔法先打掉環繞的光球，護盾消失就追擊本體。下一輪重新找光球。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS12">
+    <div class="trophy-meta"><span class="trophy-number">#45</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《虛無星核》 <small class="trophy-original-title">Vacuous Planetary Core</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《虛無星核》斯特爾・亞拉克蘭</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>抓住尾巴登高，破壞手臂後沿手臂前進，蓄力破開掌側護甲再打核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="AFTERSTART">
+    <div class="trophy-meta"><span class="trophy-number">#46</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>全新的每一天 <small class="trophy-original-title">A New Day</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開始遊玩後日譚</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。  <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線結束後繼續遊玩，進入後日談再回島探索，不要另開全新進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS13">
+    <div class="trophy-meta"><span class="trophy-number">#47</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《純潔神鎧》 <small class="trophy-original-title">Pure Celestial Armor</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《純潔神鎧》拉貝・巴爾格斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先破壞雙手核心，再左右各點亮齒輪兩次；平台升高後攻擊頭部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BOSS14">
+    <div class="trophy-meta"><span class="trophy-number">#48</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>《樂園編織者》 <small class="trophy-original-title">Weaver of Paradise</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《樂園編織者》諾伊・斯特拉迪雅</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>別追本體，先清平台上的怪物。倒數開始後沿場地繞一圈，在時限內破壞全部花朵。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/1732390/?l=tchinese">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStation 獎盃</h3>
       <p>下列是原生平台的清單。若以 PS5 執行相容的 PS4 版，仍看 PS4 的獎盃組。</p>
-      <details class="trophy-edition">
-    <summary><strong>PS4 · 日文（日本）</strong><span>48 項</span></summary>
+      <details class="trophy-edition" data-edition="psn-12742">
+    <summary><strong>PS4 · 日文（日本） · NPWR23531_00</strong><span>48 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/12742">PSRay · NPWR23531_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>稱霸《那由多之軌跡》 <small class="trophy-original-title">那由多の軌跡・制覇</small> <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <div class="trophy-body">
+    <h4>稱霸《那由多之軌跡》 <small class="trophy-original-title">那由多の軌跡・制覇</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有獎盃</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關檔開第二輪，補第四季、追加委託與收集，再核對難度獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>萬事屋開工！ <small class="trophy-original-title">便利屋始動！</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>萬事屋開工！ <small class="trophy-original-title">便利屋始動！</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開始萬事屋的工作</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>序章回島後跟著主線對話，和希格納一起開張便利屋，接下第一件工作。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>失落之島的英雄 <small class="trophy-original-title">残され島の英雄</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>失落之島的英雄 <small class="trophy-original-title">残され島の英雄</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成所有委託</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。  · <a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=quests&amp;lang=en">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>二周目從頭重接。每章進神殿最深處前先回島交差，並對照攻略找隱藏委託，前一輪進度不累計。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>戰記傳承者 <small class="trophy-original-title">戦記の語り部</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>戰記傳承者 <small class="trophy-original-title">戦記の語り部</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>解鎖所有的敵人資訊</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季核對戰鬥紀錄中缺資料的敵人，回原關卡反覆擊倒。另查二周目的高位魔獸與第四季。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>美食大師 <small class="trophy-original-title">グルメマスター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>美食大師 <small class="trophy-original-title">グルメマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>學會所有便當作法</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先看料理頁：全灰是未學會，暗色只是缺材料。帶材料回家請姊姊教全灰的便當。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>武器大師 <small class="trophy-original-title">ウェポンマスター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>武器大師 <small class="trophy-original-title">ウェポンマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有裝備</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先存滿百萬米拉再買高價品。核對兩人的裝備，別漏掉博物館捐滿後給諾伊的頭飾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>操縱萬象者 <small class="trophy-original-title">万象の繰り手</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>操縱萬象者 <small class="trophy-original-title">万象の繰り手</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有魔法</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季重走各關，看到高位魔獸就擊倒並核對諾伊的新魔法。二周目再找第四季的缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>一流收藏家 <small class="trophy-original-title">一流コレクター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>一流收藏家 <small class="trophy-original-title">一流コレクター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>捐贈所有收藏道具</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買狗屋後到海岬墓地附近收養小狗，過關後回家領取收藏品。連同任務獎品帶到博物館捐出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>盡得真傳 <small class="trophy-original-title">免許皆伝</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>盡得真傳 <small class="trophy-original-title">免許皆伝</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成師父的所有鍛鍊項目</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把關卡補到三星，包含二周目的第四季。帶著收集到的印章回海灘找師父，完成最後一項訓練。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>踏遍異世界 <small class="trophy-original-title">異世界の踏破者</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>踏遍異世界 <small class="trophy-original-title">異世界の踏破者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成所有關卡</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在大陸地圖逐一切換季節，找沒有通關標記的關卡。第四季要以通關檔進入下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>星辰碎片觀測士 <small class="trophy-original-title">星片観測士</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>星辰碎片觀測士 <small class="trophy-original-title">星片観測士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>解析所有星辰碎片</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先搜委託報酬和第四季寶箱，再把碎片帶回解析。最後核對每章是否都找到咪西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>初出茅廬 <small class="trophy-original-title">学者の卵</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>初出茅廬 <small class="trophy-original-title">学者の卵</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以NORMAL以上難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>明日之星 <small class="trophy-original-title">未来の逸材</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>明日之星 <small class="trophy-original-title">未来の逸材</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以HARD以上難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>星海智者 <small class="trophy-original-title">星海を識る者</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>星海智者 <small class="trophy-original-title">星海を識る者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以INFINITY難度完成遊戲</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>小小巨人 <small class="trophy-original-title">小さな巨人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>小小巨人 <small class="trophy-original-title">小さな巨人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>將等級提升至50</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶滿便當重打能穩定過關的高等關卡，受傷就吃便當補血兼賺經驗，回島再補貨。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>持有金錢達到100萬米拉以上</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先不買高價裝備。捐過的收藏品有多餘就賣掉，確認帳面餘額超過一百萬，再開始花錢。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>咪西之友 <small class="trophy-original-title">みっしぃの友</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>咪西之友 <small class="trophy-original-title">みっしぃの友</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>掌握時機找到所有咪西</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每章先找咪西並對話，共九次。序章查村長家圍牆，第一章查漁夫家右側，後日談別漏海岬遺跡頂端。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>充滿好奇心 <small class="trophy-original-title">弛まぬ好奇心</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>充滿好奇心 <small class="trophy-original-title">弛まぬ好奇心</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成關卡10次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>鋼鐵探究心 <small class="trophy-original-title">鋼鉄の探究心</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>鋼鐵探究心 <small class="trophy-original-title">鋼鉄の探究心</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成關卡50次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>果敢戰士 <small class="trophy-original-title">果敢な戦士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>果敢戰士 <small class="trophy-original-title">果敢な戦士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒200個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歷戰鬥士 <small class="trophy-original-title">歴戦の闘士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>歷戰鬥士 <small class="trophy-original-title">歴戦の闘士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒2000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>驍勇強者 <small class="trophy-original-title">獅子奮迅の猛者</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>驍勇強者 <small class="trophy-original-title">獅子奮迅の猛者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒5000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>魔道無雙 <small class="trophy-original-title">魔道無双</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>魔道無雙 <small class="trophy-original-title">魔道無双</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以魔法打倒1000個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶諾伊回低等關卡，先引怪聚在一起，停下劍擊，改用範圍魔法收尾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>祕劍亂舞 <small class="trophy-original-title">秘剣乱舞</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>祕劍亂舞 <small class="trophy-original-title">秘剣乱舞</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以劍技打倒100個敵人</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找血量低的小怪，以師父教的劍技打出最後一擊；暫停用諾伊的魔法補刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花迎擊 <small class="trophy-original-title">百花迎撃</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百花迎擊 <small class="trophy-original-title">百花迎撃</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>防禦100次攻擊</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>留一隻出招慢的敵人，對準揮擊時機防禦。成功擋下後拉開距離再引誘出手。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不屈不撓 <small class="trophy-original-title">不屈の精神</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>不屈不撓 <small class="trophy-original-title">不屈の精神</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>滑落20次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先另存，找起點旁有深坑的關卡，從邊緣走下去。重生後補血再試，避免整隊失敗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>破壞的化身 <small class="trophy-original-title">破壊の化身</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>破壞的化身 <small class="trophy-original-title">破壊の化身</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>破壞1000個物件</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿途打碎木箱、木樁等可破壞物，過關後再跑一次。學會用破壞物延續連擊後可一起刷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>晶石狂熱者 <small class="trophy-original-title">晶石マニア</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>晶石狂熱者 <small class="trophy-original-title">晶石マニア</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>拾取5000個小型晶石</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿著關卡地面的小晶石路線走，連支路也撿完。只看場上原本放置的小晶石，不靠敵人掉落。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>鋒頭正健 <small class="trophy-original-title">快進気鋭</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>鋒頭正健 <small class="trophy-original-title">快進気鋭</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>無傷完成關卡10次</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>強化遠攻魔法後回第一大陸春季第一關，隔著距離清怪。受傷就重來，不要用補血替代無傷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花連擊 <small class="trophy-original-title">百花連撃</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百花連擊 <small class="trophy-original-title">百花連撃</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成100 CHAIN</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>宛如星雨 <small class="trophy-original-title">星雨の如し</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>宛如星雨 <small class="trophy-original-title">星雨の如し</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成200 CHAIN</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>電光石火 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>電光石火</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在1分鐘內完成關卡</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回春季第一關，先熟悉最短路徑。跳過支路和不必打的敵人，在 60 秒前碰到終點。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>持之以恆 <small class="trophy-original-title">継続の粋人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>持之以恆 <small class="trophy-original-title">継続の粋人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>遊玩時間超過50小時</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一存檔補收集與各季評價，每次存檔查看遊戲內計時，別把平台顯示的執行時間相加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《雙生巨岩》 <small class="trophy-original-title">《双たる巨岩》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《雙生巨岩》 <small class="trophy-original-title">《双たる巨岩》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《雙生巨岩》孿生克洛伊茲</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等平台翹起跳打頭部；躲過砸地的衝擊波，拉遠時改用魔法。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《招雷水君》 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《招雷水君》</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《招雷水君》帕爾雷席亞</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等牠撲空，用蓄力技或魔法破壞背刺，再打露出的核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《殲滅魔甲》 <small class="trophy-original-title">《殲滅の魔甲》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《殲滅魔甲》 <small class="trophy-original-title">《殲滅の魔甲》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《殲滅魔甲》庫拉巴塔爾夫</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用連跳登上頭頂，以武器擊落後追打；第二階段跳到背上瞄準核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《灼熱凶獸》 <small class="trophy-original-title">《灼熱凶獣》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《灼熱凶獸》 <small class="trophy-original-title">《灼熱凶獣》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《灼熱凶獸》薩傑斯凱隆</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>不要用魔法。破壞四腳護甲，趁倒地從尾巴爬上背部，集中砍核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《審判車輪》 <small class="trophy-original-title">《審判の車輪》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《審判車輪》 <small class="trophy-original-title">《審判の車輪》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《審判車輪》里巴德里格</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用齒輪驅動對準中央紅點移動，閃過彈幕後再切回中心碰撞。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《琥珀暴翼》 <small class="trophy-original-title">《琥珀の暴翼》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《琥珀暴翼》 <small class="trophy-original-title">《琥珀の暴翼》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《琥珀暴翼》萊奇巴恩</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先用冰魔法減速繞打尾巴。飛起後改用齒輪驅動追撞，不再靠普通攻擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《碧藍剛鬼》 <small class="trophy-original-title">《紺碧の剛鬼》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《碧藍剛鬼》 <small class="trophy-original-title">《紺碧の剛鬼》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《碧藍剛鬼》伊修塔洛斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用蓄力技破冰，鑽到身下打核心。第二階段不要站在頭部正前方。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《翡翠劍王》 <small class="trophy-original-title">《翡翠の剣王》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《翡翠劍王》 <small class="trophy-original-title">《翡翠の剣王》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《翡翠劍王》格蘭德里恩</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準翡翠稱號。打嘴裡的核心，升空後乘旋風抓齒輪，跳打尾巴讓牠墜地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《紅蓮魔帝》 <small class="trophy-original-title">《紅蓮の魔帝》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《紅蓮魔帝》 <small class="trophy-original-title">《紅蓮の魔帝》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《紅蓮魔帝》阿瑪達利埃斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準紅蓮稱號。先繞背打尾巴，看到抬蹄就防禦；熔岩出現後用防護圈靠近。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《星伐騎士》 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《星伐騎士》</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《星伐騎士》瑟拉姆・伊爾・奧爾丁</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>此戰無法用魔法。等對方衝來砍一下就翻滾退出，殘血時別貪刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《神話引導者》 <small class="trophy-original-title">《神話を導く者》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《神話引導者》 <small class="trophy-original-title">《神話を導く者》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《神話引導者》傑克斯特・吉・居里亞斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用魔法先打掉環繞的光球，護盾消失就追擊本體。下一輪重新找光球。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《虛無星核》 <small class="trophy-original-title">《虚無なる星核》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《虛無星核》 <small class="trophy-original-title">《虚無なる星核》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《虛無星核》斯特爾・亞拉克蘭</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>抓住尾巴登高，破壞手臂後沿手臂前進，蓄力破開掌側護甲再打核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>全新的每一天 <small class="trophy-original-title">新たなる日々</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>全新的每一天 <small class="trophy-original-title">新たなる日々</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開始遊玩後日譚</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線結束後繼續遊玩，進入後日談再回島探索，不要另開全新進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《純潔神鎧》 <small class="trophy-original-title">《純潔の神鎧》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《純潔神鎧》 <small class="trophy-original-title">《純潔の神鎧》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《純潔神鎧》拉貝・巴爾格斯</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先破壞雙手核心，再左右各點亮齒輪兩次；平台升高後攻擊頭部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>《樂園編織者》 <small class="trophy-original-title">《楽園の紡ぎ手》</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-12742-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>《樂園編織者》 <small class="trophy-original-title">《楽園の紡ぎ手》</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒《樂園編織者》諾伊・斯特拉迪雅</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>別追本體，先清平台上的怪物。倒數開始後沿場地繞一圈，在時限內破壞全部花朵。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/12742">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
-  </details><details class="trophy-edition">
-    <summary><strong>PS4 · 英文（美國）</strong><span>48 項</span></summary>
+  </details><details class="trophy-edition" data-edition="psn-23242">
+    <summary><strong>PS4 · 英文（美國） · NPWR38802_00</strong><span>48 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/23242">PSRay · NPWR38802_00 ↗</a> · <a href="https://psray.net/trophies/23289">PSRay · NPWR38803_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>Eternal Adventurer <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <div class="trophy-body">
+    <h4>Eternal Adventurer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all achievements.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關檔開第二輪，補第四季、追加委託與收集，再核對難度獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Handyman, ho! <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Handyman, ho!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Started the handyman business.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>序章回島後跟著主線對話，和希格納一起開張便利屋，接下第一件工作。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Hero of Remnant Isle <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Hero of Remnant Isle</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed all quests.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。  · <a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=quests&amp;lang=en">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>二周目從頭重接。每章進神殿最深處前先回島交差，並對照攻略找隱藏委託，前一輪進度不累計。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>War Stories <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>War Stories</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Disclosed all enemy information.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季核對戰鬥紀錄中缺資料的敵人，回原關卡反覆擊倒。另查二周目的高位魔獸與第四季。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Gourmet Master <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Gourmet Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Learned all lunchbox recipes.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>逐章檢查商店與 NPC 的料理來源；比對食譜冊的缺項。若條件指定成品類型，請核對實際成品。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先看料理頁：全灰是未學會，暗色只是缺材料。帶材料回家請姊姊教全灰的便當。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Weapon Master <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Weapon Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all equipment.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先存滿百萬米拉再買高價品。核對兩人的裝備，別漏掉博物館捐滿後給諾伊的頭飾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Philosopher of the Arts <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Philosopher of the Arts</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Acquired all arts.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐季重走各關，看到高位魔獸就擊倒並核對諾伊的新魔法。二周目再找第四季的缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>First-Class Collector <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>First-Class Collector</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Donated all collectibles.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>買狗屋後到海岬墓地附近收養小狗，過關後回家領取收藏品。連同任務獎品帶到博物館捐出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Master-Level License <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Master-Level License</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed swordsman training with Master Orbus.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把關卡補到三星，包含二周目的第四季。帶著收集到的印章回海灘找師父，完成最後一項訓練。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Explorer of the Other World <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Explorer of the Other World</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared all stages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在大陸地圖逐一切換季節，找沒有通關標記的關卡。第四季要以通關檔進入下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Star Fragment Observer <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Star Fragment Observer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Analyzed all Star Fragments.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先搜委託報酬和第四季寶箱，再把碎片帶回解析。最後核對每章是否都找到咪西。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Prospective Scholar <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Prospective Scholar</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Normal difficulty or above.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Prodigy <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Prodigy</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Hard difficulty or above.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ace of the Starry Sea <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>Ace of the Starry Sea</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared the game on Infinite difficulty.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>開局選條件指定的難度，保留獨立存檔。挑戰最高難度前先繼承裝備、強化追蹤雷射，打完後日談。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Little Giant <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>The Little Giant</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Reached level 50.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶滿便當重打能穩定過關的高等關卡，受傷就吃便當補血兼賺經驗，回島再補貨。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Mr. Millionaire <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Mr. Millionaire</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Possessed over 1,000,000 mira at once.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先不買高價裝備。捐過的收藏品有多餘就賣掉，確認帳面餘額超過一百萬，再開始花錢。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Mishy&#39;s Friend <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Mishy&#39;s Friend</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Found Mishy in every hiding place.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每章先找咪西並對話，共九次。序章查村長家圍牆，第一章查漁夫家右側，後日談別漏海岬遺跡頂端。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Diligent Student <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Diligent Student</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared stages 10 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Inquisitive Mind <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Inquisitive Mind</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared stages 50 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>重打第一大陸春季第一關，跑到終點看完結算再重進，順便練無傷與速通。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Daring Warrior <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Daring Warrior</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 200 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Veteran Combatant <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Veteran Combatant</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 2,000 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Furious Fighter <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Furious Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 5,000 enemies.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>選岔路多、敵人密集的關卡，走完支路並清場。結算後重進，輪流用劍技與魔法補尾刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Peerless Magician <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Peerless Magician</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 1,000 enemies with arts.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>帶諾伊回低等關卡，先引怪聚在一起，停下劍擊，改用範圍魔法收尾。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Secret Sword Dance <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Secret Sword Dance</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 100 enemies with Sword Techniques.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找血量低的小怪，以師父教的劍技打出最後一擊；暫停用諾伊的魔法補刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Hundred Flowers Interception <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Hundred Flowers Interception</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Blocked 100 attacks with Guard.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>留一隻出招慢的敵人，對準揮擊時機防禦。成功擋下後拉開距離再引誘出手。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Spirit of Fortitude <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Spirit of Fortitude</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Fell 20 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先另存，找起點旁有深坑的關卡，從邊緣走下去。重生後補血再試，避免整隊失敗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Incarnation of Destruction <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Incarnation of Destruction</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Destroyed 1,000 objects.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿途打碎木箱、木樁等可破壞物，過關後再跑一次。學會用破壞物延續連擊後可一起刷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Crystal Stone Maniac <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Crystal Stone Maniac</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Picked up 5,000 Small Crystal Stones.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>沿著關卡地面的小晶石路線走，連支路也撿完。只看場上原本放置的小晶石，不靠敵人掉落。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Unstoppable Machine <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Unstoppable Machine</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared a stage without taking damage 10 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>強化遠攻魔法後回第一大陸春季第一關，隔著距離清怪。受傷就重來，不要用補血替代無傷。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Hundred Flower Strikes <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Hundred Flower Strikes</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved CHAIN 100.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Like a Meteor Shower <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Like a Meteor Shower</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved CHAIN 200.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先找師父學會破壞物延續連擊。用追蹤雷射打敵群，跑向下一群時打碎路邊物件，別讓 CHAIN 歸零。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Lightning Speed <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Lightning Speed</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Cleared a stage within 1 minute.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>回春季第一關，先熟悉最短路徑。跳過支路和不必打的敵人，在 60 秒前碰到終點。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Unending Play <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trocon-syugi.com/nayuta-kai/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Unending Play</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved 50 hours of play time.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一存檔補收集與各季評價，每次存檔查看遊戲內計時，別把平台顯示的執行時間相加。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Twin Crags <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Twin Crags</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Duoscuri.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等平台翹起跳打頭部；躲過砸地的衝擊波，拉遠時改用魔法。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Lightning Water Caller <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Lightning Water Caller</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Palreschia.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>等牠撲空，用蓄力技或魔法破壞背刺，再打露出的核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Devil&#39;s Armor of Annihilation <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Devil&#39;s Armor of Annihilation</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Cravaltarf.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用連跳登上頭頂，以武器擊落後追打；第二階段跳到背上瞄準核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Red-Hot Goliath <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Red-Hot Goliath</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Sagischiron.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>不要用魔法。破壞四腳護甲，趁倒地從尾巴爬上背部，集中砍核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Wheel of Judgment <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Wheel of Judgment</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Livadriggar.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用齒輪驅動對準中央紅點移動，閃過彈幕後再切回中心碰撞。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Violent Amber Wings <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Violent Amber Wings</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Laigipan.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先用冰魔法減速繞打尾巴。飛起後改用齒輪驅動追撞，不再靠普通攻擊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Azure Ogre <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Azure Ogre</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Ishtaurus.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用蓄力技破冰，鑽到身下打核心。第二階段不要站在頭部正前方。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Jade Sword King <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Jade Sword King</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Gradleon.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準翡翠稱號。打嘴裡的核心，升空後乘旋風抓齒輪，跳打尾巴讓牠墜地。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Crimson Demon Empress <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Crimson Demon Empress</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Armadaries.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>認準紅蓮稱號。先繞背打尾巴，看到抬蹄就防禦；熔岩出現後用防護圈靠近。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Star-Slashing Knight <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Star-Slashing Knight</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Selam el Ordine.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>此戰無法用魔法。等對方衝來砍一下就翻滾退出，殘血時別貪刀。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Usher of Myth <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Usher of Myth</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Zechst di Quarius.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用魔法先打掉環繞的光球，護盾消失就追擊本體。下一輪重新找光球。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Vacant Star Core <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Vacant Star Core</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Stel Alacran.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>抓住尾巴登高，破壞手臂後沿手臂前進，蓄力破開掌側護甲再打核心。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>New Days <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>New Days</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Started the After Story.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線結束後繼續遊玩，進入後日談再回島探索，不要另開全新進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Divine Armor of Purity <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Divine Armor of Purity</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Labe Virgo.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先破壞雙手核心，再左右各點亮齒輪兩次；平台升高後攻擊頭部。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Weaver of Paradise <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-23242-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Weaver of Paradise</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Noi Steladia.</dd></div>
-      <div><dt>實作解法</dt><dd>逐步解法尚待核實。 </dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>別追本體，先清平台上的怪物。倒數開始後沿場地繞一圈，在時限內破壞全部花朵。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/23242">條件出處 ↗</a> <a href="https://trails-game.com/walkthrough/nayuta-walkthrough/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -1252,10 +2219,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>玩家攻略與討論</h3>
-      <ul class="trophy-discussions">
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3039036429">本作品的玩家攻略 ↗</a></li>
 
         <li><a href="https://steamcommunity.com/app/1668530/discussions/">Steam 討論區 · 1668530 ↗</a></li><li><a href="https://steamcommunity.com/app/1732390/discussions/">Steam 討論區 · 1732390 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -1266,92 +2236,112 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="pro">
             <h3>序章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>序章先回信箱接便當委託，章末前交付。同章另有劍術訓練。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#prologue">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第 1 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>春季第一個關卡結束後回島查信箱。維爾的挑戰與謝禮案各自派發。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>第一關岔路查頭部裝備寶箱和千年梅；關卡結束後可向碼頭居民取花束星片。</dd></div>
-              <div><dt>成就條件</dt><dd>每關把通關、寶箱與大型結晶、額外任務三項記錄分開。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>每關把通關、寶箱與大型結晶、額外任務三項記錄分開。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-1">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第 2 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>住旅館二樓的醫師不會投信。到場接診察協助，回報後拿飛行模型。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-2">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第 3 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>顏料委託要三色。藍色在冬季關卡跳台右邊較低的平台。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-3">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch4">
             <h3>第 4 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>協助男爵尋女，星之庭園找回人後要回去報告，再在家解析獲得的星片。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-4">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch5">
             <h3>第 5 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>精靈案先向各神殿管理者打聽，再分別去夏、秋、冬的指定關卡找三人。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-5">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch6">
             <h3>第 6 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>新菜單的獎勵有高級料理指南 3，交材料後別漏領。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#chapter-6">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale-1">
             <h3>終章 · 第 1 段</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>終章另有異世界調查委託，探索星核神殿前先回島核對。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#final-1">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale-2">
             <h3>終章 · 第 2 段</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>打完本篇保留通關紀錄，然後以後日談補島上的新委託及星片。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>打完本篇保留通關紀錄，然後以後日談補島上的新委託及星片。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#final-2">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="epilogue">
             <h3>後日談</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>密封盒要依春、夏、秋、冬順序調查四處。回報後解析星片，再保存後日談完成檔。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>本欄尚待逐項核對，請以本章來源查找。</dd></div>
-              <div><dt>成就條件</dt><dd>本篇通關後從標題選後日談。完成後再處理二周目追加委託與第四季節。</dd></div>
-            </dl>
+              <div><dt>成就條件</dt><dd>本篇通關後從標題選後日談。完成後再處理二周目追加委託與第四季節。</dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://gametoushi.com/nayuta-no-kiseki-psp-jp/?section=chart&amp;lang=en#afterstory">逐步流程來源 ↗</a></li></ul>
           </article>
         </div>
@@ -1360,7 +2350,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -1383,6 +2373,6 @@
     </button>
   </div>
   <script src="../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

@@ -2,9 +2,9 @@ import { completionCopy } from './completion-copy.mjs';
 import { chapterNotes } from './completion-notes.mjs';
 import { completionRoutes } from './completion-routes.mjs';
 import { consoleTrophies } from './console-trophies.mjs';
-import { escapeHtml as esc, renderLayout } from './layout.mjs';
+import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
 import { storyTrophies, versionNotes } from './completion-versions.mjs';
-import { renderTrophyCatalog, trophyCatalogTitle } from './trophy-catalog.mjs';
+import { guardSpoiler, renderTrophyCatalog, trophyCatalogTitle } from './trophy-catalog.mjs';
 
 const categories = ['quest', 'item', 'goal'];
 
@@ -54,10 +54,11 @@ export function renderCompletionPage(locale, game) {
   const chapterLinks = chapters.map(([id, tokens]) => `<a href="#${id}">${esc(heading(t, tokens))}</a>`).join('');
   const content = `
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">${esc(t.guideIndex)}</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/${game.id}/"><img src="${pageRoot(locale, route)}assets/covers/${game.id}.webp" alt="${esc(t.overview)}"></a>
+        <div><p class="breadcrumbs"><a href="../">${esc(t.guideIndex)}</a></p>
         <h1>${esc(title)}</h1>
-        <p>${esc(trophyCatalogTitle(locale))} · ${esc(t.contents)}</p>
+        <p>${esc(trophyCatalogTitle(locale))} · ${esc(t.contents)}</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
@@ -74,12 +75,11 @@ ${renderTrophyCatalog(locale, game, records)}
         <div class="completion-cards">${chapters.map(([id, tokens, ...sources]) => `
           <article class="panel completion-chapter" id="${id}">
             <h3>${esc(heading(t, tokens))}</h3>
-            <dl>${renderChapterFields(t, locale, notes[id], trophy, id, records)}
-            </dl>
+            ${guardSpoiler(locale, `<dl>${renderChapterFields(t, locale, notes[id], trophy, id, records)}</dl>`)}
             ${references(sources, t)}
           </article>`).join('')}
         </div>` : ''}
       </section>
     </div>`;
-  return renderLayout(locale, { route, title: `${title} · ${t.title}`, description: t.intro, content, script: 'trophies.js' });
+  return renderLayout(locale, { route, title: `${title} · ${t.title}`, description: t.intro, content, gameId: game.id, script: 'trophies.js' });
 }

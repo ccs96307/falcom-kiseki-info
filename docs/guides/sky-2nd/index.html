@@ -13,19 +13,20 @@
   <meta name="description" content="按遊戲進度查找限時委託、易漏收集與成就條件。每段標示適用版本與參考資料。">
   <meta name="theme-color" content="#121e2b">
   <title>空之軌跡 the 2nd · 逐章收集與主機獎盃 | 軌跡檔案館</title>
+  <link rel="icon" href="../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-2nd/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-2nd/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-2nd/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-2nd/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/sky-2nd/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-2nd/">
-  <link rel="stylesheet" href="../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-sky-2nd">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../"><span class="mark" aria-hidden="true">✦</span><span>軌跡檔案館</span></a>
+      <a class="brand" href="../../"><span class="mark" aria-hidden="true"></span><span>軌跡檔案館</span></a>
       <nav class="sections" aria-label="軌跡檔案館"><a href="../../games/">作品</a><a href="../../timeline/">年譜</a><a href="../../characters/">角色</a><a href="../../story/">劇情</a><a href="../../guides/" aria-current="location">攻略與成就</a><a href="../../news/">新聞</a><a href="../../#merch">周邊</a></nav>
       <nav class="languages" aria-label="網站語言">
         <a href="../../guides/sky-2nd/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
@@ -35,934 +36,1672 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/sky-2nd/"><img src="../../assets/covers/sky-2nd.webp" alt="作品條目"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>空之軌跡 the 2nd</h1>
-        <p>全獎盃與平台成就 · 章節目錄</p>
+        <p>全獎盃與平台成就 · 章節目錄</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="逐章收集與主機獎盃"><a href="../">攻略索引</a><a href="../../games/sky-2nd/">作品條目</a><a href="#trophies">全獎盃與平台成就</a><a href="#chapters">章節目錄</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="sky-2nd" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">全獎盃與平台成就</h2>
-    <p class="wiki-note">清單含隱藏條件與劇透。展開所玩的版本即可查閱。</p>
+    <p class="wiki-note">劇透已遮住，點開單項才會顯示。搜尋不會比對未揭開的內容。</p>
     <nav class="wiki-toc" aria-label="全獎盃與平台成就">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">玩家攻略與討論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="已取得" hidden>
+      <select aria-label="全部版本"><option value="">全部版本</option></select>
       <label for="trophy-search">搜尋成就／獎盃</label>
       <input type="search" id="trophy-search" placeholder="依名稱、條件或版本搜尋" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 只看未取得</label>
+      <button type="button">清除篩選</button>
+      <small class="save-note" data-error="瀏覽器無法儲存勾選進度。">勾選進度只存在此瀏覽器。</small>
       <span role="status" data-trophy-results data-label="找到 {n} 項"></span>
     </div>
+
     <ul class="trophy-warnings"><li>想在 PS5 解鎖體驗版涵蓋的早期獎盃，請從正式版開新檔。PlayStation 日本公告提醒，從體驗版帶入存檔會影響獎盃取得。 <a href="https://blog.ja.playstation.com/?p=281921">發行資料 ↗</a></li></ul>
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam 成就</h3>
       <p>未提供所選語言的條目沿用發行版原文。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-4225980">
     <summary><strong>Steam · 4225980</strong><span>49 項</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/4225980/">發行資料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_PLATINUM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>利貝爾的英雄 <small class="trophy-original-title">Hero of Liberl</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得了所有成就。</dd></div>
-      <div><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BRACER_1ST">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>新手正遊擊士 <small class="trophy-original-title">Budding Bracer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了在巴魯斯塔爾水道的訓練。</dd></div>
-      <div><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ACHIEVE_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <div class="trophy-body">
     <h4>無敵的黃金搭檔 <small class="trophy-original-title">The Invincible Duo</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成了所有獎勵。</dd></div>
-      <div><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BRACER_LV_MAX">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Ａ級遊擊士 <small class="trophy-original-title">A-Rank Bracer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>正遊擊士階級達到了Ａ級。</dd></div>
-      <div><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_QUEST_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <div class="trophy-body">
     <h4>委託大師 <small class="trophy-original-title">Quest Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成並回報了所有委託。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每次出城前查公告板，再找地圖上的綠色驚嘆號。主線戰後重查新委託並回報；第 8 章結束前核對累計 87 件，不只看 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_MONS_NOTE_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <div class="trophy-body">
     <h4>戰鬥大師 <small class="trophy-original-title">Battle Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在戰鬥手冊中登錄了全410種敵人。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>第一次在限時區域或頭目戰遇到敵人時就確認戰鬥資料。離開前核對筆記，特別留意頭目召喚或增援的敵人。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先打委託限定敵人。閃耀波姆和強化版分開登錄，沿街道打碎壺找「＋」版；第 8 章再按地區補缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_COOK_SUCCESS_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <div class="trophy-body">
     <h4>三星主廚 <small class="trophy-original-title">Three-Star Chef</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了所有成功料理。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_COOK_STRANGE_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <div class="trophy-body">
     <h4>珍奇主廚 <small class="trophy-original-title">Peculiar Chef</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了所有珍奇料理。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_FISH_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>爆釣王 <small class="trophy-original-title">Master Angler</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>釣到所有的魚。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>新釣點開放時用當期可得的釣竿和魚餌測試，逐一對照魚種或釣魚紀錄。推進劇情前確認限時釣點。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E9%87%A3%E3%82%8A">釣魚 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章先到瓦雷利亞湖釣湖主，再到王都南街區的釣公師團補餌。終章對照攻略釣點表，逐種補齊其餘魚類。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BOOK_NOTE_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>書籍大師 <small class="trophy-original-title">Book Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>收集了書籍頁面的所有情報。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_TBOX_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>寶藏獵人 <small class="trophy-original-title">Treasure Hunter</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開啟了566個寶箱。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>離開區域前回頭走過各條岔路，按本章的寶箱清單逐項確認。劇情推進前保留獨立存檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E5%AE%9D%E7%AE%B1%E4%B8%80%E8%A6%A7">寶箱 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從 REWARD 查累計數。序章小要塞深處戰前應有 29 箱，第 3 章末登機前 168 箱，第 7 章末 435 箱。第 8 章沒有新增寶箱，先補漏再進終章。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SUPPORT_LV">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>支援達人 <small class="trophy-original-title">Support Expert</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>艾絲蒂爾的支援能力等級達到9。</dd></div>
-      <div><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_MONEY">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>百萬富翁 <small class="trophy-original-title">Millionaire</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>累計獲得了1000000米拉。</dd></div>
-      <div><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_WEAPON_CUSTOM_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>武器狂熱者 <small class="trophy-original-title">Weapon Enthusiast</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了武器15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ARMOR_CUSTOM_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <div class="trophy-body">
     <h4>防具狂熱者 <small class="trophy-original-title">Armor Enthusiast</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了防具15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ACCESSORY_CUSTOM_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>配件工匠 <small class="trophy-original-title">Accessory Artisan</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了配件15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_QUARTZ_CUSTOM_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>結晶迴路工匠 <small class="trophy-original-title">Quartz Artisan</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了結晶迴路15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_QUARTZ_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <div class="trophy-body">
     <h4>結晶迴路收藏家 <small class="trophy-original-title">Quartz Collector</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得了所有的結晶迴路。</dd></div>
-      <div><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ARTS_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <div class="trophy-body">
     <h4>魔法大師 <small class="trophy-original-title">Master of Arts</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發現了所有的魔法。</dd></div>
-      <div><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ORBMENT_SLOT_COMP">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <div class="trophy-body">
     <h4>導力器大師 <small class="trophy-original-title">Orbment Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>已將全體成員（12名）的導力器所有插槽強化至上限。</dd></div>
-      <div><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_GET_STRONG_WEAPON">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <div class="trophy-body">
     <h4>究極武器 <small class="trophy-original-title">Ultimate Artificer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了3個以上的塞姆利亞石製武器。</dd></div>
-      <div><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CHASE_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <div class="trophy-body">
     <h4>追擊大師 <small class="trophy-original-title">Follow-Up Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「追擊」400次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_CHAIN_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <div class="trophy-body">
     <h4>連鎖大師 <small class="trophy-original-title">Chain Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「連鎖」200次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BURST_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <div class="trophy-body">
     <h4>爆裂大師 <small class="trophy-original-title">Burst Master</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「爆裂猛攻」或「全面爆裂猛攻」100次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCRAFT_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <div class="trophy-body">
     <h4>超絕祕技 <small class="trophy-original-title">Ultimate Secret Technique</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了200次S戰技。</dd></div>
-      <div><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ARTS_USE_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <div class="trophy-body">
     <h4>絢爛魔法 <small class="trophy-original-title">Brilliant Magician</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了200次魔法。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>指令戰鬥選魔法，優先施放低消耗的弱點屬性魔法。等驅動完成再清場，單純配置迴路不算施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ADVANTAGE_ATTACK_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>雷光一閃 <small class="trophy-original-title">Lightning Flash</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了250次先制勇猛攻擊。</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_ONE_ATTACK_KILL_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#28</span></div>
+    <div class="trophy-body">
     <h4>八頭擊滅 <small class="trophy-original-title">Eightfold Annihilation</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥中同時擊敗了8個敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_OVERDRIVE_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#29</span></div>
+    <div class="trophy-body">
     <h4>激昂鬥士 <small class="trophy-original-title">Furious Warrior</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了150次超能驅動。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>輪到身上發光的隊員時，長按超能驅動指令。趁兩回合強化期攻擊，順便觸發勇猛攻擊；計算的是啟動次數。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_TAC_BONUS_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#30</span></div>
+    <div class="trophy-body">
     <h4>至高戰術 <small class="trophy-original-title">Supreme Tactician</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>戰術獎勵達到×3.0以上。</dd></div>
-      <div><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_BRAVE_RUSH_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#31</span></div>
+    <div class="trophy-body">
     <h4>果敢合作 <small class="trophy-original-title">Stronger Together</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥中發動了勇猛突襲250次。</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_FBATTLE_KILL_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#32</span></div>
+    <div class="trophy-body">
     <h4>迅捷戰鬥者 <small class="trophy-original-title">Swift Warrior</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥中擊敗了450個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在迅捷戰鬥精準閃避蓄滿能量，用戰技擊倒敵人。量表滿兩格可改用範圍連攜攻擊，收尾前別切進指令戰鬥。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/05/01.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SPOM_KILL_COUNT">
+    <div class="trophy-meta"><span class="trophy-number">#33</span></div>
+    <div class="trophy-body">
     <h4>S波姆殺手 <small class="trophy-original-title">S-Pom Slayer</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥或指令戰鬥中擊敗了30個以上的閃耀波姆。</dd></div>
-      <div><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_COUNT_1">
+    <div class="trophy-meta"><span class="trophy-number">#34</span></div>
+    <div class="trophy-body">
     <h4>力戰之勇士 <small class="trophy-original-title">Valiant Fighter</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥或迅捷戰鬥中擊敗了750個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_COUNT_2">
+    <div class="trophy-meta"><span class="trophy-number">#35</span></div>
+    <div class="trophy-body">
     <h4>歷戰之王者 <small class="trophy-original-title">King of the Battlefield</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥或迅捷戰鬥中擊敗了1500個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_NIGHTMARE">
+    <div class="trophy-meta"><span class="trophy-number">#36</span></div>
+    <div class="trophy-body">
     <h4>地獄之榮冠 <small class="trophy-original-title">Hell&#39;s Crown</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以Nightmare難度完成了遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先以普通難度收集裝備。讀取通關檔另開 NIGHTMARE，把敵人等級 +75 關掉，從頭到尾維持難度。等級挑戰另開一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_LOWE">
+    <div class="trophy-meta"><span class="trophy-number">#37</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>銀之意志　金之翼 <small class="trophy-original-title">Silver Will, Golden Wings</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>擊敗了劍帝萊維。</dd></div>
-      <div><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_KILL_WEISMAN_LV175">
+    <div class="trophy-meta"><span class="trophy-number">#38</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>狂妄的解放者 <small class="trophy-original-title">The Wicked Liberator</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>擊敗了LV175的白面天使懷斯曼・最終型態。</dd></div>
-      <div><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_BEGIN">
+    <div class="trophy-meta"><span class="trophy-number">#39</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>誕生慶典翌日早晨 <small class="trophy-original-title">The Morning After the Birthday Festival</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在格蘭賽爾城醒來。</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_0">
+    <div class="trophy-meta"><span class="trophy-number">#40</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>少女的決心 <small class="trophy-original-title">A Young Girl&#39;s Decision</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了序章「少女的決心」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>訓練先通過水道，再走森林與小要塞。進要塞深處前另存，完成最後的訓練戰和章末事件；序章不能回報委託。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_1">
+    <div class="trophy-meta"><span class="trophy-number">#41</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>暗影潛近 <small class="trophy-original-title">A Looming Shadow</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第1章「暗影潛近」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進王立學園前先檢查盧安支線。到舊校舍地下遺跡 B2 最深處打完戰鬥，再完成協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_2">
+    <div class="trophy-meta"><span class="trophy-number">#42</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>大地翻騰 <small class="trophy-original-title">The Raging Land</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第2章「大地翻騰」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在蔡斯追查地震，深入溫泉源頭。深處戰前核對寶箱累計 134 個，戰後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_3">
+    <div class="trophy-meta"><span class="trophy-number">#43</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>瘋狂茶會 <small class="trophy-original-title">A Mad Tea Party</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第3章「瘋狂茶會」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在王都完成茶會事件後補做委託。到格蘭賽爾機場前另存，核對累計 168 箱後辦理登機。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_4">
+    <div class="trophy-meta"><span class="trophy-number">#44</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>霧魔的目標 <small class="trophy-original-title">Malevolent Mist</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第4章「霧魔的目標」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>調查洛連特的濃霧，進入森林深處前核對 223 箱。打完戰鬥後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_5">
+    <div class="trophy-meta"><span class="trophy-number">#45</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>必須守護的事物 <small class="trophy-original-title">That Which Must Be Protected</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第5章「必須守護的事物」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在柏斯討伐三隻通緝魔獸後回報。前往古龍棲息地，在最深處戰前另存，打完後看完章末事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_6">
+    <div class="trophy-meta"><span class="trophy-number">#46</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>羈絆所在 <small class="trophy-original-title">The Whereabouts of Bonds</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第6章「羈絆所在」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>研究所 4 樓的戰鬥後還有一段。繼續到飛船格納庫，深處戰前確認寶箱累計 325 箱，再完成撤離。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_7">
+    <div class="trophy-meta"><span class="trophy-number">#47</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>四輪之塔 <small class="trophy-original-title">Tetracyclic Towers</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第7章「四輪之塔」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依序攻略翡翠、紅蓮、紺碧、琥珀四塔。各塔頂戰前的累計寶箱可比對 347、382、405、435，最後一塔後繼續主線。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_8">
+    <div class="trophy-meta"><span class="trophy-number">#48</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>混沌大地 <small class="trophy-original-title">Land of Turmoil</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第8章「混沌大地」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐一把零力場發生器送到各協會分部。與王城聯絡前先檢查各地救援委託並回報，再推進王都事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="TROPHY_SCENARIO_9">
+    <div class="trophy-meta"><span class="trophy-number">#49</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>空之軌跡 <small class="trophy-original-title">Trails in the Sky</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了終章「空之軌跡」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入中樞塔前另存。逐層推進、在最後連戰前回復，打完繼續到結局並保留通關資料。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/4225980/?l=tchinese">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStation 獎盃</h3>
 
-      <details class="trophy-edition">
-    <summary><strong>PS5 · 日文（日本）</strong><span>49 項</span></summary>
+      <details class="trophy-edition" data-edition="psn-41962">
+    <summary><strong>PS5 · 日文（日本） · NPWR57900_00</strong><span>49 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/41962">PSRay · NPWR57900_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>利貝爾的英雄 <small class="trophy-original-title">リベールの英雄</small> <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>利貝爾的英雄 <small class="trophy-original-title">リベールの英雄</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得了所有獎盃。</dd></div>
-      <div><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>新手正遊擊士 <small class="trophy-original-title">駆け出し正遊撃士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>新手正遊擊士 <small class="trophy-original-title">駆け出し正遊撃士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了在巴魯斯塔爾水道的訓練。</dd></div>
-      <div><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>無敵的黃金搭檔 <small class="trophy-original-title">無敵のゴールデンコンビ</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>無敵的黃金搭檔 <small class="trophy-original-title">無敵のゴールデンコンビ</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成了所有獎勵。</dd></div>
-      <div><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ａ級遊擊士 <small class="trophy-original-title">Ａ級遊撃士</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Ａ級遊擊士 <small class="trophy-original-title">Ａ級遊撃士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>正遊擊士階級達到了Ａ級。</dd></div>
-      <div><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>委託大師 <small class="trophy-original-title">クエストマスター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>委託大師 <small class="trophy-original-title">クエストマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成並回報了所有委託。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每次出城前查公告板，再找地圖上的綠色驚嘆號。主線戰後重查新委託並回報；第 8 章結束前核對累計 87 件，不只看 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>戰鬥大師 <small class="trophy-original-title">バトルマスター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>戰鬥大師 <small class="trophy-original-title">バトルマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在戰鬥手冊中登錄了全410種敵人。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>第一次在限時區域或頭目戰遇到敵人時就確認戰鬥資料。離開前核對筆記，特別留意頭目召喚或增援的敵人。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先打委託限定敵人。閃耀波姆和強化版分開登錄，沿街道打碎壺找「＋」版；第 8 章再按地區補缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>三星主廚 <small class="trophy-original-title">三ツ星シェフ</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>三星主廚 <small class="trophy-original-title">三ツ星シェフ</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了所有成功料理。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>珍奇主廚 <small class="trophy-original-title">珍妙シェフ</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>珍奇主廚 <small class="trophy-original-title">珍妙シェフ</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了所有珍奇料理。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>爆釣王 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>爆釣王</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>釣到所有的魚。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>新釣點開放時用當期可得的釣竿和魚餌測試，逐一對照魚種或釣魚紀錄。推進劇情前確認限時釣點。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E9%87%A3%E3%82%8A">釣魚 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章先到瓦雷利亞湖釣湖主，再到王都南街區的釣公師團補餌。終章對照攻略釣點表，逐種補齊其餘魚類。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>書籍大師 <small class="trophy-original-title">ブックマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>書籍大師 <small class="trophy-original-title">ブックマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>收集了書籍頁面的所有情報。</dd></div>
-      <div><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>寶藏獵人 <small class="trophy-original-title">トレジャーハンター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>寶藏獵人 <small class="trophy-original-title">トレジャーハンター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開啟了566個寶箱。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>離開區域前回頭走過各條岔路，按本章的寶箱清單逐項確認。劇情推進前保留獨立存檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E5%AE%9D%E7%AE%B1%E4%B8%80%E8%A6%A7">寶箱 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從 REWARD 查累計數。序章小要塞深處戰前應有 29 箱，第 3 章末登機前 168 箱，第 7 章末 435 箱。第 8 章沒有新增寶箱，先補漏再進終章。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>支援達人 <small class="trophy-original-title">支援の達人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>支援達人 <small class="trophy-original-title">支援の達人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>艾絲蒂爾的支援能力等級達到9。</dd></div>
-      <div><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>累計獲得了1000000米拉。</dd></div>
-      <div><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>武器狂熱者 <small class="trophy-original-title">武器マニア</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>武器狂熱者 <small class="trophy-original-title">武器マニア</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了武器15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>防具狂熱者 <small class="trophy-original-title">防具マニア</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>防具狂熱者 <small class="trophy-original-title">防具マニア</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了防具15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>配件工匠 <small class="trophy-original-title">アクセサリ職人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>配件工匠 <small class="trophy-original-title">アクセサリ職人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了配件15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>結晶迴路工匠 <small class="trophy-original-title">クオーツ職人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>結晶迴路工匠 <small class="trophy-original-title">クオーツ職人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>強化了結晶迴路15次。</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>結晶迴路收藏家 <small class="trophy-original-title">クオーツコレクター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>結晶迴路收藏家 <small class="trophy-original-title">クオーツコレクター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得了所有的結晶迴路。</dd></div>
-      <div><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>魔法大師 <small class="trophy-original-title">アーツマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>魔法大師 <small class="trophy-original-title">アーツマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發現了所有的魔法。</dd></div>
-      <div><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>導力器大師 <small class="trophy-original-title">オーブメントマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>導力器大師 <small class="trophy-original-title">オーブメントマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>已將全體成員（12名）的導力器所有插槽強化至上限。</dd></div>
-      <div><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>究極武器 <small class="trophy-original-title">究極の業物</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>究極武器 <small class="trophy-original-title">究極の業物</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>製作了3個以上的塞姆利亞石製武器。</dd></div>
-      <div><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>追擊大師 <small class="trophy-original-title">追撃マスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>追擊大師 <small class="trophy-original-title">追撃マスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「追擊」400次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>連鎖大師 <small class="trophy-original-title">チェインマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>連鎖大師 <small class="trophy-original-title">チェインマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「連鎖」200次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>爆裂大師 <small class="trophy-original-title">バーストマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>爆裂大師 <small class="trophy-original-title">バーストマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了勇猛攻擊「爆裂猛攻」或「全面爆裂猛攻」100次。</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>超絕祕技 <small class="trophy-original-title">超絶秘技</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>超絕祕技 <small class="trophy-original-title">超絶秘技</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了200次S戰技。</dd></div>
-      <div><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>絢爛魔法 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>絢爛魔法</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了200次魔法。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>指令戰鬥選魔法，優先施放低消耗的弱點屬性魔法。等驅動完成再清場，單純配置迴路不算施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>雷光一閃 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>雷光一閃</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了250次先制勇猛攻擊。</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>八頭擊滅 <small class="trophy-original-title">八頭撃滅</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>八頭擊滅 <small class="trophy-original-title">八頭撃滅</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥中同時擊敗了8個敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>激昂鬥士 <small class="trophy-original-title">激昂の闘士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>激昂鬥士 <small class="trophy-original-title">激昂の闘士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動了150次超能驅動。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>輪到身上發光的隊員時，長按超能驅動指令。趁兩回合強化期攻擊，順便觸發勇猛攻擊；計算的是啟動次數。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>至高戰術 <small class="trophy-original-title">至高の戦術</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>至高戰術 <small class="trophy-original-title">至高の戦術</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>戰術獎勵達到×3.0以上。</dd></div>
-      <div><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>果敢合作 <small class="trophy-original-title">果敢なる連携</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>果敢合作 <small class="trophy-original-title">果敢なる連携</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥中發動了勇猛突襲250次。</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>迅捷戰鬥者 <small class="trophy-original-title">クイックバトラー</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>迅捷戰鬥者 <small class="trophy-original-title">クイックバトラー</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥中擊敗了450個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在迅捷戰鬥精準閃避蓄滿能量，用戰技擊倒敵人。量表滿兩格可改用範圍連攜攻擊，收尾前別切進指令戰鬥。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>S波姆殺手 <small class="trophy-original-title">Ｓポムスレイヤー</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/05/01.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>S波姆殺手 <small class="trophy-original-title">Ｓポムスレイヤー</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在迅捷戰鬥或指令戰鬥中擊敗了30個以上的閃耀波姆。</dd></div>
-      <div><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>力戰之勇士 <small class="trophy-original-title">力戦の勇士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>力戰之勇士 <small class="trophy-original-title">力戦の勇士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥或迅捷戰鬥中擊敗了750個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歷戰之王者 <small class="trophy-original-title">歴戦の王者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>歷戰之王者 <small class="trophy-original-title">歴戦の王者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在指令戰鬥或迅捷戰鬥中擊敗了1500個以上的敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>地獄之榮冠 <small class="trophy-original-title">地獄の栄冠</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>地獄之榮冠 <small class="trophy-original-title">地獄の栄冠</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以Nightmare難度完成了遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先以普通難度收集裝備。讀取通關檔另開 NIGHTMARE，把敵人等級 +75 關掉，從頭到尾維持難度。等級挑戰另開一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>銀之意志　金之翼 <small class="trophy-original-title">銀の意志 金の翼</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>銀之意志　金之翼 <small class="trophy-original-title">銀の意志 金の翼</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>擊敗了劍帝萊維。</dd></div>
-      <div><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>狂妄的解放者 <small class="trophy-original-title">邪妄の解放者</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>狂妄的解放者 <small class="trophy-original-title">邪妄の解放者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>擊敗了LV175的白面天使懷斯曼・最終型態。</dd></div>
-      <div><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>誕生慶典翌日早晨 <small class="trophy-original-title">生誕祭の翌朝</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>誕生慶典翌日早晨 <small class="trophy-original-title">生誕祭の翌朝</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在格蘭賽爾城醒來。</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>少女的決心 <small class="trophy-original-title">乙女の決意</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>少女的決心 <small class="trophy-original-title">乙女の決意</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了序章「少女的決心」。</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>訓練先通過水道，再走森林與小要塞。進要塞深處前另存，完成最後的訓練戰和章末事件；序章不能回報委託。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>暗影潛近 <small class="trophy-original-title">忍び寄る影</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>暗影潛近 <small class="trophy-original-title">忍び寄る影</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第1章「暗影潛近」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進王立學園前先檢查盧安支線。到舊校舍地下遺跡 B2 最深處打完戰鬥，再完成協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>大地翻騰 <small class="trophy-original-title">荒ぶる大地</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>大地翻騰 <small class="trophy-original-title">荒ぶる大地</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第2章「大地翻騰」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在蔡斯追查地震，深入溫泉源頭。深處戰前核對寶箱累計 134 個，戰後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>瘋狂茶會 <small class="trophy-original-title">狂ったお茶会</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>瘋狂茶會 <small class="trophy-original-title">狂ったお茶会</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第3章「瘋狂茶會」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在王都完成茶會事件後補做委託。到格蘭賽爾機場前另存，核對累計 168 箱後辦理登機。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>霧魔的目標 <small class="trophy-original-title">霧魔の標的</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>霧魔的目標 <small class="trophy-original-title">霧魔の標的</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第4章「霧魔的目標」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>調查洛連特的濃霧，進入森林深處前核對 223 箱。打完戰鬥後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>必須守護的事物 <small class="trophy-original-title">守るべきもの</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>必須守護的事物 <small class="trophy-original-title">守るべきもの</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第5章「必須守護的事物」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在柏斯討伐三隻通緝魔獸後回報。前往古龍棲息地，在最深處戰前另存，打完後看完章末事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>羈絆所在 <small class="trophy-original-title">絆の在り処</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>羈絆所在 <small class="trophy-original-title">絆の在り処</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第6章「羈絆所在」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>研究所 4 樓的戰鬥後還有一段。繼續到飛船格納庫，深處戰前確認寶箱累計 325 箱，再完成撤離。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>四輪之塔 <small class="trophy-original-title">四輪の塔</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>四輪之塔 <small class="trophy-original-title">四輪の塔</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第7章「四輪之塔」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依序攻略翡翠、紅蓮、紺碧、琥珀四塔。各塔頂戰前的累計寶箱可比對 347、382、405、435，最後一塔後繼續主線。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>混沌大地 <small class="trophy-original-title">混迷の大地</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>混沌大地 <small class="trophy-original-title">混迷の大地</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了第8章「混沌大地」。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐一把零力場發生器送到各協會分部。與王城聯絡前先檢查各地救援委託並回報，再推進王都事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>空之軌跡 <small class="trophy-original-title">空の軌跡</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-41962-48">
+    <div class="trophy-meta"><span class="trophy-number">#49</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>空之軌跡 <small class="trophy-original-title">空の軌跡</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成了終章「空之軌跡」。</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入中樞塔前另存。逐層推進、在最後連戰前回復，打完繼續到結局並保留通關資料。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/41962">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
-  </details><details class="trophy-edition">
-    <summary><strong>PS5 · 英文（美國）</strong><span>49 項</span></summary>
+  </details><details class="trophy-edition" data-edition="psn-42136">
+    <summary><strong>PS5 · 英文（美國） · NPWR61169_00</strong><span>49 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/42136">PSRay · NPWR61169_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>Hero of Liberl <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Hero of Liberl</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Unlocked all Trophies.</dd></div>
-      <div><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成其他 48 項後，回到清單確認是否仍有灰色條目。尤其留意 Nightmare、Lv. 175 最終形態與全 REWARD 是三個獨立條件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Budding Bracer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Budding Bracer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed the training course at Balstar Channel.</dd></div>
-      <div><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按序章目標進巴魯斯塔爾水道完成訓練。在 PS5 想拿這項，從正式版開新檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Invincible Duo <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>The Invincible Duo</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed all reward objectives.</dd></div>
-      <div><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐項清空 REWARD 主選單中的四個分類。賭場小遊戲、砍草、打破物件和精準迴避也算。就算已跳戰鬥獎盃，仍要按遊戲內各級門檻補齊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A-Rank Bracer <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A-Rank Bracer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Reached Senior Bracer A-Rank.</dd></div>
-      <div><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>目標 450 BP；全流程可取得 452 BP。逐章留存回報和選項前的存檔，第 6 章強化獵兵戰要勝出。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Quest Master <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Quest Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed and reported all quests.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每次出城前查公告板，再找地圖上的綠色驚嘆號。主線戰後重查新委託並回報；第 8 章結束前核對累計 87 件，不只看 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Battle Master <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Battle Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Recorded all 410 enemy types in the Combat Handbook.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>第一次在限時區域或頭目戰遇到敵人時就確認戰鬥資料。離開前核對筆記，特別留意頭目召喚或增援的敵人。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先打委託限定敵人。閃耀波姆和強化版分開登錄，沿街道打碎壺找「＋」版；第 8 章再按地區補缺項。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Three-Star Chef <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Three-Star Chef</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Successfully created all dishes.</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Peculiar Chef <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Peculiar Chef</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Successfully created all peculiar dishes.</dd></div>
-      <div><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章從商家與寶箱學食譜。烹調前查看隊員對該菜的適性，分別做出成功與珍奇成品，按料理筆記核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Master Angler <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Master Angler</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Caught every type of fish.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>新釣點開放時用當期可得的釣竿和魚餌測試，逐一對照魚種或釣魚紀錄。推進劇情前確認限時釣點。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E9%87%A3%E3%82%8A">釣魚 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章先到瓦雷利亞湖釣湖主，再到王都南街區的釣公師團補餌。終章對照攻略釣點表，逐種補齊其餘魚類。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Book Master <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Book Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Filled in all entries on book pages.</dd></div>
-      <div><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐章收齊 14 冊《賭博師傑克》和 12 期《利貝爾通訊》。第 1 章賭場可換《傑克》第 2 冊。離開王都前在西街區咖啡館用全套《傑克》換塞姆利亞石。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Treasure Hunter <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Treasure Hunter</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Opened 566 treasure chests.</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>離開區域前回頭走過各條岔路，按本章的寶箱清單逐項確認。劇情推進前保留獨立存檔。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> · <a href="https://kamikouryaku.net/soranokiseki2/?%E5%AE%9D%E7%AE%B1%E4%B8%80%E8%A6%A7">寶箱 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從 REWARD 查累計數。序章小要塞深處戰前應有 29 箱，第 3 章末登機前 168 箱，第 7 章末 435 箱。第 8 章沒有新增寶箱，先補漏再進終章。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Support Expert <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Support Expert</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Raised Estelle&#39;s Support Ability to Lv. 9.</dd></div>
-      <div><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在前期就持續做戰鬥和收集，從 REWARD 確認艾絲蒂爾的支援等級，未到 Lv. 9 就在周回繼續累積經驗。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Millionaire <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Millionaire</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Accumulated a total of 1,000,000 mira.</dd></div>
-      <div><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成委託、領取獎勵，將不需要的七耀石塊在商店兌成米拉。看 REWARD 的累計進帳，不必把現金留在身上。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Weapon Enthusiast <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Weapon Enthusiast</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Enhanced weapons 15 times.</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Armor Enthusiast <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Armor Enthusiast</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Enhanced armor 15 times.</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Accessory Artisan <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Accessory Artisan</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Enhanced accessories 15 times.</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Quartz Artisan <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Quartz Artisan</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Enhanced quartz 15 times.</dd></div>
-      <div><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在工房的強化功能用低階素材補次數，各類分開計。從 REWARD 核對四個分類；平台成就門檻為各 15 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Quartz Collector <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Quartz Collector</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Collected all different types of quartz.</dd></div>
-      <div><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先按工房合成清單補普通迴路，再對照寶箱、委託與 REWARD 領獎的缺項。以取得的種類追蹤。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Master of Arts <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Master of Arts</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Unlocked all arts.</dd></div>
-      <div><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>打開導力魔法列表，配迴路補足同一導力器路線所需的元素值。各隊員可分工開出不同法術，每調完一組就核對進度。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Orbment Master <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Orbment Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Enhanced all orbment slots to the max level for all 12 party members.</dd></div>
-      <div><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>預留各屬性素材。隊員可用時在工房逐一將插槽升到 Lv. 3，最後用 REWARD 的 12 位隊員記錄查缺。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ultimate Artificer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Ultimate Artificer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Crafted 3 or more weapons made of Zemurian Ore.</dd></div>
-      <div><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>第 8 章在王都西街區咖啡館以整套《賭博師傑克》換兩顆石。終章帶著石頭操作居住區酒館終端取得資料結晶 Z，再到住宅 1 拿第三顆。把資料交拉賽爾博士，便可用飛船工房做武器。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Follow-Up Master <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Follow-Up Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated 400 Brave Attack &#39;Follow-Up&#39; actions.</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Chain Master <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Chain Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated 200 Brave Attack &#39;Chain&#39; actions.</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Burst Master <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Burst Master</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated 100 Brave Attack &#39;Burst&#39; or &#39;Full Burst&#39; actions.</dd></div>
-      <div><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在指令戰鬥打出破綻，按勇氣量表選追擊、連鎖或爆發，想補其中一個時就優先選它。三種分開計，爆發也可用 Full Burst 累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Ultimate Secret Technique <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Ultimate Secret Technique</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated S-Crafts a total of 200 times.</dd></div>
-      <div><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用亞加特的 Wild Rage 或回復 CP 的支援能力維持戰技周轉，對普通敵群也可使用 S 戰技累積。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Brilliant Magician <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Brilliant Magician</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated arts a total of 200 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>指令戰鬥選魔法，優先施放低消耗的弱點屬性魔法。等驅動完成再清場，單純配置迴路不算施放。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Lightning Flash <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Lightning Flash</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Executed 250 preemptive Brave Attacks.</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥打暈敵人後切換指令戰鬥，觸發先制勇猛攻擊。可先用 Brave Rush 累積暈眩。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Eightfold Annihilation <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Eightfold Annihilation</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 8 enemies simultaneously in a Command Battle.</dd></div>
-      <div><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>找至少八隻敵人同場的戰鬥並進入指令模式。以移動或拉怪讓牠們集中，保留可覆蓋全隊敵人的範圍攻擊一次收掉。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Furious Warrior <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Furious Warrior</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated Overdrive 150 times.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>輪到身上發光的隊員時，長按超能驅動指令。趁兩回合強化期攻擊，順便觸發勇猛攻擊；計算的是啟動次數。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Supreme Tactician <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/06/02.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Supreme Tactician</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Achieved a Tactical Bonus of x3.0 or higher.</dd></div>
-      <div><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>挑可先制的大敵群，用不同類的戰術觸發加分，例如先制、打斷、連鎖及多體同時擊倒。對照結算有沒有 ×3.0。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Stronger Together <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Stronger Together</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Activated 100 Brave Rushes in Quick Battles.</dd></div>
-      <div><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在即時戰鬥花兩格勇氣量表，對敵群發動 Brave Rush。Steam 標 250 次，PS5 獎盃文字標 100 次。日版 PS5 玩家實測要 250 次；100 次未跳盃可繼續累積。遊戲內獎勵最高 400 次。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Swift Warrior <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Swift Warrior</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated over 450 enemies in Quick Battles.</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在迅捷戰鬥精準閃避蓄滿能量，用戰技擊倒敵人。量表滿兩格可改用範圍連攜攻擊，收尾前別切進指令戰鬥。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>S-Pom Slayer <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://www.falcom.co.jp/manual/sora2/page/05/01.html">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>S-Pom Slayer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 30 or more Shining Poms in Quick Battles or Command Battles.</dd></div>
-      <div><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>保留 CP，遇到閃耀波姆時立即用 S 戰技阻止牠逃跑。部分可破壞物也可能出現波姆。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Valiant Fighter <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>Valiant Fighter</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 750 or more enemies in Command Battles or Quick Battles.</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>King of the Battlefield <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>King of the Battlefield</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated 1,500 or more enemies in Command Battles or Quick Battles.</dd></div>
-      <div><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>主線和回頭補收集時都可累積；可在較早的洞窟打弱敵快速補量。即時與指令戰鬥都計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Hell&#39;s Crown <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>Hell&#39;s Crown</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed the game on Nightmare difficulty.</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先以普通難度收集裝備。讀取通關檔另開 NIGHTMARE，把敵人等級 +75 關掉，從頭到尾維持難度。等級挑戰另開一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Silver Will, Golden Wings <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Silver Will, Golden Wings</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Loewe, the Bladelord.</dd></div>
-      <div><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。 <a href="https://trocon-syugi.com/sora-the2nd/">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>終章在中樞塔頂部交戰前另存，準備回復與 CP。把洛維本體打倒再繼續推進。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Wicked Liberator <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>The Wicked Liberator</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Defeated Lv. 175 Angel Weissmann (Final Form).</dd></div>
-      <div><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用通關資料開 New Game+，選擇敵人等級 +75。推到終章並擊倒 Lv. 175 的最終形態。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Morning After the Birthday Festival <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>The Morning After the Birthday Festival</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Woke up at Grancel Castle.</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Young Girl&#39;s Decision <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A Young Girl&#39;s Decision</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Prologue: A Young Girl&#39;s Decision.</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>訓練先通過水道，再走森林與小要塞。進要塞深處前另存，完成最後的訓練戰和章末事件；序章不能回報委託。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Looming Shadow <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-40">
+    <div class="trophy-meta"><span class="trophy-number">#41</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A Looming Shadow</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 1: A Looming Shadow.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進王立學園前先檢查盧安支線。到舊校舍地下遺跡 B2 最深處打完戰鬥，再完成協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Raging Land <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-41">
+    <div class="trophy-meta"><span class="trophy-number">#42</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>The Raging Land</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 2: The Raging Land.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在蔡斯追查地震，深入溫泉源頭。深處戰前核對寶箱累計 134 個，戰後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>A Mad Tea Party <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-42">
+    <div class="trophy-meta"><span class="trophy-number">#43</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>A Mad Tea Party</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 3: A Mad Tea Party.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在王都完成茶會事件後補做委託。到格蘭賽爾機場前另存，核對累計 168 箱後辦理登機。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Malevolent Mist <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-43">
+    <div class="trophy-meta"><span class="trophy-number">#44</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Malevolent Mist</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 4: Malevolent Mist.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>調查洛連特的濃霧，進入森林深處前核對 223 箱。打完戰鬥後回協會報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>That Which Must Be Protected <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-44">
+    <div class="trophy-meta"><span class="trophy-number">#45</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>That Which Must Be Protected</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 5: That Which Must Be Protected.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在柏斯討伐三隻通緝魔獸後回報。前往古龍棲息地，在最深處戰前另存，打完後看完章末事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>The Whereabouts of Bonds <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-45">
+    <div class="trophy-meta"><span class="trophy-number">#46</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>The Whereabouts of Bonds</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 6: The Whereabouts of Bonds.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>研究所 4 樓的戰鬥後還有一段。繼續到飛船格納庫，深處戰前確認寶箱累計 325 箱，再完成撤離。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Tetracyclic Towers <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-46">
+    <div class="trophy-meta"><span class="trophy-number">#47</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Tetracyclic Towers</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 7: Tetracyclic Towers.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>依序攻略翡翠、紅蓮、紺碧、琥珀四塔。各塔頂戰前的累計寶箱可比對 347、382、405、435，最後一塔後繼續主線。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Land of Turmoil <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-47">
+    <div class="trophy-meta"><span class="trophy-number">#48</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Land of Turmoil</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Chapter 8: Land of Turmoil.</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>逐一把零力場發生器送到各協會分部。與王城聯絡前先檢查各地救援委託並回報，再推進王都事件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>Trails in the Sky <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-the2nd/">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-42136-48">
+    <div class="trophy-meta"><span class="trophy-number">#49</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>Trails in the Sky</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>Completed Final Chapter: Trails in the Sky.</dd></div>
-      <div><dt>實作解法</dt><dd>按正式版主線走過王城醒來、序章結局與最終章結局。進最後一段前先補書籍、料理與寶箱。 <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>進入中樞塔前另存。逐層推進、在最後連戰前回復，打完繼續到結局並保留通關資料。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/42136">條件出處 ↗</a> <a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -994,10 +1733,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>玩家攻略與討論</h3>
-      <ul class="trophy-discussions"><li><a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">本作品的玩家攻略 ↗</a></li>
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://wehunt.gg/guides/trails-in-the-sky-2nd-chapter-trophy-set-cookiemonster33-npwr61169_00-bb39ae2c">本作品的玩家攻略 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/4225980/discussions/0/565920396927479514/">玩家比對第 8 章寶箱進度、終章食譜、賭博師傑克和塞姆利亞石的漏收風險。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/4225980/discussions/">Steam 討論區 · 4225980 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -1009,122 +1751,142 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="pro">
             <h3>序章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>午夜襲擊開始前是序章最後一次可用商店。若要買當地品項，先買再回房休息。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>宿舍二樓南側近樓梯房間的床可拿《賭博師傑克》1。</dd></div>
               <div><dt>成就條件</dt><dd>訓練事件選立即起床、贏下戰鬥、辨認襲擊的獵兵團，各可加 2 BP。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E5%BA%8F%E7%AB%A0%E3%80%8C%E4%B9%99%E5%A5%B3%E3%81%AE%E6%B1%BA%E6%84%8F%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第 1 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>日曜學校與吊橋故障是短期。燈塔試運轉期限較長；紺碧之塔攝影可由朵洛希拍或用正確位置拿額外 BP。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>在盧安賭場二樓兌換第 2 卷，買料理時一併記下賭場酒吧和村莊店家的品項。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC1%E7%AB%A0%E3%80%8C%E5%BF%8D%E3%81%B3%E5%AF%84%E3%82%8B%E5%BD%B1%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第 2 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>短期有盧安的賭徒招募與選舉辦公室事件，兩件都要在登船前辦完。抵達蔡斯後先做特訓，並留意溫泉偷窺案。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>飛船上與奧利維爾交談兩次拿第 3 卷。</dd></div>
               <div><dt>成就條件</dt><dd>導力槍測試報告前打 15 場可加 2 BP；特訓勝利另有 2 BP。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC2%E7%AB%A0%E3%80%8C%E8%8D%92%E3%81%B6%E3%82%8B%E5%A4%A7%E5%9C%B0%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第 3 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>短期有尋找住客、失蹤展示品、王都街道魔獸和食物庫魚賊。住客案須在離開蔡斯前做，會打開鐘乳洞。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>向大使詢問完去隔壁找內森拿第 4 卷；咖啡屋找庫尼加拿第 5 卷。</dd></div>
               <div><dt>成就條件</dt><dd>在離宮調查交誼室櫃台後方找到玲有 3 BP。接受管家建議放棄搜尋會失去這筆加分。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC3%E7%AB%A0%E3%80%8C%E7%8B%82%E3%81%A3%E3%81%9F%E3%81%8A%E8%8C%B6%E4%BC%9A%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch4">
             <h3>第 4 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>迷路貓的期限短。先處理再向協會回報昏睡案；釣場巡查可先接，最後一處要等第 5 章。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>洛連特酒館西側民家二樓找賽拉拿第 6 卷。</dd></div>
               <div><dt>成就條件</dt><dd>霧中按紅紫與白花的方向找路，於限制內離開可獲 3 BP。路上寶箱也要檢查。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC4%E7%AB%A0%E3%80%8C%E9%9C%A7%E9%AD%94%E3%81%AE%E6%A8%99%E7%9A%84%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch5">
             <h3>第 5 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>洛連特登船前要做懷舊食譜、秘藥、礦山委任狀。波斯另有短期尋人及三處通緝，依公告出現順序查。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>克羅涅山道關所找士兵麥奇拿第 7 卷。</dd></div>
               <div><dt>成就條件</dt><dd>最後一批通緝回報後，章末進山谷前可核對累計 269 BP。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC5%E7%AB%A0%E3%80%8C%E5%AE%88%E3%82%8B%E3%81%B9%E3%81%8D%E3%82%82%E3%81%AE%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch6">
             <h3>第 6 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>商人護衛與往日回憶之外，找廢坑外的王國軍士兵開始追加討伐。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>拉文努村入口附近找魯伊拿第 8 卷，哈肯門找卡爾科斯拿第 9 卷。</dd></div>
               <div><dt>成就條件</dt><dd>飛船甲板的指定戰鬥，勝利得 5 BP，時間到只得 2 BP，敗北則沒有額外 BP。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC6%E7%AB%A0%E3%80%8C%E7%B5%86%E3%81%AE%E5%9C%A8%E3%82%8A%E5%87%A6%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch7">
             <h3>第 7 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>本章委託表只有王國軍的四座塔主線。前往各塔時順便查寶箱與敵人筆記。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>把克蘿賽編入隊伍，再到後甲板找安托萬拿第 10 卷。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC7%E7%AB%A0%E3%80%8C%E5%9B%9B%E8%BC%AA%E3%81%AE%E5%A1%94%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch8">
             <h3>第 8 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>礦工救援、王立學園佔領事件與溫泉復舊都是後續書卷的前置。先完成，再回到對應城鎮找人。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>第 11 卷找婚禮後酒館的賽拉，12 找人文科教室帕普爾，13 找堡壘隊長，14 要交兩個發生器後找雜貨店婆婆。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">銅 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%AC%AC8%E7%AB%A0%E3%80%8C%E6%B7%B7%E8%BF%B7%E3%81%AE%E5%A4%A7%E5%9C%B0%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale">
             <h3>終章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>委託表僅列浮空都市主線。額外 BP 與短期委託應在第 8 章交代完，再進終章。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>進浮空都市後逐區查地下道及塔內寶箱，別把兩個地下道路段算成同一區。</dd></div>
               <div><dt>成就條件</dt><dd>PS5、Steam 重製版分別查正式遊擊士 A 級、566 個寶箱、410 種戰鬥筆記。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/42136">金 · NPWR61169_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://kamikouryaku.net/soranokiseki2/?%E7%B5%82%E7%AB%A0%E3%80%8C%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1%E3%80%8D">逐步流程來源 ↗</a></li></ul>
           </article>
         </div>
@@ -1133,7 +1895,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -1156,6 +1918,6 @@
     </button>
   </div>
   <script src="../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

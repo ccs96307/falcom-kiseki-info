@@ -1,9 +1,9 @@
 import { completionCopy } from './completion-copy.mjs';
-import { trophyCatalogTitle } from './trophy-catalog.mjs';
+import { guardSpoiler, trophyCatalogTitle } from './trophy-catalog.mjs';
 import { characters } from './characters.mjs';
 import { gameCopy } from './game-copy.mjs';
 import { gameGroups, games } from './games.mjs';
-import { escapeHtml as esc, renderLayout } from './layout.mjs';
+import { escapeHtml as esc, pageRoot, renderLayout } from './layout.mjs';
 import { loreSources } from './lore-sources.mjs';
 import { timeline } from './timeline.mjs';
 import { cloudedLeopardAchievements, steamAchievements, wikiArticles } from './wiki-content.mjs';
@@ -105,7 +105,7 @@ export function renderGameWiki(locale, game) {
           <li><a href="${esc(links.guides)}">${esc(t.communityGuides)}</a></li>` : ''}</ul>` : ''}
         <div id="achievements" class="wiki-achievements">
           <h3>${esc(steam ? t.steam.replace('{count}', String(steam.count)) : t.achievements)}</h3>${steam ? `
-          <p>${esc(steam.goals[locale])}</p>
+          ${guardSpoiler(locale, `<p>${esc(steam.goals[locale])}</p>`)}
           <p><a class="completion-entry" href="${completionLink}#trophies">${esc(trophyCatalogTitle(locale))} ↗</a></p>
           <p class="wiki-note">${esc(t.steamNotice)}</p>
           <ul class="wiki-links">
@@ -133,11 +133,13 @@ export function renderWikiIndex(locale, mode) {
           const article = wikiArticles[game.id];
           const route = `../games/${game.id}/`;
           return `
-          <li>
-            <h3><a href="${route}#${isStory ? 'story' : 'guide'}">${esc(game.title[locale])}</a></h3>
+          <li class="wiki-index-item">
+            <a class="index-cover" href="${route}#${isStory ? 'story' : 'guide'}" aria-hidden="true" tabindex="-1"><img loading="lazy" alt="" src="${pageRoot(locale, isStory ? 'story/' : 'guides/')}assets/covers/${game.id}.webp"></a>
+            <div><h3><a href="${route}#${isStory ? 'story' : 'guide'}">${esc(game.title[locale])}</a></h3>
             <p>${esc(isStory ? article.story[0][locale] : article.guide?.[0][locale] ?? t.pending)}</p>${isStory ? '' : `
             <a class="wiki-index-meta" href="${game.id}/#trophies">${esc(trophyCatalogTitle(locale))}</a>
             <a class="wiki-index-meta" href="${game.id}/">${esc(completion.title)} ↗</a>`}
+            </div>
           </li>`;
         }).join('')}
         </ul>
@@ -173,7 +175,7 @@ export function renderWikiSearch(locale) {
             <form role="search">
               <label for="wiki-query">${esc(t.search)}</label>
               <div><input id="wiki-query" type="search" name="q" placeholder="${esc(t.placeholder)}" autocomplete="off" required>
-                <button type="submit" class="button primary" aria-label="${esc(t.search)}"><span aria-hidden="true">⌕</span></button></div>
+                <button type="submit" class="button primary" aria-label="${esc(t.search)}"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button></div>
             </form>
             <p class="wiki-search-status" role="status" data-count="${esc(t.results)}" data-empty="${esc(t.empty)}"></p>
             <ul class="wiki-search-results" hidden></ul>

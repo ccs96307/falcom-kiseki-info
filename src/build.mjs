@@ -44,6 +44,14 @@ function renderHome(locale) {
             <ul>${games.filter(game => game.arc === id).map(game =>
               `<li><a href="games/${game.id}/">${esc(game.title[locale])}</a></li>`).join('')}</ul>
           </section>`).join('');
+  const icons = [
+    'M3 5h5v15H3zM9 5h4v15H9zM14 6l4-1 4 14-4 1zM4 9h3M10 15h2',
+    'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9h4m6 0h4',
+    'M7 3h10v5c0 9-10 9-10 0zM7 5H2c0 5 2 7 6 7m9-7h5q0 7-6 7M12 15v5m-5 1h10',
+    'M3 12a9 9 0 1 0 3-6L3 9m0-5v5h5m4-2v6l4 2',
+    'M16 20v-1a6 6 0 0 0-12 0v1m12-7q5 0 5 7M14 7.5a4 4 0 1 0-8 0 4 4 0 1 0 8 0M17 4a3.5 3.5 0 0 1 0 7',
+    'M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15m6-12v15',
+  ];
   const shortcuts = [
     ['games', 'games/', gameText.heading],
     ['story', 'story/', wiki.storyIndex],
@@ -56,9 +64,15 @@ function renderHome(locale) {
   const content = `
     <section class="wiki-masthead">
       <div class="wrap">
-        <h1>${esc(t.site)}</h1>${renderWikiSearch(locale)}
-        <nav class="wiki-directory" aria-label="${esc(wiki.contents)}">${shortcuts.map(([id, href, label]) =>
-          `<a id="${id}" href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a>`).join('')}</nav>
+        <div class="masthead-lead">
+          <div class="masthead-title">
+            <p>${esc(t.series)}</p>
+            <h1>${esc(t.site)}</h1>${renderWikiSearch(locale)}
+          </div>
+          <a class="astrolabe" href="#zemuria-map" aria-label="${esc(wiki.map)}"><span></span></a>
+        </div>
+        <nav class="wiki-directory" aria-label="${esc(wiki.contents)}">${shortcuts.map(([id, href, label], i) =>
+          `<a id="${id}" href="${href}"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${icons[i]}"/></svg>${esc(label)}</a>`).join('')}</nav>
       </div>
     </section>
 ${renderNewsPreview(locale)}

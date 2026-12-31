@@ -52,7 +52,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   const root = pageRoot(locale, route);
   const home = root + paths[locale];
   const bodyClass = gameId ? `game-page game-${escapeHtml(gameId)}` : route ? '' : 'archive-home';
-  const mark = '<span class="mark" aria-hidden="true">✦</span>';
+  const mark = '<span class="mark" aria-hidden="true"></span>';
   const languageLinks = languages.map(lang => `
         <a href="${root + pagePath(lang, route)}" lang="${lang}" hreflang="${lang}"${lang === locale ? ' aria-current="page"' : ''}>${escapeHtml(locales[lang].language)}</a>`).join('');
   const alternateLinks = alternatePageUrls(route).map(([lang, url]) =>
@@ -91,9 +91,10 @@ export function renderLayout(locale, { route = '', title, description, content, 
   <meta name="description" content="${escapeHtml(description)}">
   <meta name="theme-color" content="#121e2b">
   <title>${escapeHtml(title)} | ${escapeHtml(t.site)}</title>
+  <link rel="icon" href="${root}assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="${escapeHtml(pageUrl(locale, route))}">
   ${alternateLinks}
-  <link rel="stylesheet" href="${root + stylesheet}">${route.startsWith('news/') ? `\n  <link rel="stylesheet" href="${root + newsStylesheet}">` : ''}
+  <link rel="stylesheet" href="${root + stylesheet}">
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
   <a class="skip" href="#main">${escapeHtml(t.skip)}</a>
@@ -107,7 +108,7 @@ export function renderLayout(locale, { route = '', title, description, content, 
   </header>
   <main id="main" tabindex="-1"${script ? ` data-enhancer="${root + enhancers[script]}"` : ''}
     data-bgm-title="${escapeHtml(music.background)}" data-bgm-mute="${escapeHtml(music.mute)}" data-bgm-enable="${escapeHtml(music.enable)}">
-${script === 'news-wall.js' ? `    <link rel="stylesheet" href="${root + newsWallStylesheet}">\n` : ''}${content}${floating}
+${route.startsWith('news/') ? `    <link rel="stylesheet" href="${root + newsStylesheet}">\n` : ''}${script === 'news-wall.js' ? `    <link rel="stylesheet" href="${root + newsWallStylesheet}">\n` : ''}${content}${floating}
   </main>
   <footer>
     <div class="wrap footer-inner">

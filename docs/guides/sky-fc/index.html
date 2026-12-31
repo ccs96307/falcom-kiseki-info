@@ -13,19 +13,20 @@
   <meta name="description" content="按遊戲進度查找限時委託、易漏收集與成就條件。每段標示適用版本與參考資料。">
   <meta name="theme-color" content="#121e2b">
   <title>空之軌跡 FC · 逐章收集與主機獎盃 | 軌跡檔案館</title>
+  <link rel="icon" href="../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-fc/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-fc/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-fc/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-fc/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/sky-fc/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-fc/">
-  <link rel="stylesheet" href="../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-sky-fc">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../"><span class="mark" aria-hidden="true">✦</span><span>軌跡檔案館</span></a>
+      <a class="brand" href="../../"><span class="mark" aria-hidden="true"></span><span>軌跡檔案館</span></a>
       <nav class="sections" aria-label="軌跡檔案館"><a href="../../games/">作品</a><a href="../../timeline/">年譜</a><a href="../../characters/">角色</a><a href="../../story/">劇情</a><a href="../../guides/" aria-current="location">攻略與成就</a><a href="../../news/">新聞</a><a href="../../#merch">周邊</a></nav>
       <nav class="languages" aria-label="網站語言">
         <a href="../../guides/sky-fc/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
@@ -35,450 +36,815 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神之歌（器樂版）" data-bgm-mute="靜音背景音樂" data-bgm-enable="播放背景音樂">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/sky-fc/"><img src="../../assets/covers/sky-fc.webp" alt="作品條目"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>空之軌跡 FC</h1>
-        <p>全獎盃與平台成就 · 章節目錄</p>
+        <p>全獎盃與平台成就 · 章節目錄</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="逐章收集與主機獎盃"><a href="../">攻略索引</a><a href="../../games/sky-fc/">作品條目</a><a href="#trophies">全獎盃與平台成就</a><a href="#chapters">章節目錄</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="sky-fc" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">全獎盃與平台成就</h2>
-    <p class="wiki-note">清單含隱藏條件與劇透。展開所玩的版本即可查閱。</p>
+    <p class="wiki-note">劇透已遮住，點開單項才會顯示。搜尋不會比對未揭開的內容。</p>
     <nav class="wiki-toc" aria-label="全獎盃與平台成就">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">玩家攻略與討論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="已取得" hidden>
+      <select aria-label="全部版本"><option value="">全部版本</option></select>
       <label for="trophy-search">搜尋成就／獎盃</label>
       <input type="search" id="trophy-search" placeholder="依名稱、條件或版本搜尋" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 只看未取得</label>
+      <button type="button">清除篩選</button>
+      <small class="save-note" data-error="瀏覽器無法儲存勾選進度。">勾選進度只存在此瀏覽器。</small>
       <span role="status" data-trophy-results data-label="找到 {n} 項"></span>
     </div>
+
     <ul class="trophy-warnings"><li>日本區《the 2nd》首發特典另附原版 FC 的 HD 重製。PS5／Switch 版的個別獎盃或遊戲內紀錄尚未核實。 <a href="https://www.falcom.co.jp/sora2/product/">發行資料 ↗</a></li></ul>
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam 成就</h3>
       <p>未提供所選語言的條目沿用發行版原文。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-251150">
     <summary><strong>Steam · 251150</strong><span>27 項</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">Steam ↗</a> · <a href="https://store.steampowered.com/app/251150/">發行資料 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="SHININGPOM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <div class="trophy-body">
     <h4>Shiny, Shiny!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>每章擊倒一種閃耀波姆。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>按序章至終章分別找對應地區的一種閃耀波姆；存足 CP 後用 S 戰技快速擊倒，免得逃跑。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>按序章至終章分別找對應地區的一種閃耀波姆；存足 CP 後用 S 戰技快速擊倒，免得逃跑。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="FULLRECIPEBOOK">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <div class="trophy-body">
     <h4>The True Wonder Chef</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>填滿食譜手冊。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>在各城鎮購買並吃未登錄的料理，逐章比對食譜。終章留意找蛋料理食譜的隱藏委託。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>在各城鎮購買並吃未登錄的料理，逐章比對食譜。終章留意找蛋料理食譜的隱藏委託。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLSCHOOLQUESTS">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <div class="trophy-body">
     <h4>School Spirit</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成學園內所有委託。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>第二章學園祭期間，完成清理舊校舍、裝飾校舍及研究資料三項校內委託，再推進學園主線。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>第二章學園祭期間，完成清理舊校舍、裝飾校舍及研究資料三項校內委託，再推進學園主線。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILLALLBIGMONSTERS">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <div class="trophy-body">
     <h4>Police Patrol</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>擊倒街道上所有通緝魔獸。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每到新據點就接告示板上的通緝魔獸委託，換城前將區內道路的通緝目標擊破。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>每到新據點就接告示板上的通緝魔獸委託，換城前將區內道路的通緝目標擊破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="COMPLETEALLREQUESTS">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <div class="trophy-body">
     <h4>Brace(r) Yourself For Adventure!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成遊擊士協會的所有委託。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLORBMENTSLOTS">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <div class="trophy-body">
     <h4>Slot Happy</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>開啟每位角色的所有導力器插槽。</dd></div>
-      <div><dt>實作解法</dt><dd>角色暫時加入時就開槽並保留晶片。終章組隊前確認各位可用隊員的導力器。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>角色暫時加入時就開槽並保留晶片。終章組隊前確認各位可用隊員的導力器。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLWEAPONS">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Weapon Connoisseur</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>取得遊戲內所有武器。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每到新城鎮先檢查舊商店是否即將離開；終章封印區畫的寶箱另有最終武器。按來源的武器清單逐項對照。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>每到新城鎮先檢查舊商店是否即將離開；終章封印區畫的寶箱另有最終武器。按來源的武器清單逐項對照。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLARMOR">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Armor Connoisseur</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>取得遊戲內所有防具。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>逐區段檢查防具店和寶箱，終章進入封印區畫時再對一次仍缺的防具。先保留每種一件。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>逐區段檢查防具店和寶箱，終章進入封印區畫時再對一次仍缺的防具。先保留每種一件。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLCARNELIAREAD">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>What Happens Next?</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>取得並閱讀全套《Carnelia》。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>在各地找 NPC 或商店取得《紅耀石》（Carnelia）全 11 冊，逐冊打開，讀完再交出換武器。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>在各地找 NPC 或商店取得《紅耀石》（Carnelia）全 11 冊，逐冊打開，讀完再交出換武器。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLLIBERLNEWSREAD">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>Worldly Reader</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>讀完每一期《利貝爾通訊》。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次到新地區或過主線節點後查商店的新一期《利貝爾通訊》，留意終章特別號，買到後打開。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>每次到新地區或過主線節點後查商店的新一期《利貝爾通訊》，留意終章特別號，買到後打開。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLQUARTZ">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>That&#39;s a Lot of Balls</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>取得遊戲內所有種類的迴路。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>將合成商店清單與報酬、寶箱得到的迴路交叉比對；部分迴路來自委託，別只依賴商店。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>將合成商店清單與報酬、寶箱得到的迴路交叉比對；部分迴路來自委託，別只依賴商店。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SEPITH1K">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>You Can Trade Those for Money, You Know...</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>每個屬性的七耀石晶片各累積 1,000 個。</dd></div>
-      <div><dt>實作解法</dt><dd>前期遇見閃耀波姆時利用晶片獎勵回合攻擊，終章也可在地下探索時累積。達到條件前保留各屬性晶片，避免全數用於合成或開槽。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>前期遇見閃耀波姆時利用晶片獎勵回合攻擊，終章也可在地下探索時累積。達到條件前保留各屬性晶片，避免全數用於合成或開槽。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SEPITH10K">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>Why Do You Have This Many?!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>每個屬性的七耀石晶片各累積 3,000 個。</dd></div>
-      <div><dt>實作解法</dt><dd>前期遇見閃耀波姆時利用晶片獎勵回合攻擊，終章也可在地下探索時累積。達到條件前保留各屬性晶片，避免全數用於合成或開槽。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>前期遇見閃耀波姆時利用晶片獎勵回合攻擊，終章也可在地下探索時累積。達到條件前保留各屬性晶片，避免全數用於合成或開槽。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLFISHING">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>Hobbyist</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>在瓦雷利亞湖選擇釣魚十次。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>第一章瓦雷利亞湖的釣魚事件中，把十次機會都用完再離開；成就計的是次數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>第一章瓦雷利亞湖的釣魚事件中，把十次機會都用完再離開；成就計的是次數。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BABYSITTER">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Perfect Package</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>把奧利維爾送回同伴身邊。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>終章回到王都後查遊擊士協會的失蹤報告，完成護送奧利維爾的支線，再進最後的劇情段落。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>終章回到王都後查遊擊士協會的失蹤報告，完成護送奧利維爾的支線，再進最後的劇情段落。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLTREASURETALKS">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>Patient Plunderer</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>打開每個非劇情寶箱並讀過空箱訊息。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每個非劇情寶箱拿完道具後，再調查空箱並看完文字。以章節清單核對，Steam 計數可能延後。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>每個非劇情寶箱拿完道具後，再調查空箱並看完文字。以章節清單核對，Steam 計數可能延後。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="MAXBRACERRANK">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>In Justice We Trust!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>拿到全部 BP 並達最高遊擊士等級。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>依章節清單取得 368 BP。每個主線對答和委託追加條件前先存檔，回報後比對累計 BP。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>依章節清單取得 368 BP。每個主線對答和委託追加條件前先存檔，回報後比對累計 BP。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARPROLOGUE">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Why Is My Present a BOY?!</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成序章。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>調查洛連特市長官邸，推理後前往森林追捕盜賊。打贏後回協會完成報告，讓章末劇情播完。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>協會出現街燈更換後先接案，公告板將它標為短期。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a> <a href="#pro">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER1">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>That&#39;s Love and Peace, Baby</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成第一章。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在瓦雷利亞湖畔打聽線索，完成埋伏後進入空賊要塞。救出人質後追上逃走的空賊，回柏斯完成報告。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>送親筆信及護衛案都是短期，每次協會更新先回去核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a> <a href="#ch1">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER2">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>If You&#39;re Gonna Puke, Do It Off Stage</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成第二章。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>學園祭前先處理校內支線。演出後追查襲擊事件至燈塔，回協會商量，再到盧安市長官邸完成戰鬥。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>將維修袋運送、古地圖、探索護衛列為短期處理。燭台案件和勸說旅客也不要留到轉場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a> <a href="#ch2">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER3">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>I Get Worse Injuries Than This From Shaving</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成第三章。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>解決中央工房事件後繼續尋找博士。在要塞內進入研究棟，救人後撤出要塞，別停在救援對話。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>新產品測試、尋找運輸車與禁菸案都屬短期，蔡斯劇情分段時逐次檢查。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a> <a href="#ch3">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER4">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>I&#39;ve Always Loved You</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>完成終章（Steam 條件的 Chapter 4）。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>王宮事件後另存，選好隊伍進入封印區畫。到最深處前補好 EP 和回復道具，打完連戰後繼續王都的慶典劇情至結局。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>地下水路東、西兩區的討伐分開查，完成後回報協會。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a> <a href="#finale">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="DEFEATLORENCE">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Preemptive Powerhouse</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>在最終迷宮前的戰鬥中擊敗洛倫斯少尉。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>女王宮戰前另存。讓隊伍裝備抗狀態飾品並準備回復，以行動順序與加速術爭取出手，打倒洛倫斯少尉再繼續。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>女王宮戰前另存。讓隊伍裝備抗狀態飾品並準備回復，以行動順序與加速術爭取出手，打倒洛倫斯少尉再繼續。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CHOOSEGIRLS">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Ladies&#39; Man</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>最終迷宮的增援隊員選緹妲、克蘿賽、雪拉扎德這一組。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>踏入最終迷宮前在組隊選單另存。用符合條件的一組隊員進迷宮，跳成就後讀檔並改選另一組。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>踏入最終迷宮前在組隊選單另存。用符合條件的一組隊員進迷宮，跳成就後讀檔並改選另一組。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CHOOSEBOYS">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Reverse Harem</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>最終迷宮的增援隊員選亞加特、奧利維爾、陣這一組。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>踏入最終迷宮前在組隊選單另存。用符合條件的一組隊員進迷宮，跳成就後讀檔並改選另一組。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>踏入最終迷宮前在組隊選單另存。用符合條件的一組隊員進迷宮，跳成就後讀檔並改選另一組。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="LASTBOSSNOSCRAFT">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>S-Craft? What S-Craft?</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>最終戰不使用 S 戰技。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>開打前另存。整場最終戰使用普通攻擊、一般戰技、導力魔法和道具；避免任何角色的 S 戰技與 S-Break。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法 <small>容易漏掉</small></dt><dd>開打前另存。整場最終戰使用普通攻擊、一般戰技、導力魔法和道具；避免任何角色的 S 戰技與 S-Break。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLACHIEVEMENTS">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>Pizza Cake</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件 <small>本站譯文</small></dt><dd>取得其他所有成就。</dd></div>
-      <div><dt>實作解法</dt><dd>先達成其餘 26 項；若未解鎖，核對 Steam 清單中尚未跳出的條目。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先達成其餘 26 項；若未解鎖，核對 Steam 清單中尚未跳出的條目。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=tchinese">條件出處 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略參考 ↗</a></div>
+  </div>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStation 獎盃</h3>
 
-      <details class="trophy-edition">
-    <summary><strong>PS Vita Evolution · 日文（日本）</strong><span>40 項</span></summary>
+      <details class="trophy-edition" data-edition="psn-3264">
+    <summary><strong>PS Vita Evolution · 日文（日本） · NPWR07996_00</strong><span>40 項</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/3264">PSRay · NPWR07996_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>THE LEGEND OF HEROES <small class="trophy-rank platinum">白金</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">白金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>THE LEGEND OF HEROES</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得所有獎盃。</dd></div>
-      <div><dt>實作解法</dt><dd>完成其餘 39 項，保留一周目的終戰前存檔來補累計條件，另用二周目處理戰乙女與缺漏。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成其餘 39 項，保留一周目的終戰前存檔來補累計條件，另用二周目處理戰乙女與缺漏。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>實習準遊擊士 <small class="trophy-original-title">見習い準遊撃士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>實習準遊擊士 <small class="trophy-original-title">見習い準遊撃士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>成為準遊擊士。</dd></div>
-      <div><dt>實作解法</dt><dd>完成協會的劇情任務和對話推進主線。領到準遊擊士資格或終章轉為正遊擊士時會解鎖對應獎盃。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成協會的劇情任務和對話推進主線。領到準遊擊士資格或終章轉為正遊擊士時會解鎖對應獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>精明幹練的準遊擊士 <small class="trophy-original-title">腕利き準遊撃士</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>精明幹練的準遊擊士 <small class="trophy-original-title">腕利き準遊撃士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>位階昇至準遊擊士・1級。</dd></div>
-      <div><dt>實作解法</dt><dd>每區完成並回報委託，手冊漏了一項就查上一個劇情節點。優先取追加 BP，再向協會確認準遊擊士 1 級。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每區完成並回報委託，手冊漏了一項就查上一個劇情節點。優先取追加 BP，再向協會確認準遊擊士 1 級。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>備受期待的正遊擊士 <small class="trophy-original-title">期待の正遊撃士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>備受期待的正遊擊士 <small class="trophy-original-title">期待の正遊撃士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>成為正遊擊士。</dd></div>
-      <div><dt>實作解法</dt><dd>完成協會的劇情任務和對話推進主線。領到準遊擊士資格或終章轉為正遊擊士時會解鎖對應獎盃。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>完成協會的劇情任務和對話推進主線。領到準遊擊士資格或終章轉為正遊擊士時會解鎖對應獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>父親啟程 <small class="trophy-original-title">父、旅立つ</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>父親啟程 <small class="trophy-original-title">父、旅立つ</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成序章『父親啟程』。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>調查洛連特市長官邸，推理後前往森林追捕盜賊。打贏後回協會完成報告，讓章末劇情播完。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>協會出現街燈更換後先接案，公告板將它標為短期。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>消失的飛行客輪 <small class="trophy-original-title">消えた飛行客船</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a> <a href="#pro">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>消失的飛行客輪 <small class="trophy-original-title">消えた飛行客船</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成第１章『消失的飛行客輪』。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在瓦雷利亞湖畔打聽線索，完成埋伏後進入空賊要塞。救出人質後追上逃走的空賊，回柏斯完成報告。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>送親筆信及護衛案都是短期，每次協會更新先回去核對。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>白花戀曲 <small class="trophy-original-title">白き花のマドリガル</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a> <a href="#ch1">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>白花戀曲 <small class="trophy-original-title">白き花のマドリガル</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成第２章『白花戀曲』。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>學園祭前先處理校內支線。演出後追查襲擊事件至燈塔，回協會商量，再到盧安市長官邸完成戰鬥。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>將維修袋運送、古地圖、探索護衛列為短期處理。燭台案件和勸說旅客也不要留到轉場。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>黑色導力器 <small class="trophy-original-title">黒のオーブメント</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a> <a href="#ch2">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>黑色導力器 <small class="trophy-original-title">黒のオーブメント</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成第３章『黑色導力器』。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>解決中央工房事件後繼續尋找博士。在要塞內進入研究棟，救人後撤出要塞，別停在救援對話。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>新產品測試、尋找運輸車與禁菸案都屬短期，蔡斯劇情分段時逐次檢查。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>王都紛亂 <small class="trophy-original-title">王都撩乱</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a> <a href="#ch3">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>王都紛亂 <small class="trophy-original-title">王都撩乱</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>完成終章『王都紛亂』。</dd></div>
-      <div><dt>實作解法</dt><dd>沿本頁章節順序推進主線，完成條件所指的章節或路線段落。要兼顧全收集時，換區之前先核對該章。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> <a href="#chapters">章節目錄 ↓</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>王宮事件後另存，選好隊伍進入封印區畫。到最深處前補好 EP 和回復道具，打完連戰後繼續王都的慶典劇情至結局。</dd></div>
+      <div class="trophy-optional"><dt>本章順手收集（非必要）</dt><dd>地下水路東、西兩區的討伐分開查，完成後回報協會。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不敗的勇者 <small class="trophy-original-title">不倒の勇者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a> <a href="#finale">章節目錄 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>不敗的勇者 <small class="trophy-original-title">不倒の勇者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在無法戰鬥次數為0的情況下通過任一章節。</dd></div>
-      <div><dt>實作解法</dt><dd>可在較短的序章完成。各戰前存檔，隊員倒下或必須撤退時讀回去重打。通過該章時核對獎盃。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>可在較短的序章完成。各戰前存檔，隊員倒下或必須撤退時讀回去重打。通過該章時核對獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>勇猛的獅子 <small class="trophy-original-title">勇往の獅子</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>勇猛的獅子 <small class="trophy-original-title">勇往の獅子</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在戰鬥撤退次數為0的情況下通過任一章節。</dd></div>
-      <div><dt>實作解法</dt><dd>可在較短的序章完成。各戰前存檔，隊員倒下或必須撤退時讀回去重打。通過該章時核對獎盃。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>可在較短的序章完成。各戰前存檔，隊員倒下或必須撤退時讀回去重打。通過該章時核對獎盃。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不滅的英雄 <small class="trophy-original-title">不滅の英雄</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>不滅的英雄 <small class="trophy-original-title">不滅の英雄</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在重試次數為0的情況下完成遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>頭目戰前留獨立存檔；敗北時讀取前一個檔位，整輪避免選「重新戰鬥」。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>頭目戰前留獨立存檔；敗北時讀取前一個檔位，整輪避免選「重新戰鬥」。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>孤高之榮冠 <small class="trophy-original-title">孤高の栄冠</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>孤高之榮冠 <small class="trophy-original-title">孤高の栄冠</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以普通以上的難度，且所有人等級低於40完成遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>用 Normal 以上的獨立存檔挑戰，全員維持 40 級以下（含 40）。接近上限後只打必要戰鬥，並把高等級魔獸寶箱及二周目頭目留給收集檔。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用 Normal 以上的獨立存檔挑戰，全員維持 40 級以下（含 40）。接近上限後只打必要戰鬥，並把高等級魔獸寶箱及二周目頭目留給收集檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剛毅之榮冠 <small class="trophy-original-title">剛毅の栄冠</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>剛毅之榮冠 <small class="trophy-original-title">剛毅の栄冠</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以困難以上的難度完成遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>Vita 版開新進度選 HARD 或 NIGHTMARE。要同時挑戰兩個難度獎盃就選後者；保留戰前存檔，打完終章。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>地獄之榮冠 <small class="trophy-original-title">地獄の栄冠</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank gold">金</small></div>
+    <div class="trophy-body">
+    <h4>地獄之榮冠 <small class="trophy-original-title">地獄の栄冠</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>以惡夢難度完成遊戲。</dd></div>
-      <div><dt>實作解法</dt><dd>以目標難度開新檔並保持到結局。第一次挑戰時在頭目戰前另存，以便調整隊伍與裝備。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先用普通難度蒐集裝備和迴路。讀取通關檔繼承強化成果，選 NIGHTMARE 重跑；敵人速度較快，開戰先做好防護。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>委託大師 <small class="trophy-original-title">クエストマスター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>委託大師 <small class="trophy-original-title">クエストマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>達成所有支線委託。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>每次主線更新後檢查委託，逐章對照隱藏委託與期限。完成後確認回報狀態和額外評分。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> · <a href="https://game-kouryaku.info/sorafc/quest.html">限時委託 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每推進一段主線就回協會看公告板，並按當地支線表找未張貼的委託。短期限先做，換區前核對手冊是否仍有未完成項目。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>天眼之智者 <small class="trophy-original-title">天眼の識者</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>天眼之智者 <small class="trophy-original-title">天眼の識者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>收集到魔獸手冊的所有資訊。</dd></div>
-      <div><dt>實作解法</dt><dd>把四座塔的魔獸寶箱排進當地流程，換地區前開完並記錄敵人。戰鬥手冊還要核對武術大會的分身與二周目的戰乙女。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把四座塔的魔獸寶箱排進當地流程，換地區前開完並記錄敵人。戰鬥手冊還要核對武術大會的分身與二周目的戰乙女。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>改造成癮 <small class="trophy-original-title">改造マニア</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>改造成癮 <small class="trophy-original-title">改造マニア</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>解鎖所有人的導力器插槽。</dd></div>
-      <div><dt>實作解法</dt><dd>先在工房把艾絲蒂爾與約書亞的插槽開齊。終章隊員重新加入後確認插槽，並進工房的 SLOT 選單。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先在工房把艾絲蒂爾與約書亞的插槽開齊。終章隊員重新加入後確認插槽，並進工房的 SLOT 選單。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>戰技大師 <small class="trophy-original-title">クラフトマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>戰技大師 <small class="trophy-original-title">クラフトマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>學到所有戰技。</dd></div>
-      <div><dt>實作解法</dt><dd>讓每位終章隊員升到最後一個戰技的習得等級，切換上場與替補，以狀態頁逐一核對。和低等通關分檔。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>讓每位終章隊員升到最後一個戰技的習得等級，切換上場與替補，以狀態頁逐一核對。和低等通關分檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>魔法大師 <small class="trophy-original-title">アーツマスター</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>魔法大師 <small class="trophy-original-title">アーツマスター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>使用過所有魔法。</dd></div>
-      <div><dt>實作解法</dt><dd>按手冊的屬性需求重配各隊員迴路，把未使用的魔法逐一配出並在戰鬥中施放。保留可調整裝備的檔位。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>按手冊的屬性需求重配各隊員迴路，把未使用的魔法逐一配出並在戰鬥中施放。保留可調整裝備的檔位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>至高之劍 <small class="trophy-original-title">至高の剣</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>至高之劍 <small class="trophy-original-title">至高の剣</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>獲得最強武器。</dd></div>
-      <div><dt>實作解法</dt><dd>收齊並讀完《Carnelia》和《利貝爾通訊》。終章再用全套《Carnelia》交換最強武器，交出之前確認讀書紀錄已齊。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>收齊並讀完《Carnelia》和《利貝爾通訊》。終章再用全套《Carnelia》交換最強武器，交出之前確認讀書紀錄已齊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>結晶迴路收藏家 <small class="trophy-original-title">クオーツコレクター</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>結晶迴路收藏家 <small class="trophy-original-title">クオーツコレクター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>收集所有結晶迴路。</dd></div>
-      <div><dt>實作解法</dt><dd>先確認四座塔魔獸寶箱、女王宮的洛倫斯、準遊擊士最高級與二周目戰乙女的報酬，再到終章工房補合成缺少的迴路。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先確認四座塔魔獸寶箱、女王宮的洛倫斯、準遊擊士最高級與二周目戰乙女的報酬，再到終章工房補合成缺少的迴路。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>炎之料理人 <small class="trophy-original-title">炎の料理人</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>炎之料理人 <small class="trophy-original-title">炎の料理人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>收集所有食譜。</dd></div>
-      <div><dt>實作解法 <small>容易漏掉</small></dt><dd>逐章檢查商店與 NPC 的料理來源；比對食譜冊的缺項。若條件指定成品類型，請核對實際成品。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a> · <a href="https://game-kouryaku.info/sorafc/ryouri.html">食譜 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>每到新城就查酒館菜單並完成送食譜的支線。霧降峽谷岔路往右，進小屋取得火鍋食譜，離開柏斯前核對手冊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>愛書成癡 <small class="trophy-original-title">ブックマニア</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>愛書成癡 <small class="trophy-original-title">ブックマニア</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>看過所有『紅耀石』與『利貝爾通訊』。</dd></div>
-      <div><dt>實作解法</dt><dd>收齊並讀完《Carnelia》和《利貝爾通訊》。終章再用全套《Carnelia》交換最強武器，交出之前確認讀書紀錄已齊。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>收齊並讀完《Carnelia》和《利貝爾通訊》。終章再用全套《Carnelia》交換最強武器，交出之前確認讀書紀錄已齊。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>寶藏獵人 <small class="trophy-original-title">トレジャーハンター</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>寶藏獵人 <small class="trophy-original-title">トレジャーハンター</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>開啟所有寶箱。</dd></div>
-      <div><dt>實作解法</dt><dd>把四座塔的魔獸寶箱排進當地流程，換地區前開完並記錄敵人。戰鬥手冊還要核對武術大會的分身與二周目的戰乙女。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>把四座塔的魔獸寶箱排進當地流程，換地區前開完並記錄敵人。戰鬥手冊還要核對武術大會的分身與二周目的戰乙女。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百萬富翁 <small class="trophy-original-title">百万長者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>持有金錢達到100萬米拉以上。</dd></div>
-      <div><dt>實作解法</dt><dd>終章保留一個備份。出售多餘裝備或晶片，等持有金額滿 100 萬米拉跳盃後，可讀回不出售的檔位。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>終章保留一個備份。出售多餘裝備或晶片，等持有金額滿 100 萬米拉跳盃後，可讀回不出售的檔位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>延續之雅士 <small class="trophy-original-title">継続の粋人</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>延續之雅士 <small class="trophy-original-title">継続の粋人</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>遊玩時間超過100小時。</dd></div>
-      <div><dt>實作解法</dt><dd>在同一存檔把遊戲時間累積到超過 100 小時。玩家回報周回不繼承此計時，請保留一周目檔位。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在同一存檔把遊戲時間累積到超過 100 小時。玩家回報周回不繼承此計時，請保留一周目檔位。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>無雙之烈士 <small class="trophy-original-title">無双の烈士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>無雙之烈士 <small class="trophy-original-title">無双の烈士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>所有成員等級皆昇至40級。</dd></div>
-      <div><dt>實作解法</dt><dd>在終章封印區畫第四層輪替隊員練等，直到每人都至少 40 級。另存後再練超過 40 級，保留原本可拿低等通關的存檔。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在終章封印區畫第四層輪替隊員練等，直到每人都至少 40 級。另存後再練超過 40 級，保留原本可拿低等通關的存檔。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>力戰之勇士 <small class="trophy-original-title">力戦の勇士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>力戰之勇士 <small class="trophy-original-title">力戦の勇士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>戰鬥勝利次數達到100次。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一輪存檔，找離城近的弱敵分場打，打到結算才算一勝。確認 100、300、500 勝三段；勝場不繼承到下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>奮戰之猛者 <small class="trophy-original-title">奮戦の猛者</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>奮戰之猛者 <small class="trophy-original-title">奮戦の猛者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>戰鬥勝利次數達到300次。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一輪存檔，找離城近的弱敵分場打，打到結算才算一勝。確認 100、300、500 勝三段；勝場不繼承到下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歷戰之勝者 <small class="trophy-original-title">歴戦の勝者</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>歷戰之勝者 <small class="trophy-original-title">歴戦の勝者</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>戰鬥勝利次數達到500次。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>用同一輪存檔，找離城近的弱敵分場打，打到結算才算一勝。確認 100、300、500 勝三段；勝場不繼承到下一輪。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百討之志士 <small class="trophy-original-title">百討の志士</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>百討之志士 <small class="trophy-original-title">百討の志士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒超過100個敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>與勝場分開計算。選敵人多的遭遇戰，用範圍魔法清場，在同一個存檔從 100 隻繼續累積到 1,000 隻。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千討之志士 <small class="trophy-original-title">千討の志士</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank silver">銀</small></div>
+    <div class="trophy-body">
+    <h4>千討之志士 <small class="trophy-original-title">千討の志士</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>打倒超過1000個敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>與勝場分開計算。選敵人多的遭遇戰，用範圍魔法清場，在同一個存檔從 100 隻繼續累積到 1,000 隻。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>雷光一閃 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>雷光一閃</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動先制／奇襲攻擊總計達到100次。</dd></div>
-      <div><dt>實作解法</dt><dd>從地圖敵人的背面接近，反覆觸發先制或奇襲。只有戰鬥開場實際顯示對應狀態才計入。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>從地圖敵人的背面接近，反覆觸發先制或奇襲。只有戰鬥開場實際顯示對應狀態才計入。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>超絕秘技 <small class="trophy-original-title">超絶秘技</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>超絕秘技 <small class="trophy-original-title">超絶秘技</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>發動100次S-Break。</dd></div>
-      <div><dt>實作解法</dt><dd>從前期就使用指定動作，並以遊戲內紀錄或平台計數確認增量。留意條件指定的戰鬥模式，以及計的是動作、勝場或擊倒數。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在旅館休息回復 100 CP，出城遇敵後用 S 爆發插隊，結算再回旅館。要按插隊指令，別只在自己回合選戰技。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花迎擊 <small class="trophy-original-title">百花迎撃</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">銅</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>百花迎擊 <small class="trophy-original-title">百花迎撃</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>阻止敵人驅動中技巧／魔法達到100次。</dd></div>
-      <div><dt>實作解法</dt><dd>在封印區畫三、四層留一個會詠唱的 Doom M 型，用可打斷的戰技阻止它出手，再等它重開詠唱。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在封印區畫三、四層留一個會詠唱的 Doom M 型，用可打斷的戰技阻止它出手，再等它重開詠唱。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>起死回生 <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>起死回生</h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在戰鬥中脫離危機狀態。</dd></div>
-      <div><dt>實作解法</dt><dd>先存檔並帶全體回復。讓隊伍血量降低到戰鬥音樂切換，再用回復能力拉回全隊血量，確認音樂切回。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>先存檔並帶全體回復。讓隊伍血量降低到戰鬥音樂切換，再用回復能力拉回全隊血量，確認音樂切回。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>八頭擊滅 <small class="trophy-original-title">八頭撃滅</small> <small class="trophy-rank bronze">銅</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">銅</small></div>
+    <div class="trophy-body">
+    <h4>八頭擊滅 <small class="trophy-original-title">八頭撃滅</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>同時打倒8個敵人。</dd></div>
-      <div><dt>實作解法</dt><dd>在第三章托拉特平原道留著八隻羊型魔獸的寶箱。開戰後用約書亞的全體 S 戰技一次擊倒八隻。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>在第三章托拉特平原道留著八隻羊型魔獸的寶箱。開戰後用約書亞的全體 S 戰技一次擊倒八隻。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>銀之意志 <small class="trophy-original-title">銀の意志</small> <small class="trophy-rank silver">銀</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank silver">銀</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>銀之意志 <small class="trophy-original-title">銀の意志</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在女王宮打倒洛倫斯少尉。</dd></div>
-      <div><dt>實作解法</dt><dd>王城女王宮前另存，備好回復與打斷戰技。實際擊敗洛倫斯，並確認戰鬥結算後跳盃再前進。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>王城女王宮前另存，備好回復與打斷戰技。實際擊敗洛倫斯，並確認戰鬥結算後跳盃再前進。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>金之翼 <small class="trophy-original-title">金の翼</small> <small class="trophy-rank gold">金</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank gold">金</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>金之翼 <small class="trophy-original-title">金の翼</small></h4>
     <dl>
       <div data-trophy-condition><dt>解鎖條件</dt><dd>在封印區塊打倒女戰士們。</dd></div>
-      <div><dt>實作解法</dt><dd>保留通關存檔並開二周目，在終章的封印區畫挑戰戰乙女。順便將這些敵人登錄戰鬥手冊。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">解法來源 ↗</a></dd></div>
+      <div data-trophy-method><dt>實作解法</dt><dd>保留通關存檔並開二周目，在終章的封印區畫挑戰戰乙女。順便將這些敵人登錄戰鬥手冊。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">條件出處 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略參考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -494,10 +860,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>玩家攻略與討論</h3>
-      <ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">本作品的玩家攻略 ↗</a></li>
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">本作品的玩家攻略 ↗</a></li>
         <li><a href="https://tababanana.com/sorafcevtrophy/">Vita 玩家分享等級上限通關與二周目戰乙女的解法。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">玩家逐章列出成就節點與寶箱計數，留言區有回報進度延遲與補漏的經驗。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">中文玩家整理羅倫斯、終戰限制及收集成就。可在留言區對照不同玩家的經驗。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/251150/discussions/">Steam 討論區 · 251150 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -509,62 +878,72 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="pro">
             <h3>序章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>協會出現街燈更換後先接案，公告板將它標為短期。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>洛連特酒館西側民家二樓可拿《紅耀石》第 1 卷。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/3264">銅 · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart0.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第 1 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>送親筆信及護衛案都是短期，每次協會更新先回去核對。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>橋頭士兵給《紅耀石》2，酒館等候後再進去拿 3。波斯商店亦有補買第 1 卷的窗口。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/3264">銅 · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart1.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第 2 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>將維修袋運送、古地圖、探索護衛列為短期處理。燭台案件和勸說旅客也不要留到轉場。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>在盧安查《紅耀石》第 5 卷，與協會委託分開記。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/3264">銅 · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart2.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第 3 章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>新產品測試、尋找運輸車與禁菸案都屬短期，蔡斯劇情分段時逐次檢查。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>王立學園社團館二樓資料室收第 6 卷；沃爾夫堡壘入口的農民給第 7 卷。</dd></div>
               <div><dt>成就條件</dt><dd>
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/3264">銅 · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart3.html">逐步流程來源 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale">
             <h3>終章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>含劇透，點開查看</span><span>重新遮住</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>限時委託</dt><dd>地下水路東、西兩區的討伐分開查，完成後回報協會。</dd></div>
               <div><dt>容易錯過的道具與紀錄</dt><dd>關卡休息室、格魯納門、機場飛船甲板和東街安東事件分別對應《紅耀石》8–11。</dd></div>
               <div><dt>成就條件</dt><dd>Vita Evolution 的低等級通關要求普通以上、全員不超過等級 40。另有夢魘難度獎盃及全寶箱條件。
                 <p class="completion-milestone">完成本章或路線段落後，解鎖對應劇情獎盃。
                   <a href="https://psray.net/trophies/3264">銅 · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart4.html">逐步流程來源 ↗</a></li></ul>
           </article>
         </div>
@@ -573,7 +952,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡檔案館 <span class="footer-note">玩家維護的非官方資料站</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -596,6 +975,6 @@
     </button>
   </div>
   <script src="../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>
