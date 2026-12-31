@@ -13,19 +13,20 @@
   <meta name="description" content="進行順に時限依頼、取り逃しやすい収集物、実績の条件を確認できる。対応する版と出典を各項目に記載。">
   <meta name="theme-color" content="#121e2b">
   <title>空の軌跡 FC · 章別収集・トロフィー | 軌跡アーカイブ</title>
+  <link rel="icon" href="../../../assets/rose.svg" type="image/svg+xml">
   <link rel="canonical" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-fc/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-fc/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ccs96307.github.io/falcom-kiseki-info/zh-hans/guides/sky-fc/">
   <link rel="alternate" hreflang="ja" href="https://ccs96307.github.io/falcom-kiseki-info/ja/guides/sky-fc/">
   <link rel="alternate" hreflang="en" href="https://ccs96307.github.io/falcom-kiseki-info/en/guides/sky-fc/">
   <link rel="alternate" hreflang="x-default" href="https://ccs96307.github.io/falcom-kiseki-info/guides/sky-fc/">
-  <link rel="stylesheet" href="../../../assets/site.css?v=9e581ba92d10">
+  <link rel="stylesheet" href="../../../assets/site.css?v=d0ffd748acc7">
 </head>
-<body>
+<body class="game-page game-sky-fc">
   <a class="skip" href="#main">メインコンテンツへ移動</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../../../ja/"><span class="mark" aria-hidden="true">✦</span><span>軌跡アーカイブ</span></a>
+      <a class="brand" href="../../../ja/"><span class="mark" aria-hidden="true"></span><span>軌跡アーカイブ</span></a>
       <nav class="sections" aria-label="軌跡アーカイブ"><a href="../../../ja/games/">作品</a><a href="../../../ja/timeline/">年表</a><a href="../../../ja/characters/">人物</a><a href="../../../ja/story/">物語</a><a href="../../../ja/guides/" aria-current="location">攻略・実績</a><a href="../../../ja/news/">ニュース</a><a href="../../../ja/#merch">グッズ</a></nav>
       <nav class="languages" aria-label="サイトの言語">
         <a href="../../../guides/sky-fc/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
@@ -35,450 +36,815 @@
       </nav>
     </div>
   </header>
-  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=b3e923fc7ccf"
+  <main id="main" tabindex="-1" data-enhancer="../../../assets/trophies.js?v=f77a9e21bd50"
     data-bgm-title="女神の唄 -Instrumental Ver.-" data-bgm-mute="BGMをミュート" data-bgm-enable="BGMを再生">
 
     <section class="catalog-intro completion-intro">
-      <div class="wrap">
-        <p class="breadcrumbs"><a href="../">攻略索引</a></p>
+      <div class="wrap guide-banner">
+        <a class="guide-cover" href="../../games/sky-fc/"><img src="../../../assets/covers/sky-fc.webp" alt="作品ページ"></a>
+        <div><p class="breadcrumbs"><a href="../">攻略索引</a></p>
         <h1>空の軌跡 FC</h1>
-        <p>トロフィー・実績一覧 · 章の目次</p>
+        <p>トロフィー・実績一覧 · 章の目次</p></div>
       </div>
     </section>
     <div class="wrap completion-layout">
       <nav class="wiki-toc" aria-label="章別収集・トロフィー"><a href="../">攻略索引</a><a href="../../games/sky-fc/">作品ページ</a><a href="#trophies">トロフィー・実績一覧</a><a href="#chapters">章の目次</a></nav>
-<section class="panel trophy-catalog" id="trophies" aria-labelledby="trophy-catalog-title">
+<section class="panel trophy-catalog" data-game="sky-fc" id="trophies" aria-labelledby="trophy-catalog-title">
     <h2 id="trophy-catalog-title">トロフィー・実績一覧</h2>
-    <p class="wiki-note">隠し条件・ネタバレあり。プレイする版を開いて参照。</p>
+    <p class="wiki-note">ネタバレは項目ごとに表示できます。閉じた内容は検索対象外です。</p>
     <nav class="wiki-toc" aria-label="トロフィー・実績一覧">
       <a href="#trophies-steam">Steam</a>
       <a href="#trophies-playstation">PlayStation</a>
       <a href="#trophies-switch">Switch / Switch 2</a>
       <a href="#trophy-discussions">プレイヤー攻略と議論</a>
     </nav>
-    <div class="trophy-search" data-trophy-search hidden>
+    <div class="trophy-search" data-trophy-search data-earned="取得済み" hidden>
+      <select aria-label="全バージョン"><option value="">全バージョン</option></select>
       <label for="trophy-search">実績・トロフィーを検索</label>
       <input type="search" id="trophy-search" placeholder="名称・条件・版で検索" autocomplete="off">
+      <label class="trophy-filter"><input type="checkbox"> 未取得のみ</label>
+      <button type="button">絞り込み解除</button>
+      <small class="save-note" data-error="チェックを保存できません。">チェックはこのブラウザーにのみ保存。</small>
       <span role="status" data-trophy-results data-label="{n}件が見つかりました"></span>
     </div>
+
     <ul class="trophy-warnings"><li>日本版the 2ndの初回特典には原作FCのHDリマスターが付属。PS5／Switchの個別トロフィーやゲーム内記録は未確認。 <a href="https://www.falcom.co.jp/sora2/product/">製品情報 ↗</a></li></ul>
     <section id="trophies-steam" class="trophy-platform">
       <h3>Steam実績</h3>
       <p>選択言語が提供されない実績は配信版の原文を表示。</p>
-      <details class="trophy-edition">
+      <details class="trophy-edition" data-edition="steam-251150">
     <summary><strong>Steam · 251150</strong><span>27件</span></summary>
     <p class="trophy-edition-source"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">Steam ↗</a> · <a href="https://store.steampowered.com/app/251150/">製品情報 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="SHININGPOM">
+    <div class="trophy-meta"><span class="trophy-number">#01</span></div>
+    <div class="trophy-body">
     <h4>Shiny, Shiny!</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>各章でシャイニングポムを1種類ずつ倒す。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>序章から終章まで各地方のシャイニングポムを1種類ずつ倒す。CPをため、逃げられる前にSクラフトで倒す。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>序章から終章まで各地方のシャイニングポムを1種類ずつ倒す。CPをため、逃げられる前にSクラフトで倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="FULLRECIPEBOOK">
+    <div class="trophy-meta"><span class="trophy-number">#02</span></div>
+    <div class="trophy-body">
     <h4>The True Wonder Chef</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>レシピ手帳を完成させる。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各地で未登録の料理を買って食べ、章ごとにレシピを照合。終章の卵料理のレシピが関わる隠し依頼も確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各地で未登録の料理を買って食べ、章ごとにレシピを照合。終章の卵料理のレシピが関わる隠し依頼も確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLSCHOOLQUESTS">
+    <div class="trophy-meta"><span class="trophy-number">#03</span></div>
+    <div class="trophy-body">
     <h4>School Spirit</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>学園内の依頼をすべて達成する。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>第2章の学園祭で旧校舎の魔獣退治、校舎の飾り付け、研究資料の依頼を済ませてから本編を進める。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>第2章の学園祭で旧校舎の魔獣退治、校舎の飾り付け、研究資料の依頼を済ませてから本編を進める。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="KILLALLBIGMONSTERS">
+    <div class="trophy-meta"><span class="trophy-number">#04</span></div>
+    <div class="trophy-body">
     <h4>Police Patrol</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>街道の手配魔獣をすべて倒す。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各支部の掲示板で手配魔獣の依頼を確認し、次の地方へ移る前に街道の対象を倒す。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各支部の掲示板で手配魔獣の依頼を確認し、次の地方へ移る前に街道の対象を倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="COMPLETEALLREQUESTS">
+    <div class="trophy-meta"><span class="trophy-number">#05</span></div>
+    <div class="trophy-body">
     <h4>Brace(r) Yourself For Adventure!</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>遊撃士協会の依頼をすべて達成する。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>本編の区切りごとに依頼を確認し、章別に隠し依頼と期限を照合する。達成後は報告と追加評価を確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>本編の区切りごとに依頼を確認し、章別に隠し依頼と期限を照合する。達成後は報告と追加評価を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLORBMENTSLOTS">
+    <div class="trophy-meta"><span class="trophy-number">#06</span></div>
+    <div class="trophy-body">
     <h4>Slot Happy</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>各キャラクターのオーブメントの全スロットを開放する。</dd></div>
-      <div><dt>攻略の手順</dt><dd>一時加入の仲間も合流中にスロットを開ける。終章の編成前に加入キャラのオーブメントを確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>一時加入の仲間も合流中にスロットを開ける。終章の編成前に加入キャラのオーブメントを確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLWEAPONS">
+    <div class="trophy-meta"><span class="trophy-number">#07</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Weapon Connoisseur</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ゲーム内の武器をすべて入手する。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>地方を離れる前に武器店を確認。終章の封印区画には武器入りの宝箱もあるため、出典の一覧と照合する。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>地方を離れる前に武器店を確認。終章の封印区画には武器入りの宝箱もあるため、出典の一覧と照合する。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLARMOR">
+    <div class="trophy-meta"><span class="trophy-number">#08</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Armor Connoisseur</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ゲーム内の防具をすべて入手する。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>地域ごとに防具店と宝箱を確認。終章の封印区画で不足分を照合し、各種類1個は確保する。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>地域ごとに防具店と宝箱を確認。終章の封印区画で不足分を照合し、各種類1個は確保する。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLCARNELIAREAD">
+    <div class="trophy-meta"><span class="trophy-number">#09</span></div>
+    <div class="trophy-body">
     <h4>What Happens Next?</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>『カーネリア』全巻を入手して読む。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各地のNPCや店で『カーネリア』全11冊を集めて一冊ずつ開き、武器との交換は読了後に行う。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各地のNPCや店で『カーネリア』全11冊を集めて一冊ずつ開き、武器との交換は読了後に行う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLLIBERLNEWSREAD">
+    <div class="trophy-meta"><span class="trophy-number">#10</span></div>
+    <div class="trophy-body">
     <h4>Worldly Reader</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>『リベール通信』の全号を読む。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>新しい地方やイベント後に『リベール通信』の新刊を購入して開く。終章の特別号も忘れずに。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>新しい地方やイベント後に『リベール通信』の新刊を購入して開く。終章の特別号も忘れずに。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLQUARTZ">
+    <div class="trophy-meta"><span class="trophy-number">#11</span></div>
+    <div class="trophy-body">
     <h4>That&#39;s a Lot of Balls</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ゲーム内の全クオーツを入手する。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>工房の合成リストを依頼報酬・宝箱のクオーツと照合。店で作れない種類も拾う。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>工房の合成リストを依頼報酬・宝箱のクオーツと照合。店で作れない種類も拾う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SEPITH1K">
+    <div class="trophy-meta"><span class="trophy-number">#12</span></div>
+    <div class="trophy-body">
     <h4>You Can Trade Those for Money, You Know...</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>各属性のセピスを1,000個ずつ集める。</dd></div>
-      <div><dt>攻略の手順</dt><dd>シャイニングポム戦はセピスボーナスの順番を活用。終章の地下探索でも稼ぎ、達成までは合成やスロット開封で使い切らない。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>シャイニングポム戦はセピスボーナスの順番を活用。終章の地下探索でも稼ぎ、達成までは合成やスロット開封で使い切らない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="SEPITH10K">
+    <div class="trophy-meta"><span class="trophy-number">#13</span></div>
+    <div class="trophy-body">
     <h4>Why Do You Have This Many?!</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>各属性のセピスを3,000個ずつ集める。</dd></div>
-      <div><dt>攻略の手順</dt><dd>シャイニングポム戦はセピスボーナスの順番を活用。終章の地下探索でも稼ぎ、達成までは合成やスロット開封で使い切らない。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>シャイニングポム戦はセピスボーナスの順番を活用。終章の地下探索でも稼ぎ、達成までは合成やスロット開封で使い切らない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLFISHING">
+    <div class="trophy-meta"><span class="trophy-number">#14</span></div>
+    <div class="trophy-body">
     <h4>Hobbyist</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ヴァレリア湖で釣りを10回選ぶ。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>第1章ヴァレリア湖の釣りイベントでは終了する前に10回すべて釣りを選ぶ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>第1章ヴァレリア湖の釣りイベントでは終了する前に10回すべて釣りを選ぶ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="BABYSITTER">
+    <div class="trophy-meta"><span class="trophy-number">#15</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>The Perfect Package</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>オリビエを連れのもとに送り届ける。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>終章で王都へ戻ったら協会で行方不明の依頼を確認。オリビエを送り届けてから最後の展開へ進む。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>終章で王都へ戻ったら協会で行方不明の依頼を確認。オリビエを送り届けてから最後の展開へ進む。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLTREASURETALKS">
+    <div class="trophy-meta"><span class="trophy-number">#16</span></div>
+    <div class="trophy-body">
     <h4>Patient Plunderer</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>通常の宝箱をすべて開け、空箱のメッセージも読む。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>通常の宝箱は中身を取った後、もう一度調べてメッセージを読む。章別リストと照合し、Steamの反映遅れに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>通常の宝箱は中身を取った後、もう一度調べてメッセージを読む。章別リストと照合し、Steamの反映遅れに注意。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="MAXBRACERRANK">
+    <div class="trophy-meta"><span class="trophy-number">#17</span></div>
+    <div class="trophy-body">
     <h4>In Justice We Trust!</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>すべてのBPを獲得し、遊撃士ランクを最高にする。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>章別リストに沿って368BPを取得。選択肢や追加条件の前にセーブし、報告後の累計BPを照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>章別リストに沿って368BPを取得。選択肢や追加条件の前にセーブし、報告後の累計BPを照合。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARPROLOGUE">
+    <div class="trophy-meta"><span class="trophy-number">#18</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Why Is My Present a BOY?!</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>序章をクリアする。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ロレント市長邸を調査して犯人を推理。ミストヴァルトまで盗賊を追い、戦闘後に支部へ報告して章末まで進める。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>街道灯の交換は短期。掲示板の更新後に先に受ける。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a> <a href="#pro">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER1">
+    <div class="trophy-meta"><span class="trophy-number">#19</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>That&#39;s Love and Peace, Baby</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第1章をクリアする。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ヴァレリア湖畔の聞き込みと張り込みを終えて空賊砦へ。人質を救出し、逃げた空賊を追ってからボースで報告する。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>親書の配達と護衛の依頼は短期。掲示板が更新されたら確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a> <a href="#ch1">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER2">
+    <div class="trophy-meta"><span class="trophy-number">#20</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>If You&#39;re Gonna Puke, Do It Off Stage</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第2章をクリアする。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>学園祭の準備中に学内の依頼を済ませる。演劇後は襲撃事件を灯台まで追い、支部で相談してルーアン市長邸の戦闘を終える。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>整備用カバン、古地図、探索護衛は短期。燭台と旅行者の依頼も移動前に処理。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a> <a href="#ch2">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER3">
+    <div class="trophy-meta"><span class="trophy-number">#21</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>I Get Worse Injuries Than This From Shaving</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>第3章をクリアする。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>中央工房の事件から博士の捜索へ進む。レイストン要塞では研究棟で救出して終わりではなく、脱出まで進行する。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>新製品テスト、運搬車、禁煙の依頼は短期。ツァイスの進行段階ごとに確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a> <a href="#ch3">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CLEARCHAPTER4">
+    <div class="trophy-meta"><span class="trophy-number">#22</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>I&#39;ve Always Loved You</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>終章をクリアする（Steam条件では「Chapter 4」）。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>王宮の事件後に別枠セーブし、編成を決めて封印区画へ。最深部の連戦前にEPと回復薬を確保し、勝利後も王都の祝祭から結末まで進める。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>地下水路東西の手配魔獣を別々に済ませ、ギルドに報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a> <a href="#finale">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="DEFEATLORENCE">
+    <div class="trophy-meta"><span class="trophy-number">#23</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Preemptive Powerhouse</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終ダンジョン前の戦闘でロランス少尉を倒す。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>女王宮の戦闘前に別セーブ。状態異常対策と回復を用意し、行動順と加速アーツを活用してロランス少尉を撃破。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>女王宮の戦闘前に別セーブ。状態異常対策と回復を用意し、行動順と加速アーツを活用してロランス少尉を撃破。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CHOOSEGIRLS">
+    <div class="trophy-meta"><span class="trophy-number">#24</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Ladies&#39; Man</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終ダンジョンの追加メンバーをティータ・クローゼ・シェラザードから選ぶ。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終ダンジョン突入前の編成で別枠にセーブ。条件を満たすメンバーで入り、解除を確認後にロードしてもう一方の組を選ぶ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終ダンジョン突入前の編成で別枠にセーブ。条件を満たすメンバーで入り、解除を確認後にロードしてもう一方の組を選ぶ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="CHOOSEBOYS">
+    <div class="trophy-meta"><span class="trophy-number">#25</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>Reverse Harem</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終ダンジョンの追加メンバーをアガット・オリビエ・ジンから選ぶ。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終ダンジョン突入前の編成で別枠にセーブ。条件を満たすメンバーで入り、解除を確認後にロードしてもう一方の組を選ぶ。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終ダンジョン突入前の編成で別枠にセーブ。条件を満たすメンバーで入り、解除を確認後にロードしてもう一方の組を選ぶ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="LASTBOSSNOSCRAFT">
+    <div class="trophy-meta"><span class="trophy-number">#26</span></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
     <h4>S-Craft? What S-Craft?</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>最終戦でSクラフトを使わない。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終戦直前に別枠へセーブ。通常攻撃・通常クラフト・アーツ・アイテムで戦い、SクラフトとSブレイクは使わない。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>最終戦直前に別枠へセーブ。通常攻撃・通常クラフト・アーツ・アイテムで戦い、SクラフトとSブレイクは使わない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="ALLACHIEVEMENTS">
+    <div class="trophy-meta"><span class="trophy-number">#27</span></div>
+    <div class="trophy-body">
     <h4>Pizza Cake</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件 <small>サイト訳</small></dt><dd>ほかの実績をすべて解除する。</dd></div>
-      <div><dt>攻略の手順</dt><dd>先に残り26件を達成。解除されない場合はSteam一覧で未解除項目を確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>先に残り26件を達成。解除されない場合はSteam一覧で未解除項目を確認。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://steamcommunity.com/achievements/251150/?l=japanese">条件の出典 ↗</a> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略参考 ↗</a></div>
+  </div>
   </li></ul>
   </details>
     </section>
     <section id="trophies-playstation" class="trophy-platform">
       <h3>PlayStationトロフィー</h3>
 
-      <details class="trophy-edition">
-    <summary><strong>PS Vita Evolution · 日本語 (日本)</strong><span>40件</span></summary>
+      <details class="trophy-edition" data-edition="psn-3264">
+    <summary><strong>PS Vita Evolution · 日本語 (日本) · NPWR07996_00</strong><span>40件</span></summary>
     <p class="trophy-edition-source"><a href="https://psray.net/trophies/3264">PSRay · NPWR07996_00 ↗</a></p>
-    <ul class="trophy-list"><li class="trophy-entry">
-    <h4>THE LEGEND OF HEROES <small class="trophy-rank platinum">プラチナ</small></h4>
+    <ul class="trophy-list"><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-0">
+    <div class="trophy-meta"><span class="trophy-number">#01</span><small class="trophy-rank platinum">プラチナ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>THE LEGEND OF HEROES</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのトロフィーを獲得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>残り39件を解除。累計系は1周目の最終戦前データを残して補い、戦乙女は周回で狙う。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>残り39件を解除。累計系は1周目の最終戦前データを残して補い、戦乙女は周回で狙う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>見習い準遊撃士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-1">
+    <div class="trophy-meta"><span class="trophy-number">#02</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>見習い準遊撃士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>準遊撃士になった。</dd></div>
-      <div><dt>攻略の手順</dt><dd>協会の任務と会話で本編を進め、準遊撃士の資格取得および終章の正遊撃士昇格で解除。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>協会の任務と会話で本編を進め、準遊撃士の資格取得および終章の正遊撃士昇格で解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>腕利き準遊撃士 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-2">
+    <div class="trophy-meta"><span class="trophy-number">#03</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>腕利き準遊撃士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>準遊撃士ランク・1級になった。</dd></div>
-      <div><dt>攻略の手順</dt><dd>地方ごとの依頼を報告し、追加BPを確保。進行の区切りで手帳を見て、協会で準遊撃士1級を確認。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>地方ごとの依頼を報告し、追加BPを確保。進行の区切りで手帳を見て、協会で準遊撃士1級を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>期待の正遊撃士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-3">
+    <div class="trophy-meta"><span class="trophy-number">#04</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>期待の正遊撃士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>正遊撃士になった。</dd></div>
-      <div><dt>攻略の手順</dt><dd>協会の任務と会話で本編を進め、準遊撃士の資格取得および終章の正遊撃士昇格で解除。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>協会の任務と会話で本編を進め、準遊撃士の資格取得および終章の正遊撃士昇格で解除。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>父、旅立つ <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-4">
+    <div class="trophy-meta"><span class="trophy-number">#05</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>父、旅立つ</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>序章『父、旅立つ』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ロレント市長邸を調査して犯人を推理。ミストヴァルトまで盗賊を追い、戦闘後に支部へ報告して章末まで進める。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>街道灯の交換は短期。掲示板の更新後に先に受ける。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>消えた飛行客船 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a> <a href="#pro">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-5">
+    <div class="trophy-meta"><span class="trophy-number">#06</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>消えた飛行客船</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第１章『消えた飛行客船』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ヴァレリア湖畔の聞き込みと張り込みを終えて空賊砦へ。人質を救出し、逃げた空賊を追ってからボースで報告する。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>親書の配達と護衛の依頼は短期。掲示板が更新されたら確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>白き花のマドリガル <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a> <a href="#ch1">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-6">
+    <div class="trophy-meta"><span class="trophy-number">#07</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>白き花のマドリガル</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第２章『白き花のマドリガル』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>学園祭の準備中に学内の依頼を済ませる。演劇後は襲撃事件を灯台まで追い、支部で相談してルーアン市長邸の戦闘を終える。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>整備用カバン、古地図、探索護衛は短期。燭台と旅行者の依頼も移動前に処理。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>黒のオーブメント <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a> <a href="#ch2">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-7">
+    <div class="trophy-meta"><span class="trophy-number">#08</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>黒のオーブメント</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>第３章『黒のオーブメント』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>中央工房の事件から博士の捜索へ進む。レイストン要塞では研究棟で救出して終わりではなく、脱出まで進行する。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>新製品テスト、運搬車、禁煙の依頼は短期。ツァイスの進行段階ごとに確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>王都撩乱 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a> <a href="#ch3">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-8">
+    <div class="trophy-meta"><span class="trophy-number">#09</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>王都撩乱</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>終章『王都撩乱』をクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>章別チャートの順にシナリオを進め、条件にある章・ルートをクリアする。収集も狙う場合は移動前に章の一覧を照合。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> <a href="#chapters">章の目次 ↓</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>王宮の事件後に別枠セーブし、編成を決めて封印区画へ。最深部の連戦前にEPと回復薬を確保し、勝利後も王都の祝祭から結末まで進める。</dd></div>
+      <div class="trophy-optional"><dt>章内の寄り道（任意）</dt><dd>地下水路東西の手配魔獣を別々に済ませ、ギルドに報告。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不倒の勇者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a> <a href="#finale">章の目次 ↓</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-9">
+    <div class="trophy-meta"><span class="trophy-number">#10</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>不倒の勇者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>いずれかの章を戦闘不能回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>短い序章で狙える。戦闘前にセーブし、戦闘不能や退却が発生したらロードしてやり直す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>短い序章で狙える。戦闘前にセーブし、戦闘不能や退却が発生したらロードしてやり直す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>勇往の獅子 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-10">
+    <div class="trophy-meta"><span class="trophy-number">#11</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>勇往の獅子</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>いずれかの章を戦闘退却回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>短い序章で狙える。戦闘前にセーブし、戦闘不能や退却が発生したらロードしてやり直す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>短い序章で狙える。戦闘前にセーブし、戦闘不能や退却が発生したらロードしてやり直す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>不滅の英雄 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-11">
+    <div class="trophy-meta"><span class="trophy-number">#12</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>不滅の英雄</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>リトライ回数0回でクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>各ボス前に別枠セーブ。全滅時は保存データを読み直し、リトライを選ばずクリアする。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>各ボス前に別枠セーブ。全滅時は保存データを読み直し、リトライを選ばずクリアする。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>孤高の栄冠 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-12">
+    <div class="trophy-meta"><span class="trophy-number">#13</span><small class="trophy-rank gold">ゴールド</small></div>
+    <div class="trophy-body">
+    <h4>孤高の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ノーマル以上、全員レベル40以下でゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>ノーマル以上の別セーブで全員Lv.40以下を維持。上限に近づいたら必須戦闘に絞り、高レベルの魔獣宝箱や周回ボスは収集用のデータで倒す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>ノーマル以上の別セーブで全員Lv.40以下を維持。上限に近づいたら必須戦闘に絞り、高レベルの魔獣宝箱や周回ボスは収集用のデータで倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>剛毅の栄冠 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-13">
+    <div class="trophy-meta"><span class="trophy-number">#14</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>剛毅の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ハード以上でゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>目標難易度で新規開始し、エンディングまで維持。初挑戦のボス前には別枠にセーブし、編成を調整できるようにする。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>Vita版で開始時にハード以上を選択。両方の難易度条件を満たすならナイトメアを選び、強敵前に別枠保存して終章をクリアする。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>地獄の栄冠 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-14">
+    <div class="trophy-meta"><span class="trophy-number">#15</span><small class="trophy-rank gold">ゴールド</small></div>
+    <div class="trophy-body">
+    <h4>地獄の栄冠</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>難易度ナイトメアでゲームをクリアした。</dd></div>
-      <div><dt>攻略の手順</dt><dd>目標難易度で新規開始し、エンディングまで維持。初挑戦のボス前には別枠にセーブし、編成を調整できるようにする。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>まずノーマルで装備とクオーツを集める。クリアデータを引き継いでナイトメアを選択。敵のSPDが高いので先に防御を固める。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クエストマスター <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-15">
+    <div class="trophy-meta"><span class="trophy-number">#16</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>クエストマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのサブクエストを達成した。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>本編の区切りごとに依頼を確認し、章別に隠し依頼と期限を照合する。達成後は報告と追加評価を確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> · <a href="https://game-kouryaku.info/sorafc/quest.html">時限依頼 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>本編が進むたびに掲示板と地域別の依頼一覧を見比べ、未掲示の依頼も探す。短期のものを優先し、移動前に手帳の未達成欄を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>天眼の識者 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-16">
+    <div class="trophy-meta"><span class="trophy-number">#17</span><small class="trophy-rank silver">シルバー</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>天眼の識者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>魔獣手帳の全情報を集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱を地方移動前に開けて敵を登録。戦闘手帳は武術大会の分身と周回限定の戦乙女も照合する。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱を地方移動前に開けて敵を登録。戦闘手帳は武術大会の分身と周回限定の戦乙女も照合する。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>改造マニア <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-17">
+    <div class="trophy-meta"><span class="trophy-number">#18</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>改造マニア</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全員のオーブメントのスロットを開封した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>工房でエステル・ヨシュアのスロットを開ける。終章の再加入後に全員を確認し、工房でSLOTを開く。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>工房でエステル・ヨシュアのスロットを開ける。終章の再加入後に全員を確認し、工房でSLOTを開く。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クラフトマスター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-18">
+    <div class="trophy-meta"><span class="trophy-number">#19</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>クラフトマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのクラフトを習得した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章の各メンバーを最終クラフトの習得レベルまで育ててステータスを照合。低レベルクリアとは別セーブで行う。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章の各メンバーを最終クラフトの習得レベルまで育ててステータスを照合。低レベルクリアとは別セーブで行う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>アーツマスター <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-19">
+    <div class="trophy-meta"><span class="trophy-number">#20</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>アーツマスター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのアーツを使用した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>手帳の属性値を参照してクオーツを組み替え、未使用アーツを発現させて戦闘で一つずつ使う。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>手帳の属性値を参照してクオーツを組み替え、未使用アーツを発現させて戦闘で一つずつ使う。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>至高の剣 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-20">
+    <div class="trophy-meta"><span class="trophy-number">#21</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>至高の剣</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>最強武器を手に入れた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>『カーネリア』と『リベール通信』を集めて読了。終章で『カーネリア』全巻を最強武器と交換する前に読了を確認。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>『カーネリア』と『リベール通信』を集めて読了。終章で『カーネリア』全巻を最強武器と交換する前に読了を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>クオーツコレクター <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-21">
+    <div class="trophy-meta"><span class="trophy-number">#22</span><small class="trophy-rank gold">ゴールド</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>クオーツコレクター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのクオーツを集めた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱、女王宮のロランス、準遊撃士1級、周回の戦乙女の報酬を確認し、終章の工房で不足分を合成。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱、女王宮のロランス、準遊撃士1級、周回の戦乙女の報酬を確認し、終章の工房で不足分を合成。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>炎の料理人 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-22">
+    <div class="trophy-meta"><span class="trophy-number">#23</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>炎の料理人</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全てのレシピを集めた。</dd></div>
-      <div><dt>攻略の手順 <small>取り逃し注意</small></dt><dd>各章の店とNPCから料理の入手先を調べ、レシピ帳の空欄を照合する。指定の完成品が必要なら調理結果を確認。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a> · <a href="https://game-kouryaku.info/sorafc/ryouri.html">料理 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>各地の酒場の料理と依頼報酬を回収。ボースを離れる前に霧降り峡谷の分岐を右へ進み、ロッジで「地獄極楽鍋」を教わる。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>ブックマニア <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-23">
+    <div class="trophy-meta"><span class="trophy-number">#24</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>ブックマニア</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全ての『カーネリア』と『リベール通信』を読んだ。</dd></div>
-      <div><dt>攻略の手順</dt><dd>『カーネリア』と『リベール通信』を集めて読了。終章で『カーネリア』全巻を最強武器と交換する前に読了を確認。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>『カーネリア』と『リベール通信』を集めて読了。終章で『カーネリア』全巻を最強武器と交換する前に読了を確認。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>トレジャーハンター <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-24">
+    <div class="trophy-meta"><span class="trophy-number">#25</span><small class="trophy-rank silver">シルバー</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>トレジャーハンター</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>全ての宝箱を開いた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱を地方移動前に開けて敵を登録。戦闘手帳は武術大会の分身と周回限定の戦乙女も照合する。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>四つの塔の魔獣宝箱を地方移動前に開けて敵を登録。戦闘手帳は武術大会の分身と周回限定の戦乙女も照合する。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百万長者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-25">
+    <div class="trophy-meta"><span class="trophy-number">#26</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>百万長者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>所持金が100万ミラ以上になった。</dd></div>
-      <div><dt>攻略の手順</dt><dd>終章で別セーブし、余剰装備やセピスを売って所持ミラを100万以上にする。解除後に元のデータへ戻せる。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>終章で別セーブし、余剰装備やセピスを売って所持ミラを100万以上にする。解除後に元のデータへ戻せる。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>継続の粋人 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-26">
+    <div class="trophy-meta"><span class="trophy-number">#27</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>継続の粋人</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>プレイ時間が100時間を越えた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>同じセーブのプレイ時間を100時間超まで進める。周回では時間を引き継がないという報告があるので初回データを残す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>同じセーブのプレイ時間を100時間超まで進める。周回では時間を引き継がないという報告があるので初回データを残す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>無双の烈士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-27">
+    <div class="trophy-meta"><span class="trophy-number">#28</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>無双の烈士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>メンバー全員のレベルを40まで上げた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>封印区画四層で仲間を交代させながら全員をLv.40にする。低レベルクリア用の元データは別枠に残す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>封印区画四層で仲間を交代させながら全員をLv.40にする。低レベルクリア用の元データは別枠に残す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>力戦の勇士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-28">
+    <div class="trophy-meta"><span class="trophy-number">#29</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>力戦の勇士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数100回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>同じ周で町の近くの弱い敵と個別に戦い、毎回リザルトまで進める。100・300・500勝の順に確認。勝利回数は次周に引き継げない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>奮戦の猛者 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-29">
+    <div class="trophy-meta"><span class="trophy-number">#30</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>奮戦の猛者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数300回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>同じ周で町の近くの弱い敵と個別に戦い、毎回リザルトまで進める。100・300・500勝の順に確認。勝利回数は次周に引き継げない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>歴戦の勝者 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-30">
+    <div class="trophy-meta"><span class="trophy-number">#31</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>歴戦の勝者</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘勝利回数500回達成した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>同じ周で町の近くの弱い敵と個別に戦い、毎回リザルトまで進める。100・300・500勝の順に確認。勝利回数は次周に引き継げない。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百討の志士 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-31">
+    <div class="trophy-meta"><span class="trophy-number">#32</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>百討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵を100体以上倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利回数とは別に敵の数を稼ぐ。敵が多い戦闘を選び、範囲アーツでまとめて倒す。100体を達成したデータで1,000体まで続ける。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>千討の志士 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-32">
+    <div class="trophy-meta"><span class="trophy-number">#33</span><small class="trophy-rank silver">シルバー</small></div>
+    <div class="trophy-body">
+    <h4>千討の志士</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵を1000体以上倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>勝利回数とは別に敵の数を稼ぐ。敵が多い戦闘を選び、範囲アーツでまとめて倒す。100体を達成したデータで1,000体まで続ける。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>雷光一閃 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-33">
+    <div class="trophy-meta"><span class="trophy-number">#34</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>雷光一閃</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>先制・奇襲攻撃を合計100回発生させた。</dd></div>
-      <div><dt>攻略の手順</dt><dd>フィールドで敵の背面から接触し、先制か奇襲の表示が出た戦闘を積み上げる。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>フィールドで敵の背面から接触し、先制か奇襲の表示が出た戦闘を積み上げる。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>超絶秘技 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-34">
+    <div class="trophy-meta"><span class="trophy-number">#35</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>超絶秘技</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>Ｓブレイクを100回発動した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>序盤から指定の行動を使い、ゲーム内記録やプラットフォーム側のカウンターで確認。対象となる戦闘方式と、行動・勝利・撃破の違いに注意。 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>宿屋で休んでCPを100回復し、町の近くで敵と戦ってSブレイクで割り込む。通常の手番のクラフトと区別し、戦闘後に宿へ戻る。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>百花迎撃 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://trocon-syugi.com/sora-fc-evo/">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-35">
+    <div class="trophy-meta"><span class="trophy-number">#36</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>百花迎撃</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵の技・アーツの駆動を100回阻止した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>封印区画三・四層でドゥームM型を残し、駆動を妨害クラフトで止めて次の詠唱を待つ。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>封印区画三・四層でドゥームM型を残し、駆動を妨害クラフトで止めて次の詠唱を待つ。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>起死回生 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-36">
+    <div class="trophy-meta"><span class="trophy-number">#37</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>起死回生</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>戦闘でピンチ状態を立て直した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>セーブして全体回復を準備。パーティーのHPが下がって戦闘曲が変わったら回復し、曲が戻るまで立て直す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>セーブして全体回復を準備。パーティーのHPが下がって戦闘曲が変わったら回復し、曲が戻るまで立て直す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>八頭撃滅 <small class="trophy-rank bronze">ブロンズ</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-37">
+    <div class="trophy-meta"><span class="trophy-number">#38</span><small class="trophy-rank bronze">ブロンズ</small></div>
+    <div class="trophy-body">
+    <h4>八頭撃滅</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>敵8体を同時に倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>第3章トラット平原道のヒツジン8体の魔獣宝箱を使う。ヨシュアの全体Sクラフトでまとめて倒す。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>第3章トラット平原道のヒツジン8体の魔獣宝箱を使う。ヨシュアの全体Sクラフトでまとめて倒す。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>銀の意志 <small class="trophy-rank silver">シルバー</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-38">
+    <div class="trophy-meta"><span class="trophy-number">#39</span><small class="trophy-rank silver">シルバー</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>銀の意志</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>女王宮でロランス少尉を倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>女王宮前で別枠にセーブし、回復手段と駆動妨害を用意。ロランスに勝って解除を確認してから進む。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>女王宮前で別枠にセーブし、回復手段と駆動妨害を用意。ロランスに勝って解除を確認してから進む。</dd></div>
     </dl>
-  </li><li class="trophy-entry">
-    <h4>金の翼 <small class="trophy-rank gold">ゴールド</small></h4>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
+  </li><li class="trophy-entry" data-guidance="specific" data-record="psn-3264-39">
+    <div class="trophy-meta"><span class="trophy-number">#40</span><small class="trophy-rank gold">ゴールド</small></div>
+    <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><div class="trophy-body">
+    <h4>金の翼</h4>
     <dl>
       <div data-trophy-condition><dt>解除条件</dt><dd>封印区画で戦乙女たちを倒した。</dd></div>
-      <div><dt>攻略の手順</dt><dd>クリアデータから周回を始め、終章の封印区画で戦乙女を撃破。戦闘手帳の敵情報も登録する。 <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略の出典 ↗</a></dd></div>
+      <div data-trophy-method><dt>攻略の手順</dt><dd>クリアデータから周回を始め、終章の封印区画で戦乙女を撃破。戦闘手帳の敵情報も登録する。</dd></div>
     </dl>
+    <div class="trophy-refs"><a href="https://psray.net/trophies/3264">条件の出典 ↗</a> <a href="https://himatrophy.com/trophy-matome/psvita/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC-%E7%A9%BA%E3%81%AE%E8%BB%8C%E8%B7%A1fc-evolution">攻略参考 ↗</a></div>
+  </div></div>
+  </details>
   </li></ul>
   </details>
     </section>
@@ -494,10 +860,13 @@
     </section>
     <section id="trophy-discussions" class="trophy-platform">
       <h3>プレイヤー攻略と議論</h3>
-      <ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">作品別のプレイヤー攻略 ↗</a></li>
+      <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><ul class="trophy-discussions"><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">作品別のプレイヤー攻略 ↗</a></li>
         <li><a href="https://tababanana.com/sorafcevtrophy/">PS Vita版のレベル制限クリアと周回の戦乙女を扱うプレイ記録。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=650199768">章ごとの実績チェックポイントと宝箱カウント。コメント欄には反映と取り逃しに関する投稿あり。 ↗</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=838709596">中国語プレイヤーによるロランス戦、最終戦の制限、収集実績の攻略とコメント。 ↗</a></li>
         <li><a href="https://steamcommunity.com/app/251150/discussions/">Steam掲示板 · 251150 ↗</a></li>
-      </ul>
+      </ul></div>
+  </details>
     </section>
   </section>
       <section class="completion-chapters" id="chapters">
@@ -509,62 +878,72 @@
         <div class="completion-cards">
           <article class="panel completion-chapter" id="pro">
             <h3>序章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>街道灯の交換は短期。掲示板の更新後に先に受ける。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>ロレントの酒場西側の民家2階で『カーネリア』1巻。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/3264">ブロンズ · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart0.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch1">
             <h3>第1章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>親書の配達と護衛の依頼は短期。掲示板が更新されたら確認。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>橋の兵士から2巻、待ち時間の後に酒場で3巻。ボースで1巻を買い直せる機会もある。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/3264">ブロンズ · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart1.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch2">
             <h3>第2章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>整備用カバン、古地図、探索護衛は短期。燭台と旅行者の依頼も移動前に処理。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>ルーアンの『カーネリア』5巻を依頼とは別に確認。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/3264">ブロンズ · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart2.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="ch3">
             <h3>第3章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>新製品テスト、運搬車、禁煙の依頼は短期。ツァイスの進行段階ごとに確認。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>学園クラブハウス2階資料室で6巻。ヴォルフ砦の入口にいる農民から7巻。</dd></div>
               <div><dt>実績条件</dt><dd>
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/3264">ブロンズ · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart3.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
           <article class="panel completion-chapter" id="finale">
             <h3>終章</h3>
-            <dl>
+            <details class="spoiler-mask">
+    <summary><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l18 18M10 5.3a10.5 10.5 0 0 1 12 6.7 19 19 0 0 1-3 4M6 6.7A15 15 0 0 0 2 12q4 7 10 7 3 0 5-1.5M9 9a4 4 0 0 0 6 6"/></svg><span>ネタバレを表示</span><span>再び隠す</span></summary>
+    <div class="spoiler-content"><dl>
               <div><dt>時限依頼</dt><dd>地下水路東西の手配魔獣を別々に済ませ、ギルドに報告。</dd></div>
               <div><dt>取り逃しやすい収集物・記録</dt><dd>関所休憩所、グリューネ門、発着場の甲板、東街区のアントンで8〜11巻を回収。</dd></div>
               <div><dt>実績条件</dt><dd>Vita Evolutionの低レベル実績はノーマル以上・全員レベル40以下。ナイトメアと全宝箱は別。
                 <p class="completion-milestone">章・ルートの該当区間クリアで物語トロフィーを獲得。
                   <a href="https://psray.net/trophies/3264">ブロンズ · NPWR07996_00 ↗</a>
-                </p></dd></div>
-            </dl>
+                </p></dd></div></dl></div>
+  </details>
             <ul class="wiki-links"><li><a href="https://game-kouryaku.info/sorafc/chart4.html">攻略チャートの出典 ↗</a></li></ul>
           </article>
         </div>
@@ -573,7 +952,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <span><span class="mark" aria-hidden="true">✦</span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
+      <span><span class="mark" aria-hidden="true"></span> 軌跡アーカイブ <span class="footer-note">ファン運営の非公式資料サイト</span></span>
       <a href="https://github.com/ccs96307/falcom-kiseki-info">GitHub</a>
     </div>
   </footer>
@@ -596,6 +975,6 @@
     </button>
   </div>
   <script src="../../../assets/game-music.js?v=2a2c000accc5" defer></script>
-  <script type="module" data-wiki-script src="../../../assets/site.js?v=9404e2cefdca"></script>
+  <script type="module" data-wiki-script src="../../../assets/site.js?v=a43279f862cc"></script>
 </body>
 </html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" fill="none" stroke="#efd19a">
+  <defs>
+    <g id="bearing">
+      <path d="M0-190V-161M-4-186 0-198 4-186 0-174Z" fill="#e7c68e"/>
+      <path d="M-4-166 0-155 4-166M-7-179 -19-172 -63-162"/>
+      <circle r="3" cy="-155" fill="#fff1c7"/>
+      <path d="M-140-60 -155-64 -142-54Z" fill="#aaf5ee" stroke="none"/>
+      <circle r="5" cy="-177" fill="#0a2338" transform="rotate(-31)"/>
+      <path d="M-87-152 -82-152 -82-157" stroke="#bbe5d7"/>
+    </g>
+    <g id="quadrant"><use href="#bearing"/><use href="#bearing" transform="rotate(45)"/></g>
+  </defs>
+  <circle r="186" stroke-opacity=".4"/><circle r="180" stroke-width=".8"/>
+  <circle r="170" stroke-dasharray=".9 4.441" stroke-width="5"/>
+  <circle r="164" stroke-dasharray="1 20.468" stroke-width="10"/>
+  <circle r="159" stroke-opacity=".7"/><circle r="149" stroke-width="2"/>
+  <circle r="144" stroke="#88dcd2" stroke-opacity=".6"/>
+  <use href="#quadrant"/><use href="#quadrant" transform="rotate(90)"/>
+  <use href="#quadrant" transform="rotate(180)"/><use href="#quadrant" transform="rotate(270)"/>
+</svg>

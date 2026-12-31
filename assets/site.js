@@ -1,4 +1,10 @@
 function enhancePage(signal) {
+  // Do not let browser find-in-page reveal a spoiler. Native details still works without JS.
+  for (const mask of document.querySelectorAll('.spoiler-mask')) {
+    const content = mask.querySelector('.spoiler-content');
+    content.hidden = !mask.open;
+    mask.addEventListener('toggle', () => { content.hidden = !mask.open; }, { signal });
+  }
   document.querySelectorAll('.languages a').forEach(link => {
     link.addEventListener('click', () => {
       link.search = location.search;
